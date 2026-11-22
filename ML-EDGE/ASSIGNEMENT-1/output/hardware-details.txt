@@ -1,0 +1,4 @@
+Name                      : 13th Gen Intel(R) Core(TM) i7-13850HX
+NumberOfCores             : 20
+NumberOfLogicalProcessors : 28
+Total Physical Memory     : 63.6 GB

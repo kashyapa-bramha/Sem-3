@@ -8,9 +8,9 @@
 
 ### Abstract
 
-This report compares edge and simulated-cloud inference for a compact convolutional neural network (CNN) trained on MNIST. The model has 50,618 parameters and reached 98.04% accuracy on the 10,000-image test set. It was converted to TensorFlow Lite with dynamic-range quantization, reducing the stored model from 637,645 bytes to 55,960 bytes (11.39 times smaller). The same saved test image was then classified 100 times locally with the TensorFlow Lite interpreter and 100 times through a FastAPI endpoint on localhost.
+This report compares edge and simulated-cloud inference for a compact convolutional neural network (CNN) trained on MNIST. The model has 50,618 parameters and reached 97.97% accuracy on the 10,000-image test set. It was converted to TensorFlow Lite with dynamic-range quantization, reducing the stored model from 637,645 bytes to 55,960 bytes (11.39 times smaller). Evaluated on the full test set, the quantized model scored 97.98%, against 97.97% for an unquantized TensorFlow Lite baseline. The same saved test image was then classified 100 times locally with the TensorFlow Lite interpreter and 100 times through a FastAPI endpoint on localhost.
 
-In the unified comparison run, mean local inference latency was 0.0094 ms and mean client round-trip time (RTT) was 16.4877 ms, an edge speedup of 1,748.4 times. In the separate cloud run, server-side inference accounted for 0.0711 ms of an 18.1398 ms mean RTT; the remaining 18.0688 ms was request overhead (serialization, HTTP handling, and local transport). Each cloud request carried 5,687 bytes of JSON, equivalent to 166.61 KiB/s at 30 requests per second, whereas local inference transmitted no image data. Both paths predicted digit 7 for the benchmark image. Because the server ran on the same laptop, the experiment demonstrates the cost of a request path but does not measure wide-area network (WAN) latency.
+In the unified comparison run, mean local inference latency was 0.0071 ms and mean client round-trip time (RTT) was 17.0738 ms, an edge speedup of 2,408.2 times. In the separate cloud run, server-side inference accounted for 0.0692 ms of a 17.7325 ms mean RTT; the remaining 17.6633 ms was request overhead (serialization, HTTP handling, and local transport). Each cloud request carried 5,687 bytes of JSON, equivalent to 166.61 KiB/s at 30 requests per second, whereas local inference transmitted no image data. Both paths predicted digit 7 for the benchmark image. With the server stopped, the cloud client failed with a connection-refused error while local inference still completed. Because the server ran on the same laptop, the experiment demonstrates the cost of a request path but does not measure wide-area network (WAN) latency.
 
 # 2. Objective
 
@@ -21,14 +21,14 @@ The objective was to execute the full Edge AI workflow on a single workstation: 
 3. Server-side inference time and client round-trip time (RTT) for the cloud path.
 4. The size of the serialized request body and the resulting upload rate at 30 requests per second.
 
-The measurements support a discussion of three of the four drivers of Edge AI identified in the handout: latency, bandwidth, and privacy. Connectivity is addressed in the reflection analysis only.
+The measurements support a discussion of three of the four drivers of Edge AI identified in the handout: latency, bandwidth, and privacy. Connectivity is addressed in the reflection analysis (R4), supported by an observed test with the cloud server stopped (Listing 6).
 
 # 3. Learning Outcomes
 
 | Learning outcome (from the assignment)                       | Where it is demonstrated     | Evidence type                                         |
 | ------------------------------------------------------------ | ---------------------------- | ----------------------------------------------------- |
 | Build and train a lightweight CNN on MNIST                   | Sections 6 and 7             | Measured test accuracy                                |
-| Convert a trained model to TensorFlow Lite with quantization | Section 8                    | Measured file sizes                                   |
+| Convert a trained model to TensorFlow Lite with quantization | Section 8                    | Measured file sizes and test-set accuracy                                   |
 | Run inference with the TensorFlow Lite interpreter           | Sections 9 and 12.2          | Measured latency statistics                           |
 | Deploy the same model as a REST API with FastAPI             | Sections 10 and 12.3         | Measured server and RTT statistics                    |
 | Measure and compare local latency with cloud RTT             | Sections 12.4 and 13         | Measured and derived values                           |
@@ -51,7 +51,7 @@ Edge AI places inference close to the data source [1], [2]. The handout identifi
 | Latency      | Local inference time was compared with client RTT.                                                        |
 | Bandwidth    | The bytes sent per cloud request were measured.                                                           |
 | Privacy      | The pixel values that leave the client in the cloud design were identified.                               |
-| Connectivity | Considered in the reflection analysis (R4). A paired server-stopped test was not recorded (Section 12.8). |
+| Connectivity | Tested in R4: with the cloud server stopped, the cloud client failed and local inference still ran (Listing 6). |
 
 ## 4.3 TensorFlow Lite and Quantization
 
@@ -76,9 +76,10 @@ A cloud AI service exposes a model through an HTTP endpoint. In this experiment,
 | Requests                       | 2.34.2                                                                               |
 | psutil                         | 7.2.2                                                                                |
 | Execution device               | Laptop CPU, used for both edge and server-side inference                             |
-| CPU model and installed memory | Not recorded                                                                         |
+| CPU                            | 13th Gen Intel(R) Core(TM) i7-13850HX, 20 cores, 28 logical processors                                                                         |
+| Installed memory               | 63.6 GB                                                                              |
 
-All versions were reported by an import check executed with the assignment's interpreter. The TensorFlow Lite runtime logged the creation of an XNNPACK CPU delegate. The laptop CPU stands in for a constrained edge device; no embedded hardware was used.
+All versions were reported by an import check executed with the assignment's interpreter. The CPU, core counts, and memory were queried from Windows. The TensorFlow Lite runtime logged the creation of an XNNPACK CPU delegate. The laptop CPU stands in for a constrained edge device; no embedded hardware was used.
 
 ## 5.2 Implementation Files
 
@@ -105,7 +106,7 @@ The network follows the architecture specified in the assignment. Each convoluti
 | Dense: 10 units, softmax                        |                     10 |              330 | Produces class probabilities          |
 | **Total**                                 |                        | **50,618** |                                       |
 
-Parameter counts follow from the layer definitions: convolution $3 \times 3 \times 1 \times 8 + 8 = 80$; first dense layer $1568 \times 32 + 32 = 50{,}208$; output layer $32 \times 10 + 10 = 330$. Keras reported the same total of 50,618 parameters for the implemented model when its construction was checked. This differs from the handout's prose figure of approximately 5,900 parameters. The report uses the verified value for the specified layers.
+Parameter counts follow from the layer definitions: convolution $3 \times 3 \times 1 \times 8 + 8 = 80$; first dense layer $1568 \times 32 + 32 = 50{,}208$; output layer $32 \times 10 + 10 = 330$. The Keras model summary printed by Step 1 reports the same total of 50,618 trainable parameters (197.73 KiB as float32, which Keras labels KB). This differs from the handout's prose figure of approximately 5,900 parameters. The report uses the verified value for the specified layers.
 
 # 7. Model Training and Evaluation
 
@@ -131,15 +132,25 @@ With 54,000 training images and a batch size of 64, each epoch comprises $\lceil
 
 The trained model was evaluated on the 10,000 test images. The first test image was saved to `test_sample.npy` with shape (1, 28, 28, 1), so every later benchmark used the same input. Its true label is 7.
 
+Training ran for five epochs of 844 weight updates each, taking 6 to 7 seconds per epoch on this CPU. The per-epoch log is summarized below.
+
+| Epoch | Training accuracy | Training loss | Validation accuracy | Validation loss |
+| ----: | ----------------: | ------------: | ------------------: | --------------: |
+|     1 |            0.9005 |        0.3524 |              0.9697 |          0.1153 |
+|     2 |            0.9637 |        0.1236 |              0.9800 |          0.0757 |
+|     3 |            0.9752 |        0.0830 |              0.9825 |          0.0616 |
+|     4 |            0.9804 |        0.0647 |              0.9842 |          0.0576 |
+|     5 |            0.9834 |        0.0533 |              0.9855 |          0.0547 |
+
 ```text
-Test accuracy: 0.9804 (98.04%)
+Test accuracy: 0.9797 (97.97%)
 Model saved to ...\ASSIGNEMENT-1\mnist_model.keras
 Test sample saved to ...\ASSIGNEMENT-1\test_sample.npy (true label: 7)
 ```
 
-*Listing 1. Step 1 output (directory prefix abbreviated).*
+*Listing 1. Step 1 evaluation and save output (directory prefix abbreviated).*
 
-The Keras model therefore classified 9,804 of the 10,000 test images correctly, corresponding to 98.04% accuracy. The handout's figure of approximately 98% is an illustrative reference; this value is the measured result. Per-epoch training and validation curves, test loss, and final validation accuracy were not part of the recorded outputs and are reported as not available.
+The Keras model therefore classified 9,797 of the 10,000 test images correctly, corresponding to 97.97% accuracy, close to the handout's illustrative figure of approximately 98%. Training and validation loss decreased, and validation accuracy increased, in every epoch, reaching 98.55% in epoch 5. Validation accuracy exceeded training accuracy in every epoch, which is typical when training metrics are averaged over an epoch while the weights are still improving. The training script did not print the test loss; a separate evaluation (Section 8.1) measured it as 0.0593.
 
 # 8. TensorFlow Lite Conversion and Quantization
 
@@ -169,7 +180,33 @@ $$
 \text{Size reduction} = \left(1 - \frac{55{,}960}{637{,}645}\right) \times 100\% = 91.22\% \tag{2}
 $$
 
-The handout's checklist names a SavedModel directory, but the implemented workflow saved a single `.keras` file, and the report uses that file. The ratio compares complete files and should not be read as a pure measure of weight quantization. A Keras archive can include configuration and optimizer state in addition to the inference weights, and the experiment did not convert an unquantized TFLite model for comparison. As a rough check, storing the 50,618 parameters at one byte each requires about 50.6 kB, the same order of magnitude as the 55,960-byte TFLite file. This is an interpretation; the experiment did not inspect the converted tensors. The accuracy of the converted model on the full test set was not measured.
+The handout's checklist names a SavedModel directory, but the implemented workflow saved a single `.keras` file, and the report uses that file. The ratio compares complete files and combines two effects, which Section 8.1 separates.
+
+## 8.1 Accuracy and Size Baseline (Step 7)
+
+The quantized model was compared with the Keras model and with an unquantized TensorFlow Lite baseline on the 10,000-image test set. This used a separate evaluation script that is not one of the six lab programs. It reloaded `mnist_model.keras` and evaluated it, converted the same model to an unquantized (FP32) TensorFlow Lite model in memory without optimizations, and classified every test image one at a time with the saved `model.tflite` and with the FP32 model. The baseline was not saved to disk, and no model file was modified. Latency was not measured in this step.
+
+```text
+Keras test loss 0.0593, accuracy 0.9797
+Dynamic-range TFLite accuracy 97.98% (9798 of 10,000)
+FP32 TFLite accuracy 97.97% (9797 of 10,000)
+Sizes in bytes: Keras 637,645; FP32 TFLite 206,040; dynamic-range TFLite 55,960
+Ratios: Keras/FP32 TFLite 3.09; FP32 TFLite/dynamic-range 3.68; Keras/dynamic-range 11.39
+```
+
+*Listing 7. Step 7 evaluation output.*
+
+| Model                          | Size (bytes) | Test accuracy | Images correct |
+| ------------------------------ | -----------: | ------------: | -------------: |
+| Keras (`.keras` archive)       |      637,645 |        97.97% |          9,797 |
+| Unquantized (FP32) TFLite      |      206,040 |        97.97% |          9,797 |
+| Dynamic-range quantized TFLite |       55,960 |        97.98% |          9,798 |
+
+The Keras test loss was 0.0593; loss was not computed for the TFLite models.
+
+**Accuracy.** The quantized model classified one more test image correctly than the unquantized model (9,798 versus 9,797), a difference of 0.01 percentage points. A one-image difference does not indicate a better model, so the result is read as no measurable loss of accuracy from dynamic-range quantization on this test set. The unquantized TFLite model scored the same as the Keras model (9,797 images).
+
+**Size.** The 11.39 compression ratio combines two effects. Converting the Keras archive to an unquantized TFLite file reduces it by a factor of $637{,}645/206{,}040 = 3.09$; the Keras archive holds 431,605 bytes more than the FP32 TFLite file, which are not inference weights (they can include configuration and optimizer state, although the archive's contents were not inspected). Dynamic-range quantization then reduces the file by a further factor of $206{,}040/55{,}960 = 3.68$, a reduction of $1 - 55{,}960/206{,}040 = 72.84\%$. For reference, 50,618 float32 parameters occupy $50{,}618 \times 4 = 202{,}472$ bytes, close to the 206,040-byte FP32 file, and 50,618 one-byte weights would occupy about 50.6 kB, close to the 55,960-byte quantized file. These comparisons are interpretations; the converted tensors were not inspected.
 
 # 9. Edge Inference Implementation
 
@@ -190,12 +227,12 @@ Input shape     : [1, 28, 28, 1]
 Output shape    : [1, 10]
 Timed inferences: 100 (after 1 warm-up)
 Predicted class : 7
-Confidence      : 0.9999
-Mean latency    : 0.0116 ms
-Median latency  : 0.0103 ms
-p95 latency     : 0.0163 ms
-Maximum latency : 0.0970 ms
-Throughput      : 86,007 inferences/sec
+Confidence      : 0.9996
+Mean latency    : 0.0076 ms
+Median latency  : 0.0075 ms
+p95 latency     : 0.0079 ms
+Maximum latency : 0.0102 ms
+Throughput      : 132,433 inferences/sec
 ```
 
 *Listing 3. Step 3 edge benchmark output.*
@@ -225,12 +262,12 @@ CLOUD INFERENCE RESULTS
 ================================================
 Timed requests  : 100 (after 1 warm-up)
 Prediction      : 7
-Confidence      : 0.9999
-Server mean     : 0.0711 ms
-Server p95      : 0.1125 ms
-RTT mean        : 18.1398 ms
-RTT p95         : 30.9058 ms
-Mean overhead   : 18.0688 ms (RTT minus server compute)
+Confidence      : 0.9996
+Server mean     : 0.0692 ms
+Server p95      : 0.0943 ms
+RTT mean        : 17.7325 ms
+RTT p95         : 30.6178 ms
+Mean overhead   : 17.6633 ms (RTT minus server compute)
 JSON payload    : 5,687 bytes/request
 Upload at 30 FPS: 166.61 KiB/s (request bodies only)
 ```
@@ -241,7 +278,7 @@ Upload at 30 FPS: 166.61 KiB/s (request bodies only)
 
 ## 11.1 Common Protocol
 
-Every benchmark used the same saved image, the same `model.tflite`, one untimed warm-up, and 100 timed sequential inferences. The warm-up excludes one-time initialization. The run-to-run difference in the same quantity is itself informative, so the results are labeled by the step that produced them (Step 3, Step 4b, or Step 5).
+Every benchmark used the same saved image, the same `model.tflite`, one untimed warm-up, and 100 timed sequential inferences. The warm-up excludes one-time initialization. All results come from one complete execution of Steps 1 to 6 in order, using the model trained in that execution's Step 1. Because latencies vary between runs, the results are labeled by the step that produced them (Step 3, Step 4b, Step 5, or Step 6).
 
 ## 11.2 Timed Intervals
 
@@ -297,23 +334,26 @@ Measured values are those printed by the scripts. **Derived** values are compute
 
 | Metric                               |                     Value | Type          |
 | ------------------------------------ | ------------------------: | ------------- |
-| Keras test accuracy (10,000 images)  |                    98.04% | Measured      |
+| Keras test accuracy (10,000 images)  |                    97.97% | Measured      |
 | Original Keras file                  | 637,645 bytes (622.7 KiB) | Measured      |
 | TFLite file                          |   55,960 bytes (54.6 KiB) | Measured      |
 | Compression ratio                    |                     11.39 | Derived       |
-| TFLite accuracy on the full test set |              Not measured | Not available |
+| Dynamic-range TFLite accuracy (10,000 images) |              97.98% (9,798 images) | Measured |
+| Keras test loss                      |                    0.0593 | Measured      |
+| FP32 TFLite file (built in memory)   |   206,040 bytes (201.2 KiB) | Measured      |
+| FP32 TFLite test accuracy            |     97.97% (9,797 images) | Measured      |
 
 ## 12.2 Edge Inference (Step 3)
 
 | Metric                         |               Value |
 | ------------------------------ | ------------------: |
 | Predicted digit (true label 7) |                   7 |
-| Confidence                     |              0.9999 |
-| Mean latency                   |          0.0116 ms |
-| Median latency                 |           0.0103 ms |
-| p95 latency                    |           0.0163 ms |
-| Maximum latency                |           0.0970 ms |
-| Throughput                     | 86,007 inferences/s |
+| Confidence                     |              0.9996 |
+| Mean latency                   |          0.0076 ms |
+| Median latency                 |           0.0075 ms |
+| p95 latency                    |           0.0079 ms |
+| Maximum latency                |           0.0102 ms |
+| Throughput                     | 132,433 inferences/s |
 | Data sent per inference        |             0 bytes |
 
 ## 12.3 Cloud Inference (Step 4b)
@@ -321,10 +361,10 @@ Measured values are those printed by the scripts. **Derived** values are compute
 | Metric                                        |                   Value | Type                            |
 | --------------------------------------------- | ----------------------: | ------------------------------- |
 | Predicted digit                               |                       7 | Measured                        |
-| Confidence                                    |                  0.9999 | Measured                        |
-| Server inference latency, mean / p95          |   0.0711 ms / 0.1125 ms | Measured                        |
-| Client RTT, mean / p95                        | 18.1398 ms / 30.9058 ms | Measured                        |
-| Request overhead (RTT minus server inference) |              18.0688 ms | Measured by the script, Eq. (5) |
+| Confidence                                    |                  0.9996 | Measured                        |
+| Server inference latency, mean / p95          |   0.0692 ms / 0.0943 ms | Measured                        |
+| Client RTT, mean / p95                        | 17.7325 ms / 30.6178 ms | Measured                        |
+| Request overhead (RTT minus server inference) |              17.6633 ms | Measured by the script, Eq. (5) |
 | Serialized JSON request body                  |             5,687 bytes | Measured                        |
 | Upload at 30 requests/s                       |            166.61 KiB/s | Derived, Eq. (8)                |
 | RTT median, RTT maximum, throughput           |            Not measured | Not reported by this run        |
@@ -337,15 +377,15 @@ The unified script ran both benchmarks back to back, with one untimed warm-up an
 ```text
 METRIC                                  EDGE     CLOUD (RTT)
 ------------------------------------------------------------
-Mean latency (ms)                     0.0094         16.4877
-Median latency (ms)                   0.0091         15.7820
-p95 latency (ms)                      0.0119         28.7203
-Throughput (inf/s)                 106,044.2            60.7
+Mean latency (ms)                     0.0071         17.0738
+Median latency (ms)                   0.0068         15.7066
+p95 latency (ms)                      0.0079         29.4010
+Throughput (inf/s)                 141,043.7            58.6
 Upload per inference (B)                   0           5,687
 Network required                          No             Yes
 Prediction                                 7               7
 
-Edge speedup (mean RTT / mean edge): 1,748.4x
+Edge speedup (mean RTT / mean edge): 2,408.2x
 Cloud upload at 30 FPS: 166.61 KiB/s (request bodies only)
 ```
 
@@ -357,10 +397,10 @@ The assignment permits values from Step 5 or from Steps 3 and 4. The table uses 
 
 | Measurement scenario                   | Value (ms) | Network?   | Source                       |
 | -------------------------------------- | ---------: | ---------- | ---------------------------- |
-| Local TFLite inference (edge), mean    |     0.0094 | No         | Step 5                       |
-| Cloud server compute only, mean        |     0.0711 | Server     | Step 4b                      |
-| Cloud total round-trip (RTT), mean     |    16.4877 | Yes (full) | Step 5                       |
-| Edge advantage (RTT minus local), mean |    16.4783 | n/a        | Derived from Step 5, Eq. (6) |
+| Local TFLite inference (edge), mean    |     0.0071 | No         | Step 5                       |
+| Cloud server compute only, mean        |     0.0692 | Server     | Step 4b                      |
+| Cloud total round-trip (RTT), mean     |    17.0738 | Yes (full) | Step 5                       |
+| Edge advantage (RTT minus local), mean |    17.0667 | n/a        | Derived from Step 5, Eq. (6) |
 | Bandwidth per request (bytes)          |      5,687 | n/a        | Step 4b and Step 5           |
 
 ## 12.6 Quick-Reference Checklist
@@ -370,31 +410,28 @@ The assignment permits values from Step 5 or from Steps 3 and 4. The table uses 
 | TFLite model file size                           | 54.6 KiB (55,960 bytes)   |
 | Keras model file size (the saved original model) | 622.7 KiB (637,645 bytes) |
 | Compression ratio (Keras file / TFLite)          | 11.39                     |
-| Model test-set accuracy                          | 98.04%                    |
-| Edge speedup factor (cloud RTT mean / edge mean) | 1,748.4 (Step 5)          |
+| Model test-set accuracy                          | 97.97%                    |
+| Edge speedup factor (cloud RTT mean / edge mean) | 2,408.2 (Step 5)          |
 | Bandwidth per request                            | 5,687 bytes               |
 | Equivalent bandwidth at 30 FPS                   | 166.61 KiB/s              |
 | Edge prediction matches cloud prediction         | Yes (digit 7 in all runs) |
 
 ## 12.7 Consistency Checks
 
-- All four inference reports used the same image and produced class 7, matching its true label. Edge and cloud confidence were both 0.9999 in the standalone runs.
+- All inference reports (Steps 3, 4b, 5, and 6) used the same image and produced class 7, matching its true label. The Step 3, Step 4b, and Step 6 reports each printed a confidence of 0.9996, indicating that the edge script, the server, and the run with the server stopped used the same model.
 - The serialized payload was 5,687 bytes in both the Step 4b and Step 5 runs, and the 30 FPS rate of 166.61 KiB/s agrees with $5687 \times 30 / 1024$.
-- The mean edge latency was 0.0116 ms in Step 3 and 0.0094 ms in Step 5, a difference of 0.0022 ms or 19% of the Step 3 value. Mean cloud RTT was 18.1398 ms in Step 4b and 16.4877 ms in Step 5, a difference of 1.6521 ms or 9.1% of the Step 4b value. Latency varies between runs, so the report does not mix statistics from different runs inside one derived calculation.
-- Printed throughput can differ slightly from $1000/\bar{t}$ calculated with rounded means. The scripts compute from unrounded values: for example, $1000/0.0094 = 106{,}383$, compared with the printed 106,044.2.
+- The mean edge latency was 0.0076 ms in Step 3, 0.0071 ms in Step 5, and 0.0109 ms in the Step 6 run with the server stopped. Mean cloud RTT was 17.7325 ms in Step 4b and 17.0738 ms in Step 5, a difference of 0.6587 ms or 3.7% of the Step 4b value. Latency varies between runs, so the report does not mix statistics from different runs inside one derived calculation.
+- Printed throughput can differ slightly from $1000/\bar{t}$ calculated with rounded means. The scripts compute from unrounded values: for example, $1000/0.0071 = 140{,}845$, compared with the printed 141,043.7.
 
 ## 12.8 Measurements Not Available
 
 | Item                                                                                                 | Status                                                  |
 | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| Per-epoch training and validation loss and accuracy; final validation accuracy; test loss            | Not available in the recorded outputs                   |
-| Accuracy of the quantized TFLite model on the test set                                               | Not measured                                            |
-| Unquantized (FP32) TFLite size, latency, and accuracy                                                | Not measured                                            |
+| Inference latency of the unquantized (FP32) TFLite model            | Not measured (the baseline was evaluated for size and accuracy only)                   |
 | Cloud RTT median and maximum latency (Step 4b); maximum latency in Step 5                            | Not measured                                            |
 | Cloud throughput in Step 4b                                                                          | Not measured (a derived estimate appears in Section 13) |
 | Pure network transit time; WAN latency                                                               | Not measured                                            |
-| CPU model and installed memory                                                                       | Not recorded                                            |
-| Cloud client output with the server stopped, and local inference during the same period              | Not recorded                                            |
+| Server shutdown messages during the R4 test                                                          | Not recorded (the connection-refused error in Listing 6 shows no listener)            |
 | Concurrent-request behavior, full-integer quantization, and automatic fallback (optional extensions) | Not performed                                           |
 
 # 13. Edge vs Cloud Comparison
@@ -403,33 +440,33 @@ The assignment permits values from Step 5 or from Steps 3 and 4. The table uses 
 
 | Metric                    |      Edge | Cloud (client RTT) | Difference or ratio | Type                        |
 | ------------------------- | --------: | -----------------: | ------------------: | --------------------------- |
-| Mean latency (ms)         |    0.0094 |            16.4877 |          16.4783 ms | Derived, Eq. (6)            |
-| Median latency (ms)       |    0.0091 |            15.7820 |          15.7729 ms | Derived                     |
-| p95 latency (ms)          |    0.0119 |            28.7203 |          28.7084 ms | Derived                     |
-| Throughput (inferences/s) | 106,044.2 |               60.7 |                     | Measured                    |
+| Mean latency (ms)         |    0.0071 |            17.0738 |          17.0667 ms | Derived, Eq. (6)            |
+| Median latency (ms)       |    0.0068 |            15.7066 |          15.6998 ms | Derived                     |
+| p95 latency (ms)          |    0.0079 |            29.4010 |          29.3931 ms | Derived                     |
+| Throughput (inferences/s) | 141,043.7 |               58.6 |                     | Measured                    |
 | Data sent per inference   |   0 bytes |        5,687 bytes |         5,687 bytes | Measured                    |
 | Network required          |        No |                Yes |                     | Observed from design        |
 | Prediction                |         7 |                  7 |               Match | Measured                    |
-| Edge speedup              |           |                    |       1,748.4 times | Measured by script, Eq. (7) |
+| Edge speedup              |           |                    |       2,408.2 times | Measured by script, Eq. (7) |
 
-The printed speedup of 1,748.4 uses the unrounded means. Dividing the rounded means gives 16.4877/0.0094 = 1,754.0. The difference arises because the edge mean is reported to only two significant figures.
+The printed speedup of 2,408.2 uses the unrounded means. Dividing the rounded means gives 17.0738/0.0071 = 2,404.8. The difference arises because the edge mean is reported to only two significant figures.
 
 ## 13.2 Cloud Request Breakdown (Step 4b)
 
 | Component                                     |                 Mean | Share of mean RTT |
 | --------------------------------------------- | -------------------: | ----------------: |
-| Server inference (timed on the server)        |            0.0711 ms |             0.39% |
-| Request overhead (RTT minus server inference) |           18.0688 ms |            99.61% |
-| **Client RTT**                          | **18.1398 ms** |              100% |
+| Server inference (timed on the server)        |            0.0692 ms |             0.39% |
+| Request overhead (RTT minus server inference) |           17.6633 ms |            99.61% |
+| **Client RTT**                          | **17.7325 ms** |              100% |
 
-Shares are derived from Eq. (5). The script computes the overhead from unrounded values; the difference of the rounded means is 18.0687 ms, which differs only by rounding. Server inference was thus a very small part of the measured cloud latency, and the dominant cost was the request path. For the same run, the edge advantage is $18.1398 - 0.0116 = 18.1282$ ms. The derived speedup is $18.1398/0.0116 = 1{,}564$; because the edge mean has only three significant figures, this ratio is uncertain by roughly 0.4% from rounding alone. The derived cloud throughput is $1000/18.1398 = 55.1$ inferences per second, compared with 60.7 printed in the separate Step 5 run.
+Shares are derived from Eq. (5). The script's overhead value (17.6633 ms) equals the difference of the printed means. Server inference was thus a very small part of the measured cloud latency, and the dominant cost was the request path. For the Step 3 and Step 4b runs, the edge advantage is $17.7325 - 0.0076 = 17.7249$ ms. The derived speedup is $17.7325/0.0076 = 2{,}333$; because the edge mean has only two significant figures, this ratio is uncertain by roughly 0.7% from rounding alone. The derived cloud throughput is $1000/17.7325 = 56.4$ inferences per second, compared with 58.6 printed in the separate Step 5 run.
 
 ## 13.3 Observations
 
-1. **Compute latency differs from end-to-end latency.** The server's own timer reported a mean of 0.0711 ms, while the client waited 18.1398 ms. Using server latency alone would understate the cloud path by more than two orders of magnitude.
+1. **Compute latency differs from end-to-end latency.** The server's own timer reported a mean of 0.0692 ms, while the client waited 17.7325 ms. Using server latency alone would understate the cloud path by more than two orders of magnitude.
 2. **The localhost cloud path was slower than local inference by a large factor.** Localhost removes physical distance, but not JSON encoding, the HTTP stack, process boundaries, or response handling. The model computation is only microseconds, so these fixed costs dominate.
-3. **Server-side inference was not faster than local inference.** The server-side mean (0.0711 ms) exceeded the Step 3 edge mean (0.0116 ms). The server's timed region covers the same operations, but it runs in a separate server process under different conditions. The experiment did not isolate the cause.
-4. **Latency variability was larger in the cloud path.** The cloud RTT p95 was 30.9058 ms in Step 4b and 28.7203 ms in Step 5, and the Step 4b value was approximately 1.7 times its mean. By contrast, edge p95 values (0.0163 ms and 0.0119 ms) stayed within about 1.4 times the edge means, although the Step 3 maximum of 0.0970 ms was more than 8 times its mean.
+3. **Server-side inference was not faster than local inference.** The server-side mean (0.0692 ms) exceeded the Step 3 edge mean (0.0076 ms). The server's timed region covers the same operations, but it runs in a separate server process under different conditions. The experiment did not isolate the cause.
+4. **Latency variability was larger in the cloud path.** The cloud RTT p95 was 30.6178 ms in Step 4b and 29.4010 ms in Step 5, and the Step 4b value was approximately 1.7 times its mean. By contrast, the edge p95 values (0.0079 ms in both Step 3 and Step 5) were within about 1.1 times the edge means, and the Step 3 maximum of 0.0102 ms was about 1.3 times its mean.
 5. **Edge inference transmitted no image data.** Its zero-byte transmission follows from the design; no network traffic was measured.
 
 # 14. Bandwidth Calculations
@@ -456,16 +493,16 @@ Local inference sent 0 bytes of image data per inference, so its upload requirem
 
 **Requirements (theoretical).** The factory runs at 600 parts per minute, which gives 10 parts per second and a decision budget of 100 ms per part. The automotive pedestrian-detection requirement is under 10 ms.
 
-**Measurements (Step 5, mean unless stated).** Local inference took 0.0094 ms. Cloud RTT was 16.4877 ms, with a median of 15.7820 ms and a p95 of 28.7203 ms.
+**Measurements (Step 5, mean unless stated).** Local inference took 0.0071 ms. Cloud RTT was 17.0738 ms, with a median of 15.7066 ms and a p95 of 29.4010 ms.
 
-| Requirement                       | Edge (mean 0.0094 ms)      | Cloud RTT (mean 16.4877 ms)     |
+| Requirement                       | Edge (mean 0.0071 ms)      | Cloud RTT (mean 17.0738 ms)     |
 | --------------------------------- | -------------------------- | ------------------------------- |
-| Factory: 100 ms per part          | Uses 0.0094% of the budget | Uses 16.49% of the budget       |
-| Pedestrian detection: under 10 ms | Uses 0.094% of the budget  | Exceeds the budget by 6.4877 ms |
+| Factory: 100 ms per part          | Uses 0.0071% of the budget | Uses 17.07% of the budget       |
+| Pedestrian detection: under 10 ms | Uses 0.071% of the budget  | Exceeds the budget by 7.0738 ms |
 
-**Factory line.** Both systems met the 100 ms budget on average. Under sequential requests, the measured cloud throughput of 60.7 inferences per second also exceeds the 10 parts per second required. The cloud p95 of 28.7203 ms is below 100 ms, so about 95% of the measured requests completed within 29 ms. The maximum cloud RTT was not measured, so the experiment does not establish that every request met the deadline. The 350 ms cloud cycle in the handout's story was not reproduced: the localhost server removes WAN delay. The edge mean applies to the MNIST model on a laptop CPU, not to a camera processor.
+**Factory line.** Both systems met the 100 ms budget on average. Under sequential requests, the measured cloud throughput of 58.6 inferences per second also exceeds the 10 parts per second required. The cloud p95 of 29.4010 ms is below 100 ms, so about 95% of the measured requests completed within 29.4 ms. The maximum cloud RTT was not measured, so the experiment does not establish that every request met the deadline. The 350 ms cloud cycle in the handout's story was not reproduced: the localhost server removes WAN delay. The edge mean applies to the MNIST model on a laptop CPU, not to a camera processor.
 
-**Automotive.** The cloud path exceeded 10 ms on average, and its median (15.7820 ms) was also above 10 ms. This was a localhost measurement, so a real remote service would add WAN latency. The experiment therefore implies that a cloud round trip is a poor fit for a hard sub-10 ms safety function, and that such a function should run on the vehicle. It does not prove that any automotive detector meets the deadline, since the tested model classifies digits and the experiment excludes camera capture, the actual detector, vehicle hardware, and operating conditions. A safety claim would require end-to-end testing.
+**Automotive.** The cloud path exceeded 10 ms on average, and its median (15.7066 ms) was also above 10 ms. This was a localhost measurement, so a real remote service would add WAN latency. The experiment therefore implies that a cloud round trip is a poor fit for a hard sub-10 ms safety function, and that such a function should run on the vehicle. It does not prove that any automotive detector meets the deadline, since the tested model classifies digits and the experiment excludes camera capture, the actual detector, vehicle hardware, and operating conditions. A safety claim would require end-to-end testing.
 
 ## R2. Privacy and Data Sovereignty
 
@@ -527,12 +564,35 @@ $$
 
 ## R4. Connectivity and Resilience
 
-**Evidence.** The cloud server was stopped at the end of the Step 4a check, and the server log shows a clean shutdown. The client output while the server was stopped, and a local run during that period, were not recorded. The behavior below is therefore expected from the implementation, not a measured result of this experiment.
+**Evidence.** With the cloud server stopped, `cloud_client.py` and then `local_inference.py` were run (Listing 6). The client failed at its health check with a connection-refused error (WinError 10061), meaning that nothing was accepting connections on port 8000, and it exited with code 1 without producing a prediction. The local program completed with exit code 0 and predicted class 7 with confidence 0.9996.
 
-| Path            | Expected behavior with the server stopped                                                                                                         | Dependency                                                              |
+| Path            | Behavior with the server stopped                                                                                                                  | Dependency                                                              |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Cloud inference | The client cannot complete its health check, because no server is listening on port 8000. It stops before benchmarking and returns no prediction. | Requires a reachable endpoint and a running inference service           |
-| Edge inference  | The local script loads the saved image and model and produces a prediction without contacting the server.                                         | Requires a functioning device and local model, but no network or server |
+| Cloud inference | Observed (Listing 6): the client cannot complete its health check, because no server accepts connections on port 8000. It stops before benchmarking, sends no image, and returns no prediction (exit code 1). | Requires a reachable endpoint and a running inference service           |
+| Edge inference  | Observed (Listing 6): the local script loads the saved image and model and produces a prediction without contacting the server (exit code 0).                   | Requires a functioning device and local model, but no network or server |
+
+```text
+Benchmark failed. Check the Step 4a server at http://127.0.0.1:8000: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+Cloud exit code: 1
+
+EDGE INFERENCE RESULTS
+================================================
+Input shape     : [1, 28, 28, 1]
+Output shape    : [1, 10]
+Timed inferences: 100 (after 1 warm-up)
+Predicted class : 7
+Confidence      : 0.9996
+Mean latency    : 0.0109 ms
+Median latency  : 0.0108 ms
+p95 latency     : 0.0114 ms
+Maximum latency : 0.0192 ms
+Throughput      : 91,424 inferences/sec
+Local exit code: 0
+```
+
+*Listing 6. Cloud client and local inference runs with the cloud server stopped.*
+
+The local run demonstrates availability. Its mean latency (0.0109 ms) is a further sample of local latency; it differs from the Step 3 and Step 5 means and is not used in the latency tables or comparisons.
 
 Stopping the local server simulates a service outage, not a physical network failure. The distinction matters: a healthy network cannot compensate for a stopped service, and a healthy remote server cannot serve a disconnected client. Edge inference removes both dependencies from the immediate decision, which improves resilience to external failure. The device itself can still fail, and the lab does not implement automatic failover between the two paths.
 
@@ -578,17 +638,18 @@ The experiment does not show that the cloud is generally inferior. Cloud deploym
 - **Localhost simulation.** The server ran on the same machine, so WAN latency, congestion, and remote-hosting effects were not measured.
 - **Single input, single machine.** All benchmarks repeated one image on one laptop CPU. Latency was not measured across different images or on embedded hardware, and the laptop is not a constrained edge device.
 - **Sequential requests.** No concurrent requests were tested, so scalability and queuing behavior are unknown.
-- **Run-to-run variation.** Means differed between runs (edge 0.0116 and 0.0094 ms; cloud RTT 18.1398 and 16.4877 ms), and no repeated-run confidence intervals were computed. At microsecond scale, scheduler and call overhead are significant relative to model compute.
-- **Unattributed size reduction.** The size ratio compares a Keras archive with a quantized TFLite file, and no FP32 TFLite model was produced, so the share due to quantization alone is unknown. Quantized accuracy on the full test set was not measured, so the experiment does not show that conversion preserved accuracy beyond the one benchmark image.
+- **Run-to-run variation.** Means differed between runs (edge 0.0076, 0.0071, and 0.0109 ms in Steps 3, 5, and 6; cloud RTT 17.7325 and 17.0738 ms in Steps 4b and 5), and no repeated-run confidence intervals were computed. At microsecond scale, scheduler and call overhead are significant relative to model compute.
+- **Size and accuracy baseline.** The unquantized TFLite baseline was built in memory by a separate evaluation script and was assessed for size and test-set accuracy only. Its inference latency was not measured, so the experiment does not show whether quantization changed inference speed. Accuracy was compared on one test set, where a one-image difference (0.01 percentage points) should not be over-interpreted.
+- **Single training run.** All results come from one training run. The training script does not set a random seed, so retraining gives slightly different accuracy and confidence values.
 - **Bandwidth estimate.** The 30 FPS figure counts request bodies only and excludes HTTP headers, responses, and retransmissions.
 - **Runtime deprecation.** TensorFlow 2.21.0 emits a deprecation notice for its bundled `tf.lite.Interpreter` and recommends migration to LiteRT. The experiment used the bundled interpreter, as in the handout's fallback.
-- **Reflection analysis.** R2, R3, and R5 are based on reasoning and scenario inputs; R4 describes expected behavior, as noted.
+- **Reflection analysis.** R2, R3, and R5 are based on reasoning and scenario inputs; R4's observation covers a stopped local service on one machine, not a physical network outage.
 
 # 17. Conclusion
 
-The MNIST CNN reached 98.04% test accuracy, and dynamic-range quantization with TensorFlow Lite conversion reduced its stored size from 637,645 to 55,960 bytes (11.39 times smaller). On the same input, the edge and cloud paths both predicted digit 7. In the unified benchmark, the mean local inference latency was 0.0094 ms against a mean client RTT of 16.4877 ms through a localhost FastAPI endpoint, an edge speedup of 1,748.4 times. The separate cloud run showed that server inference accounted for only 0.39% of the RTT, and that 99.61% was request overhead. Each cloud request sent 5,687 bytes of JSON (166.61 KiB/s at 30 requests per second), whereas local inference sent no image data.
+The MNIST CNN reached 97.97% test accuracy, and dynamic-range quantization with TensorFlow Lite conversion reduced its stored size from 637,645 to 55,960 bytes (11.39 times smaller). On the full test set, the quantized model matched the unquantized baseline (97.98% versus 97.97%), so the size reduction came with no measurable accuracy loss. On the same input, the edge and cloud paths both predicted digit 7. In the unified benchmark, the mean local inference latency was 0.0071 ms against a mean client RTT of 17.0738 ms through a localhost FastAPI endpoint, an edge speedup of 2,408.2 times. The separate cloud run showed that server inference accounted for only 0.39% of the RTT, and that 99.61% was request overhead. Each cloud request sent 5,687 bytes of JSON (166.61 KiB/s at 30 requests per second), whereas local inference sent no image data. When the server was stopped, the cloud client failed with a connection-refused error while local inference continued to run.
 
-These results support the lab's central point for this model and setup: the cost of the cloud request path, not model computation, dominated cloud latency, and local inference avoided both that cost and raw-image transmission. The conclusions are limited to one image, one laptop, and a localhost server. They do not establish WAN latency, behavior under concurrency, the accuracy of the quantized model across the test set, or the suitability of any specific safety-critical system.
+These results support the lab's central point for this model and setup: the cost of the cloud request path, not model computation, dominated cloud latency, and local inference avoided both that cost and raw-image transmission. The conclusions are limited to one image, one laptop, and a localhost server. They do not establish WAN latency, behavior under concurrency, whether quantization changed inference speed, or the suitability of any specific safety-critical system.
 
 # 18. References
 

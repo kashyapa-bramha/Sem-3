@@ -1,0 +1,16 @@
+Benchmark failed. Check the Step 4a server at http://127.0.0.1:8000: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+Cloud exit code: 1
+
+EDGE INFERENCE RESULTS
+================================================
+Input shape     : [1, 28, 28, 1]
+Output shape    : [1, 10]
+Timed inferences: 100 (after 1 warm-up)
+Predicted class : 7
+Confidence      : 0.9996
+Mean latency    : 0.0109 ms
+Median latency  : 0.0108 ms
+p95 latency     : 0.0114 ms
+Maximum latency : 0.0192 ms
+Throughput      : 91,424 inferences/sec
+Local exit code: 0

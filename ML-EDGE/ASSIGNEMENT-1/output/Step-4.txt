@@ -1,0 +1,12 @@
+CLOUD INFERENCE RESULTS
+================================================
+Timed requests  : 100 (after 1 warm-up)
+Prediction      : 7
+Confidence      : 0.9996
+Server mean     : 0.0692 ms
+Server p95      : 0.0943 ms
+RTT mean        : 17.7325 ms
+RTT p95         : 30.6178 ms
+Mean overhead   : 17.6633 ms (RTT minus server compute)
+JSON payload    : 5,687 bytes/request
+Upload at 30 FPS: 166.61 KiB/s (request bodies only)

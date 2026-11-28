@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ---------------------------------------------------------------------------
+# Virtual environment
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+
+# ---------------------------------------------------------------------------
+# Environment variables / secrets
+# ---------------------------------------------------------------------------
+.env
+
+# ---------------------------------------------------------------------------
+# Testing / tooling caches
+# ---------------------------------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# ---------------------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------------------
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# IDE / OS
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Project-generated content (keep folder structure via .gitkeep)
+# Paths are relative to this file (API/), so they are prefixed with AS-1/
+# ---------------------------------------------------------------------------
+AS-1/data/raw/*
+AS-1/data/processed/*
+AS-1/data/external/*
+!AS-1/data/raw/.gitkeep
+!AS-1/data/processed/.gitkeep
+!AS-1/data/external/.gitkeep
+
+AS-1/artifacts/models/*
+AS-1/artifacts/reports/*
+AS-1/artifacts/charts/*
+!AS-1/artifacts/models/.gitkeep
+!AS-1/artifacts/reports/.gitkeep
+!AS-1/artifacts/charts/.gitkeep
+
+AS-1/logs/*
+!AS-1/logs/.gitkeep

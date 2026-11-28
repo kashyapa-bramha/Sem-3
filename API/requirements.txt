@@ -1,0 +1,38 @@
+# Assignment 1 - API Cloud Driven Solutions 
+# Packages required for the assignment
+# Use public PyPI for this installation (overrides the configured Bosch index for this run).
+--index-url https://pypi.org/simple
+
+# Data processing and numerical computation
+numpy
+pandas
+scipy
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# DataOps orchestration
+prefect
+
+# Dashboard
+streamlit
+
+# REST API development
+fastapi
+uvicorn[standard]
+requests
+
+# Configuration and environment management
+python-dotenv
+
+# Dataset and file handling
+openpyxl
+
+# Testing
+pytest

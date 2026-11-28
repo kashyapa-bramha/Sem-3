@@ -4,3 +4,6 @@ __pycache__/
 
 # Virtual environment
 .venv/
+
+# Derived Assignments
+magic_wand*/

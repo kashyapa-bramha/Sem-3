@@ -1,0 +1,25 @@
+(.venv) C:\Users\kak4bmh\Documents\GitHub\Sem-3\ML-EDGE\ASSIGNEMENT-1>python local_inference.py
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795961400.336701   39212 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795961404.372849   39212 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+C:\Users\kak4bmh\Documents\GitHub\Sem-3\ML-EDGE\ASSIGNEMENT-1\.venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+
+EDGE INFERENCE RESULTS
+================================================
+Input shape     : [1, 28, 28, 1]
+Output shape    : [1, 10]
+Timed inferences: 100 (after 1 warm-up)
+Predicted class : 7
+Confidence      : 0.9992
+Mean latency    : 0.0160 ms
+Median latency  : 0.0152 ms
+p95 latency     : 0.0194 ms
+Maximum latency : 0.0299 ms
+Throughput      : 62,563 inferences/sec

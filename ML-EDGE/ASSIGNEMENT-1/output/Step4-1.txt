@@ -1,0 +1,122 @@
+(.venv) C:\Users\kak4bmh\Documents\GitHub\Sem-3\ML-EDGE\ASSIGNEMENT-1>python cloud_server.py
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795961461.034524   41968 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795961464.779569   41968 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+INFO:     Started server process [36860]
+INFO:     Waiting for application startup.
+C:\Users\kak4bmh\Documents\GitHub\Sem-3\ML-EDGE\ASSIGNEMENT-1\.venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:64190 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64191 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64192 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64193 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64194 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64195 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64196 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64197 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64198 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64199 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64200 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64201 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64202 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64203 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64205 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64207 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64208 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64209 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64210 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64211 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64212 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64213 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64214 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64215 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64216 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64217 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64218 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64219 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64220 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64221 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64222 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64223 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64224 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64225 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64226 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64227 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64229 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64230 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64231 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64232 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64233 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64234 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64235 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64236 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64237 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64238 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64239 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64240 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64241 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64243 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64244 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64245 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64246 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64247 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64248 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64249 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64250 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64251 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64252 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64253 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64254 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64255 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64256 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64257 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64258 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64259 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64260 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64261 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64262 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64263 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64264 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64265 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64266 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64267 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64268 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64269 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64270 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64271 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64272 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64273 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64274 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64275 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64276 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64277 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64278 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64279 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64280 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64281 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64282 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64283 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64284 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64285 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64286 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64287 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64288 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64289 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64290 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64291 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64292 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64293 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64294 - "POST /infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64295 - "POST /infer HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [36860]

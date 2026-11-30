@@ -1,11 +1,12 @@
+(.venv) C:\Users\kak4bmh\Documents\GitHub\Sem-3\ML-EDGE\ASSIGNEMENT-1>python build_model.py
 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1795336092.405708   36500 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795961272.257288   42256 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1795336096.783654   36500 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795961275.967355   42256 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
 Training samples: 60,000
 Test samples: 10,000
-I0000 00:00:1795336098.891103   36500 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
-To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuildTensorFlow with the appropriate compiler flags.
+I0000 00:00:1795961277.657254   42256 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
 Model: "mnist_cnn"
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
 ┃ Layer (type)                         ┃ Output Shape                ┃         Param # ┃
@@ -23,18 +24,18 @@ Model: "mnist_cnn"
  Total params: 50,618 (197.73 KB)
  Trainable params: 50,618 (197.73 KB)
  Non-trainable params: 0 (0.00 B)
-WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even ifCUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
 Epoch 1/5
-844/844 ━━━━━━━━━━━━━━━━━━━━ 7s 7ms/step - accuracy: 0.9005 - loss: 0.3524 - val_accuracy: 0.9697 - val_loss: 0.1153
+844/844 ━━━━━━━━━━━━━━━━━━━━ 8s 9ms/step - accuracy: 0.8907 - loss: 0.3665 - val_accuracy: 0.9573 - val_loss: 0.1523
 Epoch 2/5
-844/844 ━━━━━━━━━━━━━━━━━━━━ 6s 7ms/step - accuracy: 0.9637 - loss: 0.1236 - val_accuracy: 0.9800 - val_loss: 0.0757
+844/844 ━━━━━━━━━━━━━━━━━━━━ 7s 8ms/step - accuracy: 0.9567 - loss: 0.1486 - val_accuracy: 0.9728 - val_loss: 0.1019
 Epoch 3/5
-844/844 ━━━━━━━━━━━━━━━━━━━━ 6s 7ms/step - accuracy: 0.9752 - loss: 0.0830 - val_accuracy: 0.9825 - val_loss: 0.0616
+844/844 ━━━━━━━━━━━━━━━━━━━━ 7s 8ms/step - accuracy: 0.9691 - loss: 0.1032 - val_accuracy: 0.9760 - val_loss: 0.0835
 Epoch 4/5
-844/844 ━━━━━━━━━━━━━━━━━━━━ 6s 7ms/step - accuracy: 0.9804 - loss: 0.0647 - val_accuracy: 0.9842 - val_loss: 0.0576
+844/844 ━━━━━━━━━━━━━━━━━━━━ 10s 8ms/step - accuracy: 0.9750 - loss: 0.0828 - val_accuracy: 0.9792 - val_loss: 0.0730
 Epoch 5/5
-844/844 ━━━━━━━━━━━━━━━━━━━━ 6s 7ms/step - accuracy: 0.9834 - loss: 0.0533 - val_accuracy: 0.9855 - val_loss: 0.0547
+844/844 ━━━━━━━━━━━━━━━━━━━━ 7s 8ms/step - accuracy: 0.9790 - loss: 0.0684 - val_accuracy: 0.9778 - val_loss: 0.0786
 
-Test accuracy: 0.9797 (97.97%)
+Test accuracy: 0.9755 (97.55%)
 Model saved to C:\Users\kak4bmh\Documents\GitHub\Sem-3\ML-EDGE\ASSIGNEMENT-1\mnist_model.keras
 Test sample saved to C:\Users\kak4bmh\Documents\GitHub\Sem-3\ML-EDGE\ASSIGNEMENT-1\test_sample.npy (true label: 7)

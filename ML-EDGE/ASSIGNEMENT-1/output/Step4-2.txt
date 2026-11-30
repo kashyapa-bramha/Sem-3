@@ -1,0 +1,15 @@
+
+(.venv) C:\Users\kak4bmh\Documents\GitHub\Sem-3\ML-EDGE\ASSIGNEMENT-1>python cloud_client.py
+
+CLOUD INFERENCE RESULTS
+================================================
+Timed requests  : 100 (after 1 warm-up)
+Prediction      : 7
+Confidence      : 0.9992
+Server mean     : 0.1060 ms
+Server p95      : 0.1607 ms
+RTT mean        : 22.3463 ms
+RTT p95         : 32.6663 ms
+Mean overhead   : 22.2403 ms (RTT minus server compute)
+JSON payload    : 5,687 bytes/request
+Upload at 30 FPS: 166.61 KiB/s (request bodies only)

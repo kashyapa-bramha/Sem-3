@@ -1,0 +1,36 @@
+(.venv) C:\Users\kak4bmh\Documents\GitHub\Sem-3\ML-EDGE\ASSIGNEMENT-1>python convert_to_tflite.py
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795961362.109217   18428 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795961366.210265   18428 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795961368.079428   18428 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+Saved artifact at 'C:\Users\kak4bmh\AppData\Local\Temp\tmpl7q93zzv'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='input_layer')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  1961583674576: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1961583675728: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1961583677456: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1961583676112: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1961583679184: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  1961583679952: TensorSpec(shape=(), dtype=tf.resource, name=None)
+W0000 00:00:1795961368.792634   18428 tf_tfl_flatbuffer_helpers.cc:364] Ignored output_format.
+W0000 00:00:1795961368.792911   18428 tf_tfl_flatbuffer_helpers.cc:367] Ignored drop_control_dependency.
+I0000 00:00:1795961368.794186   18428 reader.cc:83] Reading SavedModel from: C:\Users\kak4bmh\AppData\Local\Temp\tmpl7q93zzv
+I0000 00:00:1795961368.795581   18428 reader.cc:52] Reading meta graph with tags { serve }
+I0000 00:00:1795961368.795785   18428 reader.cc:147] Reading SavedModel debug info (if present) from: C:\Users\kak4bmh\AppData\Local\Temp\tmpl7q93zzv
+I0000 00:00:1795961368.804533   18428 mlir_graph_optimization_pass.cc:437] MLIR V1 optimization pass is not enabled
+I0000 00:00:1795961368.805310   18428 loader.cc:236] Restoring SavedModel bundle.
+I0000 00:00:1795961368.839284   18428 loader.cc:220] Running initialization op on SavedModel bundle at path: C:\Users\kak4bmh\AppData\Local\Temp\tmpl7q93zzv
+I0000 00:00:1795961368.849657   18428 loader.cc:471] SavedModel load for tags { serve }; Status: success: OK. Took 55492 microseconds.
+I0000 00:00:1795961368.862732   18428 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+
+Conversion complete: C:\Users\kak4bmh\Documents\GitHub\Sem-3\ML-EDGE\ASSIGNEMENT-1\model.tflite
+Original Keras model: 637,645 bytes (622.7 KiB)
+TFLite model: 55,960 bytes (54.6 KiB)
+Compression ratio (Keras / TFLite): 11.39x

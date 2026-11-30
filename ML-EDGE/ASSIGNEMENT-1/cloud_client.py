@@ -14,7 +14,7 @@ def main():
     # Use the same normalized image as the edge benchmark, not a random substitute.
     sample_path = Path(__file__).with_name("test_sample.npy")
     if not sample_path.is_file():
-        raise SystemExit(f"Missing Step 1 sample: {sample_path}. Restore it before benchmarking.")
+        raise FileNotFoundError(f"Missing Step 1 sample: {sample_path}. Restore it before benchmarking.")
     sample = np.load(sample_path, allow_pickle=False)
     payload = {"data": sample.flatten().tolist()}
     infer_url = f"{SERVER_URL}/infer"
@@ -41,7 +41,7 @@ def main():
             rtt_times.append(elapsed_ms)
             server_times.append(result["server_latency_ms"])
     except requests.RequestException as error:
-        raise SystemExit(f"Benchmark failed. Check the Step 4a server at {SERVER_URL}: {error}") from error
+        raise RuntimeError(f"Benchmark failed. Check the Step 4a server at {SERVER_URL}: {error}") from error
 
     # RTT minus server compute includes HTTP handling and serialization, not just transit.
     rtt_ms = np.asarray(rtt_times)

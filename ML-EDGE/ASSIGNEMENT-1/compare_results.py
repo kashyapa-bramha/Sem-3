@@ -52,7 +52,7 @@ def main():
     assignment_dir = Path(__file__).resolve().parent
     sample_path = assignment_dir / "test_sample.npy"
     if not sample_path.is_file():
-        raise SystemExit(f"Missing Step 1 sample: {sample_path}. Restore it before benchmarking.")
+        raise FileNotFoundError(f"Missing Step 1 sample: {sample_path}. Restore it before benchmarking.")
     sample = np.load(sample_path, allow_pickle=False)
 
     try:
@@ -63,7 +63,7 @@ def main():
         edge, edge_prediction = benchmark_edge(assignment_dir / "model.tflite", sample)
         cloud, cloud_prediction, payload_bytes = benchmark_cloud(sample)
     except requests.RequestException as error:
-        raise SystemExit(f"Comparison failed. Check the Step 4a server at {SERVER_URL}: {error}") from error
+        raise RuntimeError(f"Comparison failed. Check the Step 4a server at {SERVER_URL}: {error}") from error
 
     edge_mean, cloud_mean = edge.mean(), cloud.mean()
     print(f"\n{ITERATIONS} timed inferences per path after 1 untimed warm-up each")

@@ -3,6 +3,7 @@
 from pathlib import Path
 
 import numpy as np
+import matplotlib.pyplot as plt
 import tensorflow as tf
 
 
@@ -35,7 +36,7 @@ def main():
     model.compile(optimizer="adam", loss="sparse_categorical_crossentropy", metrics=["accuracy"])
 
     # Reserve 10% of the training set for validation; leave the test set untouched.
-    model.fit(x_train, y_train, epochs=5, batch_size=64, validation_split=0.1, verbose=1)
+    history = model.fit(x_train, y_train, epochs=5, batch_size=64, validation_split=0.1, verbose=1)
 
     # Measure accuracy on digits the model did not use for training or validation.
     _, accuracy = model.evaluate(x_test, y_test, verbose=0)
@@ -47,6 +48,23 @@ def main():
     np.save(output_dir / "test_sample.npy", x_test[:1])
     print(f"Model saved to {output_dir / 'mnist_model.keras'}")
     print(f"Test sample saved to {output_dir / 'test_sample.npy'} (true label: {y_test[0]})")
+
+    # Visualisation: training and validation curves from the five epochs.
+    epochs = range(1, len(history.history["loss"]) + 1)
+    fig, (ax_loss, ax_acc) = plt.subplots(1, 2, figsize=(10, 3.5))
+    ax_loss.plot(epochs, history.history["loss"], marker="o", label="Training")
+    ax_loss.plot(epochs, history.history["val_loss"], marker="o", label="Validation")
+    ax_loss.set(title="Loss", xlabel="Epoch", ylabel="Sparse categorical cross-entropy")
+    ax_acc.plot(epochs, history.history["accuracy"], marker="o", label="Training")
+    ax_acc.plot(epochs, history.history["val_accuracy"], marker="o", label="Validation")
+    ax_acc.set(title="Accuracy", xlabel="Epoch", ylabel="Accuracy")
+    for axis in (ax_loss, ax_acc):
+        axis.set_xticks(list(epochs))
+        axis.legend()
+        axis.grid(alpha=0.3)
+    fig.suptitle(f"MNIST CNN training (test accuracy {accuracy:.2%})")
+    fig.tight_layout()
+    plt.show()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,207 @@
+[
+  {
+    "id": "COD-01", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "refactoring",
+    "instruction": "Define refactoring and describe how Martin Fowler characterises the process.",
+    "parts": [
+      {"doc": "02", "anchor": "A term denoting the improvement of software units", "under": "Refactoring", "n": 1},
+      {"doc": "04", "anchor": "Refactoring is the controlled process of altering the existing software", "n": 3}
+    ]
+  },
+  {
+    "id": "COD-02", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "refactoring and redesign",
+    "instruction": "How does the glossary distinguish refactoring from redesign?",
+    "parts": [
+      {"doc": "02", "anchor": "A term denoting the improvement of software units", "under": "Refactoring", "n": 1, "label": "Refactoring"},
+      {"doc": "02", "anchor": "The alteration of software units in such a way that they fulfill a similar purpose", "under": "Redesign", "n": 2, "label": "Redesign"}
+    ]
+  },
+  {
+    "id": "COD-03", "area": "Coding best practices", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "iterative development",
+    "instruction": "Explain the idea behind iterative development as Martin Fowler's article on refactoring presents it.",
+    "parts": [{"doc": "04", "anchor": "If you have worked with objects for any length of time", "n": 4}]
+  },
+  {
+    "id": "COD-04", "area": "Coding best practices", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "semantics-preserving transformation",
+    "instruction": "Explain what a semantics-preserving transformation is, using the extract method refactoring as the example.",
+    "parts": [{"doc": "04", "anchor": "The essence of the tools-based approach", "n": 4}]
+  },
+  {
+    "id": "COD-05", "area": "Coding best practices", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "manual refactoring",
+    "instruction": "What two principles does manual refactoring boil down to, and why are tests important when refactoring by hand?",
+    "parts": [
+      {"doc": "04", "anchor": "Although manual refactoring is not as easy", "n": 2},
+      {"doc": "04", "anchor": "With manual refactoring you need to have a battery of tests", "n": 3}
+    ]
+  },
+  {
+    "id": "COD-06", "area": "Coding best practices", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "refactoring to understand code",
+    "instruction": "How can developers make code understandable without relying on many comments?",
+    "parts": [
+      {"doc": "04", "anchor": "Refactoring to understand code is an important part", "n": 1},
+      {"doc": "04", "anchor": "Of course, you can do a similar thing by commenting", "n": 3}
+    ]
+  },
+  {
+    "id": "COD-07", "area": "Coding best practices", "category": "Advantages and disadvantages", "complexity": "advanced",
+    "concept": "value of refactoring",
+    "instruction": "What advantages does Martin Fowler claim for refactoring in the development process?",
+    "parts": [
+      {"doc": "04", "anchor": "Its great strength is that it works on existing software", "n": 4},
+      {"doc": "04", "anchor": "When working with new code, it gives developers", "n": 3}
+    ]
+  },
+  {
+    "id": "COD-08", "area": "Coding best practices", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "refactoring",
+    "instruction": "Should a team set aside separate time for refactoring?",
+    "parts": [{"doc": "04", "anchor": "Thus I don't recommend setting aside time to refactoring", "n": 3}]
+  },
+  {
+    "id": "COD-09", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "KISS",
+    "instruction": "What does the KISS principle encourage in software development?",
+    "parts": [{"doc": "02", "anchor": "KISS (\"Keep It Simple, Stupid\")", "under": "KISS", "n": 2}]
+  },
+  {
+    "id": "COD-10", "area": "Coding best practices", "category": "Comparison between design principles", "complexity": "intermediate",
+    "concept": "KISS and YAGNI",
+    "instruction": "How are the KISS and YAGNI principles similar in their goals?",
+    "parts": [
+      {"doc": "02", "anchor": "KISS (\"Keep It Simple, Stupid\")", "under": "KISS", "n": 2},
+      {"doc": "02", "anchor": "YAGNI (\"You Ain't Gonna Need It\")", "under": "YAGNI", "n": 2}
+    ]
+  },
+  {
+    "id": "COD-11", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "essential and accidental complexity",
+    "instruction": "Contrast essential and accidental complexity and say which one architects should try to reduce.",
+    "parts": [
+      {"doc": "02", "anchor": "Essential complexity is the core of the problem", "under": "Complexity", "bullets": 2, "join": "line"},
+      {"doc": "02", "anchor": "Architects shall strive to reduce accidental complexity", "under": "Complexity", "n": 1}
+    ]
+  },
+  {
+    "id": "COD-12", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "cyclomatic complexity",
+    "instruction": "Describe what cyclomatic complexity measures and how it relates to the number of defects.",
+    "parts": [{"doc": "02", "anchor": "Quantitative measure, number of independent paths", "under": "Cyclomatic Complexity", "n": 4}]
+  },
+  {
+    "id": "COD-13", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "unit test",
+    "instruction": "Define a unit test and say what a unit can be.",
+    "parts": [
+      {"doc": "02", "anchor": "Test of the smallest testable parts of system", "under": "Unit Test", "n": 1},
+      {"doc": "02", "anchor": "Depending on implementation technology, a unit might be", "under": "Unit Test", "n": 1}
+    ]
+  },
+  {
+    "id": "COD-14", "area": "Coding best practices", "category": "Comparison between design principles", "complexity": "advanced",
+    "concept": "coupling and cohesion",
+    "instruction": "Define coupling and cohesion in software design and explain how they are related.",
+    "parts": [
+      {"doc": "02", "anchor": "Coupling is the kind and degree of interdependence", "under": "Coupling", "n": 1},
+      {"doc": "02", "anchor": "The degree to which elements of a building block", "under": "Cohesion", "n": 2, "label": "Cohesion"},
+      {"doc": "02", "anchor": "Coupling is usually contrasted with cohesion", "under": "Coupling", "n": 4}
+    ]
+  },
+  {
+    "id": "COD-15", "area": "Coding best practices", "category": "Practical design recommendations", "complexity": "basic",
+    "concept": "high cohesion",
+    "instruction": "Why should designers strive for high cohesion?",
+    "parts": [{"doc": "02", "anchor": "In cohesive systems, functionality is strongly related", "under": "Cohesion", "n": 3}]
+  },
+  {
+    "id": "COD-16", "area": "Coding best practices", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "low coupling",
+    "instruction": "Why should designers aim for low coupling between building blocks?",
+    "parts": [{"doc": "02", "anchor": "You should always aim for low coupling", "under": "Coupling", "n": 4}]
+  },
+  {
+    "id": "COD-17", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "categories of coupling",
+    "instruction": "Which categories of coupling should software architects be able to differentiate, according to the iSAQB Foundation curriculum?",
+    "parts": [
+      {"doc": "01", "anchor": "Software architects understand dependencies and coupling between building blocks", "n": 2},
+      {"doc": "01", "anchor": "can differentiate between at least the following categories of coupling", "bullets": 4, "join": "line"}
+    ]
+  },
+  {
+    "id": "COD-18", "area": "Coding best practices", "category": "Practical design recommendations", "complexity": "advanced",
+    "concept": "interfaces",
+    "instruction": "What characteristics should a well-designed interface have, according to the iSAQB Foundation curriculum?",
+    "parts": [
+      {"doc": "01", "anchor": "Software architects know the critical importance of interfaces", "under": "LG 03-07", "n": 2},
+      {"doc": "01", "anchor": "They know:", "under": "LG 03-07", "n": 1, "join": "line"},
+      {"doc": "01", "anchor": "desired characteristics of interfaces", "bullets": 4, "join": "line"}
+    ]
+  },
+  {
+    "id": "COD-19", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "information hiding",
+    "instruction": "Which design or implementation decisions should the information hiding principle keep hidden, and what does it separate?",
+    "parts": [
+      {"doc": "02", "anchor": "A fundamental principle in software design", "under": "Information Hiding", "n": 1},
+      {"doc": "02", "anchor": "Separates interface from implementation", "under": "Information Hiding", "n": 1, "join": "same"}
+    ]
+  },
+  {
+    "id": "COD-20", "area": "Coding best practices", "category": "Comparison between design principles", "complexity": "intermediate",
+    "concept": "information hiding and encapsulation",
+    "instruction": "How are information hiding and encapsulation related?",
+    "parts": [
+      {"doc": "02", "anchor": "The term encapsulation is often used interchangeably", "under": "Information Hiding", "n": 1},
+      {"doc": "02", "anchor": "Encapsulation has two slightly distinct notions", "under": "Encapsulation", "n": 1},
+      {"doc": "02", "anchor": "restricting access to some of the object's components", "under": "Encapsulation", "bullets": 2, "join": "line"},
+      {"doc": "02", "anchor": "Encapsulation is a mechanism for information hiding", "under": "Encapsulation", "n": 1}
+    ]
+  },
+  {
+    "id": "COD-21", "area": "Coding best practices", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "make illegal states unrepresentable",
+    "instruction": "What does the design principle \"make illegal states unrepresentable\" recommend?",
+    "parts": [{"doc": "02", "anchor": "This design principle ensures that states cannot occur", "under": "Make Illegal States Unrepresentable", "n": 3}]
+  },
+  {
+    "id": "COD-22", "area": "Coding best practices", "category": "Identification of design violations", "complexity": "advanced",
+    "concept": "poor coding practices",
+    "instruction": "How can poor coding practices, such as copying code, undermine a good architecture?",
+    "parts": [{"doc": "05", "anchor": "Decision-making in a software-intensive system is continuous", "under": "4 Towards a Reflective Practice", "n": 2}]
+  },
+  {
+    "id": "COD-23", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "modular programming",
+    "instruction": "Define modular programming and say what the interfaces of modules express.",
+    "parts": [
+      {"doc": "02", "anchor": "Software design technique that separates the functionality", "under": "Modular Programming", "n": 1},
+      {"doc": "02", "anchor": "Modules have interfaces expressing the elements provided and required", "under": "Modular Programming", "n": 2}
+    ]
+  },
+  {
+    "id": "COD-24", "area": "Coding best practices", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "Goodhart's law",
+    "instruction": "State Goodhart's law and the reasoning behind it.",
+    "parts": [{"doc": "02", "anchor": "Goodharts Law (named after British economist", "under": "Goodharts Law", "n": 2}]
+  },
+  {
+    "id": "COD-25", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "Hyrum's law",
+    "instruction": "What does Hyrum's law say about the observable behavior of an interface that has many consumers?",
+    "parts": [{"doc": "02", "anchor": "Hyrums Law (named after Google engineer", "under": "Hyrums Law", "n": 2}]
+  },
+  {
+    "id": "COD-26", "area": "Coding best practices", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "design principles",
+    "instruction": "What are design principles, and what can \"better\" mean when they are applied?",
+    "parts": [
+      {"doc": "02", "anchor": "Set of guidelines that helps software developers", "under": "Design Principle", "n": 1},
+      {"doc": "02", "anchor": "low coupling.", "under": "Design Principle", "bullets": 4, "join": "line"}
+    ]
+  }
+]

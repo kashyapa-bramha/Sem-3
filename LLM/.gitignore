@@ -1,0 +1,48 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Notebook / editor artifacts
+.ipynb_checkpoints/
+.vscode/
+
+# Hugging Face and other model caches (should live outside the project anyway)
+.cache/
+huggingface/
+hf_cache/
+
+# Base model weights: only LoRA adapters under models/adapters/ are tracked
+models/*
+!models/adapters/
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.onnx
+!models/adapters/**
+
+# Training scratch: intermediate trainer checkpoints, logs, temporary files
+checkpoint-*/
+runs/
+wandb/
+logs/
+tmp/
+temp/
+*.tmp
+*.log
+*.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

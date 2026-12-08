@@ -1,0 +1,186 @@
+[
+  {
+    "id": "SOL-01", "area": "SOLID principles", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "SOLID principles",
+    "instruction": "Spell out the SOLID acronym and state what these principles are meant to achieve.",
+    "parts": [{"doc": "02", "anchor": "SOLID (single responsibility", "under": "S.O.L.I.D. principles", "n": 2}]
+  },
+  {
+    "id": "SOL-02", "area": "SOLID principles", "category": "Explanation of principles", "complexity": "basic",
+    "concept": "Single Responsibility Principle",
+    "instruction": "Explain how the Single Responsibility Principle applies to the elements of a system or architecture.",
+    "parts": [
+      {"doc": "02", "anchor": "Each element within a system", "under": "Single Responsibility Principle"},
+      {"doc": "02", "anchor": "Cohesion is sometimes considered", "under": "Single Responsibility Principle", "join": "same"}
+    ]
+  },
+  {
+    "id": "SOL-03", "area": "SOLID principles", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "Single Responsibility Principle",
+    "instruction": "Quote the single-responsibility principle as the SEI report on holistic architecture analysis words it.",
+    "parts": [{"doc": "05", "anchor": "single-responsibility principle:", "under": "5 Architecture and Multiple"}]
+  },
+  {
+    "id": "SOL-04", "area": "SOLID principles", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Open/Closed Principle",
+    "instruction": "State the Open/Closed Principle and how it can be implemented.",
+    "parts": [{"doc": "02", "anchor": "Software entities", "under": "Open-Close-Principle", "n": "rest"}]
+  },
+  {
+    "id": "SOL-05", "area": "SOLID principles", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "open-closed principle",
+    "instruction": "According to the SEI report, what does the open-closed principle mean for extending a class?",
+    "parts": [{"doc": "05", "anchor": "open-closed principle:", "under": "5 Architecture and Multiple", "n": 2}]
+  },
+  {
+    "id": "SOL-06", "area": "SOLID principles", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Liskov Substitution Principle",
+    "instruction": "What does the Liskov Substitution Principle require when inheritance is used?",
+    "parts": [{"doc": "02", "anchor": "Refers to object-oriented programming", "under": "Liskov Substitution Principle", "n": "rest"}]
+  },
+  {
+    "id": "SOL-07", "area": "SOLID principles", "category": "Identification of design violations", "complexity": "intermediate",
+    "concept": "Liskov substitution principle",
+    "instruction": "In an object-oriented program, replacing a reference to a class with an instance of one of its subclasses changes how the program behaves. Which principle is being violated, and what does it require?",
+    "parts": [{"doc": "05", "anchor": "Liskov substitution principle:", "under": "5 Architecture and Multiple", "n": 2}]
+  },
+  {
+    "id": "SOL-08", "area": "SOLID principles", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Interface Segregation Principle",
+    "instruction": "Describe how the Interface Segregation Principle changes the way large interfaces are designed.",
+    "parts": [{"doc": "02", "anchor": "Building blocks (classes, components) should not be forced", "under": "Interface Segregation Principle", "n": "rest"}]
+  },
+  {
+    "id": "SOL-09", "area": "SOLID principles", "category": "Identification of design violations", "complexity": "intermediate",
+    "concept": "interface segregation principle",
+    "instruction": "A class implements one large general-purpose interface although it only uses a few of the methods. What does the interface segregation principle recommend instead?",
+    "parts": [{"doc": "05", "anchor": "interface segregation principle:", "under": "5 Architecture and Multiple", "n": 2}]
+  },
+  {
+    "id": "SOL-10", "area": "SOLID principles", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Dependency Inversion Principle",
+    "instruction": "In software design, what does the Dependency Inversion Principle say about the relationship between high-level and low-level elements?",
+    "parts": [{"doc": "02", "anchor": "High level (abstract) elements", "under": "Dependency Inversion Principle", "n": 2}]
+  },
+  {
+    "id": "SOL-11", "area": "SOLID principles", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "dependency inversion principle",
+    "instruction": "How is the dependency inversion principle worded in the SEI report on holistic architecture analysis?",
+    "parts": [{"doc": "05", "anchor": "dependency inversion principle:", "under": "5 Architecture and Multiple", "n": "rest"}]
+  },
+  {
+    "id": "SOL-12", "area": "SOLID principles", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "Dependency Injection",
+    "instruction": "Explain how dependency injection works and how it supports the dependency inversion principle.",
+    "parts": [{"doc": "02", "anchor": "Instead of having your objects", "under": "Dependency Injection", "n": "rest"}]
+  },
+  {
+    "id": "SOL-13", "area": "SOLID principles", "category": "Comparison between design principles", "complexity": "advanced",
+    "concept": "package principles and SOLID principles",
+    "instruction": "Contrast the package principles with the SOLID principles and name the goals the two sets share.",
+    "parts": [
+      {"doc": "02", "anchor": "Whereas the SOLID principles target", "under": "Package Principles"},
+      {"doc": "02", "anchor": "Package and SOLID principles share", "under": "Package Principles"},
+      {"doc": "02", "anchor": "While Martin expressed the Package Principles", "under": "Package Principles", "n": 2}
+    ]
+  },
+  {
+    "id": "SOL-14", "area": "SOLID principles", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "package principles",
+    "instruction": "Which six package principles did Robert C. Martin define for structuring software systems?",
+    "parts": [
+      {"doc": "02", "anchor": "Fundamental principles for designing the structure", "under": "Package Principles"},
+      {"doc": "02", "anchor": "Reuse/Release Equivalence Principle (REP)", "under": "Package Principles", "bullets": 6, "join": "line"}
+    ]
+  },
+  {
+    "id": "SOL-15", "area": "SOLID principles", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "Acyclic Dependencies Principle",
+    "instruction": "Describe what the Acyclic Dependencies Principle demands and why dependency cycles are a problem.",
+    "parts": [
+      {"doc": "02", "anchor": "It demands that there be no cycles", "under": "Acyclic Dependencies Principle", "label": "Acyclic Dependencies Principle"},
+      {"doc": "02", "anchor": "Avoiding dependence cycles is essential", "under": "Acyclic Dependencies Principle"}
+    ]
+  },
+  {
+    "id": "SOL-16", "area": "SOLID principles", "category": "Comparison between design principles", "complexity": "advanced",
+    "concept": "Common Closure Principle",
+    "instruction": "In what way does the Common Closure Principle relate to the Single Responsibility Principle, and what does it imply for cohesion and coupling?",
+    "parts": [
+      {"doc": "02", "anchor": "It directly and explicitly restates", "under": "Common Closure Principle", "label": "Common Closure Principle"},
+      {"doc": "02", "anchor": "The subcomponents of a component should ideally", "under": "Common Closure Principle"},
+      {"doc": "02", "anchor": "This principle leads to highly cohesive components", "under": "Common Closure Principle", "n": 3}
+    ]
+  },
+  {
+    "id": "SOL-17", "area": "SOLID principles", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "Common Reuse Principle",
+    "instruction": "Which classes belong together in one component according to the Common Reuse Principle?",
+    "parts": [
+      {"doc": "02", "anchor": "The subcomponents (classes) of a component should be exactly", "under": "Common Reuse Principle", "n": 3},
+      {"doc": "02", "anchor": "This obviously echoes the Single Responsibility Principle", "under": "Common Reuse Principle", "n": 2}
+    ]
+  },
+  {
+    "id": "SOL-18", "area": "SOLID principles", "category": "Identification of design violations", "complexity": "advanced",
+    "concept": "Stable Dependencies Principle",
+    "instruction": "A component has many clients and also depends on many other components. Why is that a design warning sign?",
+    "parts": [
+      {"doc": "02", "anchor": "So with regard to dependence, a component with many clients", "under": "Stable Dependencies Principle", "n": 3}
+    ]
+  },
+  {
+    "id": "SOL-19", "area": "SOLID principles", "category": "Comparison between design principles", "complexity": "advanced",
+    "concept": "Stable Dependencies Principle",
+    "instruction": "Summarise what the Stable Dependencies Principle demands about frequently changing components and how stability is judged.",
+    "parts": [
+      {"doc": "02", "anchor": "It demands that frequently changing components", "under": "Stable Dependencies Principle", "label": "Stable Dependencies Principle"},
+      {"doc": "02", "anchor": "A component that is heavily depended on by others", "under": "Stable Dependencies Principle", "n": 2}
+    ]
+  },
+  {
+    "id": "SOL-20", "area": "SOLID principles", "category": "Comparison between design principles", "complexity": "advanced",
+    "concept": "Stable Abstractions Principle",
+    "instruction": "How are the Stable Dependencies Principle and the Stable Abstractions Principle related to the Dependency Inversion Principle?",
+    "parts": [
+      {"doc": "02", "anchor": "The SAP is closely related to the SDP", "under": "Stable Abstractions Principle", "n": 3, "label": "Stable Abstractions Principle"}
+    ]
+  },
+  {
+    "id": "SOL-21", "area": "SOLID principles", "category": "Comparison between design principles", "complexity": "intermediate",
+    "concept": "Single Responsibility Principle and Separation of Concerns",
+    "instruction": "How are the Single Responsibility Principle and Separation of Concerns similar?",
+    "parts": [
+      {"doc": "02", "anchor": "Each element within a system", "under": "Single Responsibility Principle", "label": "Single Responsibility Principle"},
+      {"doc": "02", "anchor": "Any element of an architecture should have exclusivity", "under": "Separation of Concerns", "label": "Separation of Concerns"},
+      {"doc": "02", "anchor": "Similar to the Single Responsibility Principle", "under": "Separation of Concerns", "join": "same"}
+    ]
+  },
+  {
+    "id": "SOL-22", "area": "SOLID principles", "category": "Explanation of principles", "complexity": "advanced",
+    "concept": "SOLID principles",
+    "instruction": "Why can a single decision such as giving a class one responsibility benefit several quality concerns at once?",
+    "parts": [{"doc": "05", "anchor": "Systems that are well decoupled and cohesive", "under": "5 Architecture and Multiple", "n": 3}]
+  },
+  {
+    "id": "SOL-23", "area": "SOLID principles", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "SOLID principles",
+    "instruction": "List the five SOLID principles with the short statement the SEI report gives for each, and say what they achieve.",
+    "parts": [
+      {"doc": "05", "anchor": "single-responsibility principle:", "under": "5 Architecture and Multiple", "bullets": 5},
+      {"doc": "05", "anchor": "These principles are all specific ways of achieving", "under": "5 Architecture and Multiple", "n": 2}
+    ]
+  },
+  {
+    "id": "SOL-24", "area": "SOLID principles", "category": "Identification of design violations", "complexity": "intermediate",
+    "concept": "rigidity, fragility and immobility",
+    "instruction": "Explain rigidity, fragility and immobility as symptoms of a degraded software design.",
+    "parts": [{"doc": "02", "anchor": "avoid Rigidity:", "under": "Design Principle", "bullets": 3}]
+  },
+  {
+    "id": "SOL-25", "area": "SOLID principles", "category": "Identification of design violations", "complexity": "intermediate",
+    "concept": "fragility and immobility",
+    "instruction": "Changing one element keeps causing unexpected defects in other elements, and another element cannot be reused because it is entangled with the rest of the system. Which design problems do these describe?",
+    "parts": [{"doc": "02", "anchor": "avoid Fragility:", "under": "Design Principle", "bullets": 2}]
+  }
+]

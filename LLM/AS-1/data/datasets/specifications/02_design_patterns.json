@@ -1,0 +1,199 @@
+[
+  {
+    "id": "PAT-01", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "design pattern",
+    "instruction": "How would you define a design pattern in software engineering?",
+    "parts": [{"doc": "02", "anchor": "General or generic reusable solution", "under": "Design Pattern", "n": 2}]
+  },
+  {
+    "id": "PAT-02", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Adapter pattern",
+    "instruction": "What problem does the Adapter design pattern solve?",
+    "parts": [{"doc": "02", "anchor": "The adapter is a design pattern", "under": "Adapter", "n": "rest"}]
+  },
+  {
+    "id": "PAT-03", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Facade pattern",
+    "instruction": "Describe the Facade pattern and what it offers to the clients of a complex building block.",
+    "parts": [{"doc": "02", "anchor": "Structural design pattern", "under": "Facade", "n": 2}]
+  },
+  {
+    "id": "PAT-04", "area": "Design patterns", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "Proxy pattern",
+    "instruction": "Describe how the Proxy pattern works and what extra functionality a proxy can provide.",
+    "parts": [{"doc": "02", "anchor": "(Design pattern) \"A wrapper or agent object", "under": "Proxy", "n": 4, "strip_prefix": "(Design pattern) "}]
+  },
+  {
+    "id": "PAT-05", "area": "Design patterns", "category": "Comparison between design patterns", "complexity": "advanced",
+    "concept": "Observer pattern and Model-View-Controller",
+    "instruction": "How are the Observer design pattern and the Model-View-Controller architectural pattern related?",
+    "parts": [
+      {"doc": "02", "anchor": "The Observer pattern is a key pattern to complement", "under": "Observer", "label": "Observer"},
+      {"doc": "02", "anchor": "Architecture pattern, often used to implement user interfaces.", "under": "Model-View-Controller", "n": 2, "label": "Model-View-Controller"},
+      {"doc": "02", "anchor": "Model manages data and logic of the system", "under": "Model-View-Controller", "bullets": 3, "join": "line"}
+    ]
+  },
+  {
+    "id": "PAT-06", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Strategy pattern",
+    "instruction": "Explain how the Strategy pattern treats a family of algorithms.",
+    "parts": [{"doc": "02", "anchor": "Design pattern for defining a family of algorithms", "under": "Strategy", "n": 2}]
+  },
+  {
+    "id": "PAT-07", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Template Method pattern",
+    "instruction": "Define the Template Method pattern and say what subclasses may change when it is used.",
+    "parts": [{"doc": "02", "anchor": "Design pattern that defines the skeleton of an algorithm", "under": "Template Method", "n": 2}]
+  },
+  {
+    "id": "PAT-08", "area": "Design patterns", "category": "Comparison between design patterns", "complexity": "advanced",
+    "concept": "Template Method and Strategy",
+    "instruction": "How do the Template Method and Strategy patterns differ in the way they let an algorithm vary?",
+    "parts": [
+      {"doc": "02", "anchor": "Design pattern that defines the skeleton of an algorithm", "under": "Template Method", "n": 2, "label": "Template Method"},
+      {"doc": "02", "anchor": "Design pattern for defining a family of algorithms", "under": "Strategy", "n": 2, "label": "Strategy"}
+    ]
+  },
+  {
+    "id": "PAT-09", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "factory method pattern",
+    "instruction": "Describe the factory method pattern in object-oriented programming and the role of a factory in Domain-Driven Design.",
+    "parts": [{"doc": "02", "anchor": "(Design pattern) In class-based or object-oriented programming", "under": "Factory", "strip_prefix": "(Design pattern) ", "n": 1},
+              {"doc": "02", "anchor": "In Domain-Driven Design: A factory encapsulates", "under": "Factory", "n": 2}]
+  },
+  {
+    "id": "PAT-10", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "Model-View-Controller",
+    "instruction": "Which three parts does Model-View-Controller divide a system into, and what is each part responsible for?",
+    "parts": [
+      {"doc": "02", "anchor": "Architecture pattern, often used to implement user interfaces.", "under": "Model-View-Controller", "n": 2},
+      {"doc": "02", "anchor": "Model manages data and logic of the system", "under": "Model-View-Controller", "bullets": 3, "join": "line"}
+    ]
+  },
+  {
+    "id": "PAT-11", "area": "Design patterns", "category": "Comparison between design patterns", "complexity": "advanced",
+    "concept": "MVC and MVVM",
+    "instruction": "How do MVC and MVVM differ in the roles they give to the parts of a user interface?",
+    "parts": [
+      {"doc": "02", "anchor": "Model manages data and logic of the system", "under": "Model-View-Controller", "bullets": 3, "label": "MVC"},
+      {"doc": "02", "anchor": "Model manages data and domain logic of the system", "under": "Model-View-ViewModel", "bullets": 3, "label": "MVVM"}
+    ]
+  },
+  {
+    "id": "PAT-12", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "Pipes and Filters",
+    "instruction": "What kind of system is the Pipes and Filters architectural pattern meant for, and what role does each filter play?",
+    "parts": [{"doc": "02", "anchor": "The Pipes and Filters architectural pattern provides", "under": "Pipes and Filters", "n": 4}]
+  },
+  {
+    "id": "PAT-13", "area": "Design patterns", "category": "Comparison between design patterns", "complexity": "advanced",
+    "concept": "Pipes and Filters and Blackboard",
+    "instruction": "Compare the Pipes and Filters pattern with the Blackboard pattern in the kind of problem each one suits.",
+    "parts": [
+      {"doc": "02", "anchor": "The Pipes and Filters architectural pattern provides", "under": "Pipes and Filters", "n": 2, "label": "Pipes and Filters"},
+      {"doc": "02", "anchor": "Architectural pattern that is useful for problems", "under": "Blackboard", "n": 2, "label": "Blackboard"}
+    ]
+  },
+  {
+    "id": "PAT-14", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Layers",
+    "instruction": "Define a layer in a software architecture and explain how layers are related to each other.",
+    "parts": [{"doc": "02", "anchor": "Grouping of building blocks or components", "under": "Layer", "n": 2}]
+  },
+  {
+    "id": "PAT-15", "area": "Design patterns", "category": "Practical design recommendations", "complexity": "advanced",
+    "concept": "Ports and Adapters",
+    "instruction": "In the Ports and Adapters pattern, how can an application be driven by different agents and tested in isolation?",
+    "parts": [
+      {"doc": "02", "anchor": "Architecture pattern that concentrates the domain logic", "under": "Ports and Adapters", "n": 4},
+      {"doc": "02", "anchor": "Also known as Onion Architecture", "under": "Ports and Adapters", "n": 1}
+    ]
+  },
+  {
+    "id": "PAT-16", "area": "Design patterns", "category": "Advantages and disadvantages", "complexity": "intermediate",
+    "concept": "CQRS",
+    "instruction": "Which elements does CQRS separate, and what advantage does that separation give?",
+    "parts": [{"doc": "02", "anchor": "(command query responsibility segregation)", "under": "CQRS", "n": 2}]
+  },
+  {
+    "id": "PAT-17", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Singleton pattern",
+    "instruction": "When is the Singleton pattern useful, and what does it restrict?",
+    "parts": [{"doc": "02", "anchor": "Design pattern that restricts the instantiation", "under": "Singleton", "n": 2}]
+  },
+  {
+    "id": "PAT-18", "area": "Design patterns", "category": "Explanation of principles", "complexity": "advanced",
+    "concept": "plugin pattern and Open/Closed Principle",
+    "instruction": "How can the Open/Closed Principle be implemented, and how does the plugin pattern support it?",
+    "parts": [
+      {"doc": "02", "anchor": "In plain words: To add functionality", "under": "Open-Close-Principle", "n": 1, "label": "Open/Closed Principle"},
+      {"doc": "02", "anchor": "Can be implemented in object-oriented languages", "under": "Open-Close-Principle", "join": "same"},
+      {"doc": "02", "anchor": "Architecture pattern that allows the extension", "under": "Plugin", "n": 2, "label": "Plugin pattern"}
+    ]
+  },
+  {
+    "id": "PAT-19", "area": "Design patterns", "category": "Comparison between design patterns", "complexity": "intermediate",
+    "concept": "Wrapper patterns",
+    "instruction": "Which patterns are described as wrappers, and does it matter in practice how they are told apart?",
+    "parts": [
+      {"doc": "02", "anchor": "(syn: Decorator, Adapter, Gateway)", "under": "Wrapper", "n": 2},
+      {"doc": "02", "anchor": "The tiny differences found in literature", "under": "Wrapper", "n": 2}
+    ]
+  },
+  {
+    "id": "PAT-20", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "Broker pattern",
+    "instruction": "Define the Broker architecture pattern and name what a broker is responsible for.",
+    "parts": [
+      {"doc": "02", "anchor": "An architecture pattern used to structure distributed", "under": "Broker", "n": 1},
+      {"doc": "02", "anchor": "A broker is responsible for coordinating communication", "under": "Broker", "n": 1}
+    ]
+  },
+  {
+    "id": "PAT-21", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Bridge pattern",
+    "instruction": "In the Bridge design pattern, what is decoupled from what?",
+    "parts": [{"doc": "02", "anchor": "Design pattern in which an abstraction is decoupled", "under": "Bridge", "n": 1}]
+  },
+  {
+    "id": "PAT-22", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Command pattern",
+    "instruction": "Explain how the Command pattern uses an object to represent an action.",
+    "parts": [{"doc": "02", "anchor": "Design pattern in which an object is used to encapsulate an action", "under": "Command", "n": 2}]
+  },
+  {
+    "id": "PAT-23", "area": "Design patterns", "category": "Comparison between design patterns", "complexity": "advanced",
+    "concept": "Adapter and Facade",
+    "instruction": "How do the Adapter and Facade patterns differ, and which patterns does the iSAQB curriculum group them with?",
+    "parts": [
+      {"doc": "01", "anchor": "Interfacing patterns like Adapter, Facade, and Proxy", "n": 2},
+      {"doc": "02", "anchor": "The adapter is a design pattern", "under": "Adapter", "n": 2, "label": "Adapter"},
+      {"doc": "02", "anchor": "Structural design pattern", "under": "Facade", "n": 2, "label": "Facade"}
+    ]
+  },
+  {
+    "id": "PAT-24", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "architectural pattern",
+    "instruction": "Define an architectural pattern and list the examples the glossary gives.",
+    "parts": [
+      {"doc": "02", "anchor": "An architectural pattern expresses", "under": "Architectural (Architecture) Pattern", "n": 2},
+      {"doc": "02", "anchor": "Examples include:", "under": "Architectural (Architecture) Pattern"},
+      {"doc": "02", "anchor": "Layers", "under": "Architectural (Architecture) Pattern", "bullets": 4, "join": "line"}
+    ]
+  },
+  {
+    "id": "PAT-25", "area": "Design patterns", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "Visitor pattern",
+    "instruction": "Explain what the Visitor pattern lets you do when operations are performed on an object structure.",
+    "parts": [{"doc": "02", "anchor": "Design pattern for representing operations", "under": "Visitor", "n": 2}]
+  },
+  {
+    "id": "PAT-26", "area": "Design patterns", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "design patterns in the curriculum",
+    "instruction": "Which design patterns should software architects be able to describe according to the iSAQB Foundation curriculum, and what should they know about interfacing patterns?",
+    "parts": [
+      {"doc": "01", "anchor": "Software can describe several of the following design patterns", "n": 1},
+      {"doc": "01", "anchor": "Combinator", "bullets": 6, "join": "line"}
+    ]
+  }
+]

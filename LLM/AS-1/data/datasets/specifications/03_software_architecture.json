@@ -1,0 +1,232 @@
+[
+  {
+    "id": "ARC-01", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "software architecture",
+    "instruction": "Give the IEEE 1471 and ISO/IEC/IEEE 42010 definitions of software architecture.",
+    "parts": [
+      {"doc": "02", "anchor": "The following definition has been proposed by the IEEE 1471", "under": "Software Architecture"},
+      {"doc": "02", "anchor": "Software Architecture: the fundamental organization of a system", "under": "Software Architecture"},
+      {"doc": "02", "anchor": "The new standard ISO/IEC/IEEE 42010:2011", "under": "Software Architecture"},
+      {"doc": "02", "anchor": "Architecture: (system) fundamental concepts", "under": "Software Architecture"}
+    ]
+  },
+  {
+    "id": "ARC-02", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "architecture rationale",
+    "instruction": "What does architecture rationale record about an architecture decision?",
+    "parts": [{"doc": "02", "anchor": "Architecture rationale records explanation", "under": "Architecture Rationale", "n": 2}]
+  },
+  {
+    "id": "ARC-03", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "building block",
+    "instruction": "Define a building block in a software architecture and list other names used for it.",
+    "parts": [
+      {"doc": "02", "anchor": "General or abstract term for all kinds of artifacts", "under": "Building Block"},
+      {"doc": "02", "anchor": "Building blocks can be hierarchically structured", "under": "Building Block"},
+      {"doc": "02", "anchor": "Some examples of alternative (concrete) names", "under": "Building Block"}
+    ]
+  },
+  {
+    "id": "ARC-04", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "advanced",
+    "concept": "black box and white box",
+    "instruction": "Distinguish a black box view from a white box view of a building block.",
+    "parts": [
+      {"doc": "02", "anchor": "View on a building block (or component) that hides", "under": "Black Box", "n": 4, "label": "Black box"},
+      {"doc": "02", "anchor": "Shows the internal structure of a system or building block", "under": "White Box", "n": 1, "label": "White box"}
+    ]
+  },
+  {
+    "id": "ARC-05", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "architecture view",
+    "instruction": "Which views are commonly used to describe a software architecture?",
+    "parts": [
+      {"doc": "02", "anchor": "A representation of a system from a specific perspective", "under": "Architecture View", "n": 2},
+      {"doc": "02", "anchor": "Context view", "under": "Architecture View", "bullets": 4, "join": "line"}
+    ]
+  },
+  {
+    "id": "ARC-06", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "advanced",
+    "concept": "building block view, runtime view and deployment view",
+    "instruction": "What do the building block view, the runtime view and the deployment view each show?",
+    "parts": [
+      {"doc": "02", "anchor": "Shows the statical structure of the system", "under": "Building Block View", "label": "Building block view"},
+      {"doc": "02", "anchor": "Shows the cooperation or collaboration of building blocks", "under": "Runtime View", "label": "Runtime view"},
+      {"doc": "02", "anchor": "Architectural view showing the technical infrastructure", "under": "Deployment View", "label": "Deployment view"}
+    ]
+  },
+  {
+    "id": "ARC-07", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "context view",
+    "instruction": "What does a context view of a system show?",
+    "parts": [{"doc": "02", "anchor": "Shows the complete system as one blackbox within its environment", "under": "Context View", "n": 3}]
+  },
+  {
+    "id": "ARC-08", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "stakeholder and concern",
+    "instruction": "Define the terms stakeholder and concern in an architecture.",
+    "parts": [
+      {"doc": "02", "anchor": "Person or organization that can be affected by", "under": "Stakeholder", "n": 1, "label": "Stakeholder"},
+      {"doc": "02", "anchor": "A concern about an architecture is a requirement", "under": "Concern", "n": 1, "label": "Concern"}
+    ]
+  },
+  {
+    "id": "ARC-09", "area": "Software architecture", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "architecture goal",
+    "instruction": "Why do architecture goals have a different time horizon from project goals?",
+    "parts": [{"doc": "02", "anchor": "Hence, the architecture needs to be designed", "under": "Architecture Goal", "n": 2, "label": "Architecture goal"}]
+  },
+  {
+    "id": "ARC-10", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "constraint",
+    "instruction": "Define a constraint in architecture work and describe where constraints typically come from.",
+    "parts": [{"doc": "02", "anchor": "A restriction on the degree of freedom", "under": "Constraint", "n": 2}]
+  },
+  {
+    "id": "ARC-11", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "top-down and bottom-up approaches",
+    "instruction": "How do the top-down and bottom-up approaches to modeling and design differ?",
+    "parts": [
+      {"doc": "02", "anchor": "Direction of work", "under": "Top-Down", "n": 1, "label": "Top-down"},
+      {"doc": "02", "anchor": "Direction of work", "under": "Bottom-Up Approach", "n": 2, "label": "Bottom-up"}
+    ]
+  },
+  {
+    "id": "ARC-12", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "decomposition",
+    "instruction": "Explain decomposition in the design of a complex system and why it is done.",
+    "parts": [{"doc": "02", "anchor": "(syn: factoring) Breaking or dividing a complex system", "under": "Decomposition", "strip_prefix": "(syn: factoring) "}]
+  },
+  {
+    "id": "ARC-13", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "conceptual integrity",
+    "instruction": "Explain conceptual integrity in the design of a system.",
+    "parts": [{"doc": "02", "anchor": "Concepts, rules, patterns and similar solution approaches", "under": "Conceptual Integrity", "n": 2}]
+  },
+  {
+    "id": "ARC-14", "area": "Software architecture", "category": "Identification of design violations", "complexity": "advanced",
+    "concept": "conceptual integrity and software entropy",
+    "instruction": "As a system evolves, how does its conceptual integrity degrade, and what are the consequences?",
+    "parts": [{"doc": "05", "anchor": "As these changes are made, the system's conceptual integrity", "n": 5}]
+  },
+  {
+    "id": "ARC-15", "area": "Software architecture", "category": "Identification of design violations", "complexity": "advanced",
+    "concept": "architecture erosion",
+    "instruction": "Developers often make implicit implementation decisions that deviate from the intended structure. What is this called, and why does it happen?",
+    "parts": [{"doc": "05", "anchor": "Developers often make implicit implementation decisions", "under": "4 Towards a Reflective Practice", "n": "rest"}]
+  },
+  {
+    "id": "ARC-16", "area": "Software architecture", "category": "Software architecture evaluation", "complexity": "advanced",
+    "concept": "automating architecture analysis",
+    "instruction": "Why should architecture analysis be automated, and what advantages does automation bring?",
+    "parts": [
+      {"doc": "05", "anchor": "Seemingly innocent code modifications and bug fixes", "under": "6.4 Automating", "n": 3},
+      {"doc": "05", "anchor": "There are obvious benefits of automation", "under": "6.4 Automating", "n": 2}
+    ]
+  },
+  {
+    "id": "ARC-17", "area": "Software architecture", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "architecture decisions",
+    "instruction": "Why can an architect not treat architecture decisions in isolation from one another?",
+    "parts": [{"doc": "05", "anchor": "When defining an architecture, an architect is tasked", "under": "3 The State of the Art", "n": 5}]
+  },
+  {
+    "id": "ARC-18", "area": "Software architecture", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "fulfilling requirements through architecture",
+    "instruction": "According to the iSAQB Foundation curriculum, what should software architects be able to do when fulfilling requirements through architecture?",
+    "parts": [
+      {"doc": "01", "anchor": "Software architects:", "under": "LG 03-01", "n": 1},
+      {"doc": "01", "anchor": "understand that architectural activities should be driven by", "under": "LG 03-01", "bullets": 4, "join": "line"}
+    ]
+  },
+  {
+    "id": "ARC-19", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "architectural tactic",
+    "instruction": "Define an architectural tactic and relate tactics to patterns and frameworks.",
+    "parts": [
+      {"doc": "02", "anchor": "A technique, strategy, approach or decision helping", "under": "Architectural Tactic", "n": 1, "label": "Architectural tactic"},
+      {"doc": "05", "anchor": "Tactics are sets of elemental choices", "under": "3.1 The Architecture Design", "n": 3}
+    ]
+  },
+  {
+    "id": "ARC-20", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "service-oriented architecture",
+    "instruction": "How is service-oriented architecture defined, and what are its basic component types?",
+    "parts": [
+      {"doc": "02", "anchor": "Architectural pattern that focuses on providing documented interfaces", "under": "Service-Oriented Architecture", "n": 2},
+      {"doc": "06", "anchor": "We define SOA as an architectural style", "under": "2 What Is Service-Oriented Architecture", "n": 3}
+    ]
+  },
+  {
+    "id": "ARC-21", "area": "Software architecture", "category": "Advantages and disadvantages", "complexity": "advanced",
+    "concept": "enterprise service bus and point-to-point integration",
+    "instruction": "What quality-attribute benefits and trade-offs does an enterprise service bus bring compared with direct point-to-point integration?",
+    "parts": [
+      {"doc": "06", "anchor": "Primary architecture quality attributes that are addressed by an ESB include", "under": "4.2 INTEGRATION APPROACH", "n": 1},
+      {"doc": "06", "anchor": "interoperability.", "under": "4.2 INTEGRATION APPROACH", "bullets": 3, "join": "line"},
+      {"doc": "06", "anchor": "Adding an ESB to an SOA versus the use of direct point-to-point connections", "under": "4.2 INTEGRATION APPROACH", "n": 1},
+      {"doc": "06", "anchor": "Performance may be negatively impacted due to additional message hops", "under": "4.2 INTEGRATION APPROACH", "n": 1, "as_bullet": true, "join": "line"},
+      {"doc": "06", "anchor": "The overall system complexity and initial implementation cost", "under": "4.2 INTEGRATION APPROACH", "n": 2, "as_bullet": true, "join": "line"}
+    ]
+  },
+  {
+    "id": "ARC-22", "area": "Software architecture", "category": "Practical design recommendations", "complexity": "advanced",
+    "concept": "integration approach",
+    "instruction": "What factors should drive the choice between point-to-point, hub-and-spoke and hybrid integration in a service-oriented system?",
+    "parts": [
+      {"doc": "06", "anchor": "The choice among direct point-to-point, hub-and-spoke, or hybrid integration approaches", "under": "4.2 INTEGRATION APPROACH", "n": 1},
+      {"doc": "06", "anchor": "current and planned number of integrated applications and technologies", "under": "4.2 INTEGRATION APPROACH", "bullets": 6, "join": "line"}
+    ]
+  },
+  {
+    "id": "ARC-23", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "point-to-point and hub-and-spoke integration",
+    "instruction": "Name the two significant primary integration patterns for a service-oriented system and describe how each one works.",
+    "parts": [
+      {"doc": "06", "anchor": "The establishment of system integration patterns", "under": "4.2 INTEGRATION APPROACH", "n": 4},
+      {"doc": "06", "anchor": "In the hub-and-spoke approach, the interaction", "under": "4.2 INTEGRATION APPROACH", "n": 2}
+    ]
+  },
+  {
+    "id": "ARC-24", "area": "Software architecture", "category": "Explanation of principles", "complexity": "intermediate",
+    "concept": "synergistic architectural decisions",
+    "instruction": "Explain what makes an architectural decision synergistic, using publish-subscribe as the example.",
+    "parts": [
+      {"doc": "05", "anchor": "Architectural decisions may be synergistic", "under": "5.1 Synergistic Architectural Choices", "n": 2},
+      {"doc": "05", "anchor": "Choosing a publish-subscribe pattern, for example", "under": "5.1 Synergistic Architectural Choices", "n": 1}
+    ]
+  },
+  {
+    "id": "ARC-25", "area": "Software architecture", "category": "Software architecture evaluation", "complexity": "advanced",
+    "concept": "scope of architectural decisions",
+    "instruction": "Why does the scope of a layered pattern matter for whether it delivers its maintainability benefit?",
+    "parts": [{"doc": "05", "anchor": "Assume that an architect creating a system chose a layered pattern", "n": "rest"}]
+  },
+  {
+    "id": "ARC-26", "area": "Software architecture", "category": "Practical design recommendations", "complexity": "advanced",
+    "concept": "continuous architecture evaluation",
+    "instruction": "Why is a one-off, human-centric architecture review not enough for modern systems, and what do the authors recommend instead?",
+    "parts": [
+      {"doc": "05", "anchor": "Given this context, it is obvious that analysis", "under": "6 Towards Continuous Evaluation", "n": 2},
+      {"doc": "05", "anchor": "In our view, the only practical alternative", "under": "6 Towards Continuous Evaluation", "n": 1}
+    ]
+  },
+  {
+    "id": "ARC-27", "area": "Software architecture", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "quality attribute requirements",
+    "instruction": "Why should architects think across quality attribute requirements instead of one requirement at a time?",
+    "parts": [
+      {"doc": "05", "anchor": "Furthermore, the most pernicious tradeoffs", "under": "5.2 Tradeoffs Among Decisions", "n": 2},
+      {"doc": "05", "anchor": "For these reasons, we advise architects", "under": "5.2 Tradeoffs Among Decisions", "n": 1}
+    ]
+  },
+  {
+    "id": "ARC-28", "area": "Software architecture", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "cross-cutting concern",
+    "instruction": "Define a cross-cutting concern and say how it is usually addressed.",
+    "parts": [
+      {"doc": "02", "anchor": "A topic from the problem space that concerns multiple parts", "under": "Cross-Cutting Concern", "n": 2},
+      {"doc": "02", "anchor": "Often these concerns will be addressed in systems", "under": "Cross-Cutting Concern", "n": 1},
+      {"doc": "02", "anchor": "A solution approach to address a specific cross-cutting concern", "under": "Cross-Cutting Concept", "n": 1, "label": "Cross-cutting concept"}
+    ]
+  }
+]

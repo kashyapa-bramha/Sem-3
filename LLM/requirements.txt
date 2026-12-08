@@ -1,0 +1,74 @@
+# Assignment 1B — LLM Adaptation & Production Optimization
+# Python: 3.11 recommended
+#
+# INSTALLATION NOTES
+# 1. Create and activate the virtual environment first.
+# 2. Install PyTorch FIRST using the command selected for your NVIDIA GPU / CUDA
+#    configuration at https://pytorch.org/get-started/locally/
+#    (For CPU-only systems, select the CPU build.)
+# 3. Then install this file:
+#       python -m pip install --index-url https://pypi.org/simple -r requirements.txt
+#
+# The package groups below are listed in a practical installation sequence.
+# Note: pip's dependency resolver may install dependencies in a different internal
+# order; the group order documents the recommended staged setup.
+#
+# Do not hard-code a CUDA-specific PyTorch wheel here: the correct wheel depends
+# on the machine's GPU, driver and CUDA compatibility.
+
+# Use public PyPI for this installation (overrides the configured Bosch index for this run).
+--index-url https://pypi.org/simple
+
+# ---------------------------------------------------------------------------
+# STEP 1 — Core numerical and system utilities
+# Install PyTorch separately before proceeding (see notes above).
+# ---------------------------------------------------------------------------
+numpy
+packaging
+psutil
+tqdm
+
+# ---------------------------------------------------------------------------
+# STEP 2 — Notebook and development environment
+# ---------------------------------------------------------------------------
+ipykernel
+jupyterlab
+notebook
+nbconvert
+pytest
+
+# ---------------------------------------------------------------------------
+# STEP 3 — PDF extraction and domain-corpus cleaning
+# ---------------------------------------------------------------------------
+PyMuPDF
+pypdf
+pdfplumber
+langdetect
+rapidfuzz
+
+# Use the OS certificate store for TLS (needed behind a proxy that re-signs HTTPS traffic)
+truststore
+
+# ---------------------------------------------------------------------------
+# STEP 4 — Data handling and evaluation utilities
+# ---------------------------------------------------------------------------
+pandas
+matplotlib
+scikit-learn
+
+# ---------------------------------------------------------------------------
+# STEP 5 — Hugging Face model loading and dataset handling
+# ---------------------------------------------------------------------------
+huggingface_hub
+safetensors
+sentencepiece
+datasets
+transformers
+accelerate
+
+# ---------------------------------------------------------------------------
+# STEP 6 — Fine-tuning and quantization
+# ---------------------------------------------------------------------------
+peft
+trl
+bitsandbytes

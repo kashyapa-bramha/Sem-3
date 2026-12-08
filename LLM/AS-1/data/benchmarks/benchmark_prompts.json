@@ -1,0 +1,115 @@
+{
+  "description": "Fixed Part C Step 3 benchmark prompts, written from the cleaned corpus (see `source` for the passage each one is based on).",
+  "prompts": [
+    {
+      "prompt_id": "BP01",
+      "area": "SOLID principles",
+      "prompt": "How does dependency injection let a class avoid creating its own dependencies, and which design principle does it support?",
+      "source": {
+        "document": "02_isaqb_software_architecture_glossary",
+        "page": 20,
+        "section": "Dependency Injection (DI)",
+        "passage_contains": "you pass the needed dependencies to the constructor or via property setters"
+      }
+    },
+    {
+      "prompt_id": "BP02",
+      "area": "Design patterns",
+      "prompt": "Describe the Observer pattern: what does the subject keep track of, and how are the observers informed?",
+      "source": {
+        "document": "02_isaqb_software_architecture_glossary",
+        "page": 32,
+        "section": "Observer",
+        "passage_contains": "maintains a list of its dependents, called observers"
+      }
+    },
+    {
+      "prompt_id": "BP03",
+      "area": "Design patterns",
+      "prompt": "What is the Pipes and Filters architectural pattern, and what does recombining its filters make possible?",
+      "source": {
+        "document": "02_isaqb_software_architecture_glossary",
+        "page": 34,
+        "section": "Pipes and Filters",
+        "passage_contains": "Recombining filters allows you to build families of related systems"
+      }
+    },
+    {
+      "prompt_id": "BP04",
+      "area": "Software architecture",
+      "prompt": "What is a layer in a software architecture, and what are the two common kinds of layers?",
+      "source": {
+        "document": "02_isaqb_software_architecture_glossary",
+        "page": 28,
+        "section": "Layer",
+        "passage_contains": "Two common kinds of layers are abstraction layers to hide details"
+      }
+    },
+    {
+      "prompt_id": "BP05",
+      "area": "Coding best practices",
+      "prompt": "What does the information hiding principle tell a designer to hide, and what does it separate?",
+      "source": {
+        "document": "02_isaqb_software_architecture_glossary",
+        "page": 25,
+        "section": "Information Hiding",
+        "passage_contains": "Keep those design or implementation decisions hidden that are likely to change"
+      }
+    },
+    {
+      "prompt_id": "BP06",
+      "area": "Design quality attributes",
+      "prompt": "What does performance efficiency mean as a software quality attribute, and which sub-characteristics does it consist of?",
+      "source": {
+        "document": "02_isaqb_software_architecture_glossary",
+        "page": 33,
+        "section": "Performance Efficiency Quality Attribute",
+        "passage_contains": "Performance relative to the amount of resources used under stated conditions"
+      }
+    },
+    {
+      "prompt_id": "BP07",
+      "area": "Coding best practices",
+      "prompt": "What is cohesion in software design, and why is high cohesion considered desirable?",
+      "source": {
+        "document": "02_isaqb_software_architecture_glossary",
+        "page": 15,
+        "section": "Cohesion",
+        "passage_contains": "belong together is called cohesion"
+      }
+    },
+    {
+      "prompt_id": "BP08",
+      "area": "SOLID principles",
+      "prompt": "What is separation of concerns, and how does it relate to the single responsibility principle?",
+      "source": {
+        "document": "02_isaqb_software_architecture_glossary",
+        "page": 43,
+        "section": "Separation of Concerns (SoC)",
+        "passage_contains": "breaking down a system into elements that overlap as little as possible"
+      }
+    },
+    {
+      "prompt_id": "BP09",
+      "area": "Coding best practices",
+      "prompt": "What is refactoring, and why is it useful when you want to add a feature to existing software?",
+      "source": {
+        "document": "04_martin_fowler_refactoring",
+        "page": 1,
+        "section": "",
+        "passage_contains": "Refactoring is the controlled process of altering the existing software"
+      }
+    },
+    {
+      "prompt_id": "BP10",
+      "area": "Design quality attributes",
+      "prompt": "Why must software architects accept trade-offs between quality attributes? Give examples of qualities that can conflict.",
+      "source": {
+        "document": "01_isaqb_foundation_curriculum",
+        "page": 16,
+        "section": "LG 02-03 [previously LG 4-1]: Understand and Explain Qualities of a Software System",
+        "passage_contains": "impacting one quality can impact others, necessitating trade-offs"
+      }
+    }
+  ]
+}

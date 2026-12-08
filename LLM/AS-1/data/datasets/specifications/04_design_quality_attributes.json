@@ -1,0 +1,294 @@
+[
+  {
+    "id": "QUA-01", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "quality model",
+    "instruction": "Describe the purpose of a quality model such as ISO 25010 and the limitation the glossary points out.",
+    "parts": [
+      {"doc": "02", "anchor": "(from ISO 25010) A model that defines quality characteristics", "under": "Quality Model", "n": 1, "strip_prefix": "(from ISO 25010) "},
+      {"doc": "02", "anchor": "A quality model (like ISO-25010) only provides a taxonomy of terms", "under": "Quality Model", "n": 1}
+    ]
+  },
+  {
+    "id": "QUA-02", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "maintainability",
+    "instruction": "Define maintainability in ISO 25010 and name its sub-characteristics.",
+    "parts": [{"doc": "02", "anchor": "Degree of effectiveness and efficiency with which a product or system can be modified", "under": "Maintainability Quality Attribute", "n": 2}]
+  },
+  {
+    "id": "QUA-03", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "modularity, modifiability and testability",
+    "instruction": "How do modularity, modifiability and testability differ as sub-characteristics of maintainability?",
+    "parts": [
+      {"doc": "02", "anchor": "Degree to which a system or computer program is composed of discrete components", "under": "Modularity Quality Attribute", "n": 1, "label": "Modularity"},
+      {"doc": "02", "anchor": "Degree to which a product or system can be effectively and efficiently modified", "under": "Modifiability Quality Attribute", "n": 1, "label": "Modifiability"},
+      {"doc": "02", "anchor": "Degree of effectiveness and efficiency with which test criteria", "under": "Testability Quality Attribute", "n": 1, "label": "Testability"}
+    ]
+  },
+  {
+    "id": "QUA-04", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "analysability and reusability",
+    "instruction": "What do analysability and reusability mean as quality characteristics?",
+    "parts": [
+      {"doc": "02", "anchor": "Degree of effectiveness and efficiency with which it is possible to assess the impact", "under": "Analysability Quality Attribute", "n": 1, "label": "Analysability"},
+      {"doc": "02", "anchor": "Degree to which an asset can be used in more than one system", "under": "Reusability Quality Attribute", "n": 1, "label": "Reusability"}
+    ]
+  },
+  {
+    "id": "QUA-05", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "performance efficiency",
+    "instruction": "How is performance efficiency defined, and which sub-characteristics does it include?",
+    "parts": [
+      {"doc": "02", "anchor": "Performance relative to the amount of resources used", "under": "Performance Efficiency Quality Attribute", "n": 1},
+      {"doc": "02", "anchor": "Resources can include other software products", "under": "Performance Efficiency Quality Attribute", "n": 1},
+      {"doc": "02", "anchor": "Is composed of the following sub-characteristics: time behaviour", "under": "Performance Efficiency Quality Attribute", "n": 1}
+    ]
+  },
+  {
+    "id": "QUA-06", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "reliability",
+    "instruction": "Define reliability for a system and explain how availability is related to it.",
+    "parts": [
+      {"doc": "02", "anchor": "Degree to which a system, product or component performs specified functions", "under": "Reliability Quality Attribute", "n": 2},
+      {"doc": "02", "anchor": "Degree to which a system, product or component is operational and accessible", "under": "Availability Quality Attribute", "n": 2, "label": "Availability"}
+    ]
+  },
+  {
+    "id": "QUA-07", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "security quality attribute",
+    "instruction": "Give the ISO 25010 definition of the security quality attribute and its sub-characteristics.",
+    "parts": [{"doc": "02", "anchor": "Degree to which a product or system protects information and data", "under": "Security Quality Attribute", "n": 2}]
+  },
+  {
+    "id": "QUA-08", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "usability",
+    "instruction": "Define usability as a quality attribute and list what it consists of.",
+    "parts": [{"doc": "02", "anchor": "Degree to which a product or system can be used by specified users", "under": "Usability Quality Attribute", "n": 2}]
+  },
+  {
+    "id": "QUA-09", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "portability",
+    "instruction": "Which sub-characteristics make up portability, and what does portability describe?",
+    "parts": [{"doc": "02", "anchor": "Degree of effectiveness and efficiency with which a system, product or component can be transferred", "under": "Portability Quality Attribute", "n": 2}]
+  },
+  {
+    "id": "QUA-10", "area": "Design quality attributes", "category": "Comparison between design principles", "complexity": "intermediate",
+    "concept": "compatibility and interoperability",
+    "instruction": "How are compatibility and interoperability related as quality attributes?",
+    "parts": [
+      {"doc": "02", "anchor": "Degree to which a product, system or component can exchange information", "under": "Compatibility Quality Attribute", "n": 2, "label": "Compatibility"},
+      {"doc": "02", "anchor": "Degree to which two or more systems, products or components can exchange information", "under": "Interoperability Quality Attribute", "n": 2, "label": "Interoperability"}
+    ]
+  },
+  {
+    "id": "QUA-11", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "functional suitability",
+    "instruction": "What does functional suitability mean as a quality attribute of a product or system?",
+    "parts": [{"doc": "02", "anchor": "Degree to which a product or system provides functions that meet stated and implied needs", "under": "Functional Suitability Quality Attribute", "n": 2}]
+  },
+  {
+    "id": "QUA-12", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "advanced",
+    "concept": "runtime and non-runtime quality attributes",
+    "instruction": "How can quality attributes be grouped into runtime, non-runtime and business quality attributes, and which examples belong to each group?",
+    "parts": [
+      {"doc": "02", "anchor": "It might be helpful to distinguish between the following types", "under": "Quality Attribute", "n": 1},
+      {"doc": "02", "anchor": "runtime quality attributes (which can be observed", "under": "Quality Attribute", "bullets": 3, "join": "line"},
+      {"doc": "02", "anchor": "Examples of runtime quality attributes are", "under": "Quality Attribute", "n": 1},
+      {"doc": "02", "anchor": "Examples of non-runtime quality attributes are", "under": "Quality Attribute", "n": 1, "join": "same"}
+    ]
+  },
+  {
+    "id": "QUA-13", "area": "Design quality attributes", "category": "Advantages and disadvantages", "complexity": "intermediate",
+    "concept": "trade-off",
+    "instruction": "Define a trade-off in software design and explain why every quality attribute has a price.",
+    "parts": [
+      {"doc": "02", "anchor": "A balance achieved or negotiated between two desired", "under": "Trade-Off", "n": 2},
+      {"doc": "02", "anchor": "Every quality attribute has a price", "under": "Trade-Off", "n": 1}
+    ]
+  },
+  {
+    "id": "QUA-14", "area": "Design quality attributes", "category": "Advantages and disadvantages", "complexity": "advanced",
+    "concept": "quality attribute trade-offs",
+    "instruction": "According to the iSAQB Foundation curriculum, which pairs of qualities are examples of trade-offs?",
+    "parts": [
+      {"doc": "01", "anchor": "Software architects can explain that:", "n": 1},
+      {"doc": "01", "anchor": "impacting one quality can impact others", "bullets": 5, "join": "line"}
+    ]
+  },
+  {
+    "id": "QUA-15", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "quality scenario",
+    "instruction": "Define quality scenarios and list the parts of a generic quality scenario.",
+    "parts": [
+      {"doc": "02", "anchor": "Quality scenarios document required quality attributes", "under": "Scenario", "n": 1},
+      {"doc": "02", "anchor": "Event/stimulus: Any condition or event", "under": "Scenario", "bullets": 4, "join": "line"}
+    ]
+  },
+  {
+    "id": "QUA-16", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "scenarios",
+    "instruction": "Which kinds of scenarios are usually distinguished when describing quality requirements?",
+    "parts": [
+      {"doc": "02", "anchor": "Usually scenarios are differentiated into", "under": "Scenario", "n": 1},
+      {"doc": "02", "anchor": "Usage scenarios (application scenarios)", "under": "Scenario", "bullets": 3, "join": "line"}
+    ]
+  },
+  {
+    "id": "QUA-17", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "quality tree",
+    "instruction": "Define a quality tree and say what forms its leaves.",
+    "parts": [
+      {"doc": "02", "anchor": "A hierarchical model to describe product quality", "under": "Quality Tree", "n": 2},
+      {"doc": "02", "anchor": "Standards for product quality, like ISO 25010", "under": "Quality Tree", "n": 1}
+    ]
+  },
+  {
+    "id": "QUA-18", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "non-functional requirements",
+    "instruction": "What are non-functional requirements, and why is the term considered misleading?",
+    "parts": [{"doc": "02", "anchor": "Requirements that constrain the solution", "under": "Non Functional Requirement", "n": "rest"}]
+  },
+  {
+    "id": "QUA-19", "area": "Design quality attributes", "category": "Practical design recommendations", "complexity": "advanced",
+    "concept": "quality requirements",
+    "instruction": "How does the REQ4ARC curriculum describe quality requirements and constraints, and how should architects make them precise?",
+    "parts": [
+      {"doc": "03", "anchor": "This topic deals with the kinds of requirements that are often more important", "under": "5. Handling Quality Requirements", "n": 2},
+      {"doc": "03", "anchor": "Similar to functional requirements qualities and constraints are often very vague", "under": "5. Handling Quality Requirements", "n": 4}
+    ]
+  },
+  {
+    "id": "QUA-20", "area": "Design quality attributes", "category": "Practical design recommendations", "complexity": "intermediate",
+    "concept": "architecturally significant requirements",
+    "instruction": "Which requirements do software architects need early, and how can the remaining requirements be elicited?",
+    "parts": [{"doc": "03", "anchor": "However, there is no need for complete requirements", "n": 2}]
+  },
+  {
+    "id": "QUA-21", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "intermediate",
+    "concept": "sensitivity point",
+    "instruction": "What is a sensitivity point in a qualitative architecture evaluation?",
+    "parts": [
+      {"doc": "02", "anchor": "(in qualitative evaluation like ATAM): Element of the architecture", "under": "Sensitivity Point", "strip_prefix": "(in qualitative evaluation like ATAM): ", "n": 2},
+      {"doc": "02", "anchor": "Casually said, if you mess up a sensitivity point", "under": "Sensitivity Point", "n": 1}
+    ]
+  },
+  {
+    "id": "QUA-22", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "basic",
+    "concept": "risk",
+    "instruction": "Define a risk in the context of software quality and architecture decisions.",
+    "parts": [{"doc": "02", "anchor": "Simply said, a risk is the possibility", "under": "Risk", "n": 2}]
+  },
+  {
+    "id": "QUA-23", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "basic",
+    "concept": "architecture evaluation",
+    "instruction": "Define architecture evaluation and say what it determines.",
+    "parts": [{"doc": "02", "anchor": "Quantitative or qualitative assessment of a", "under": "Architecture Evaluation", "n": 2}]
+  },
+  {
+    "id": "QUA-24", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "intermediate",
+    "concept": "ATAM",
+    "instruction": "Describe the Architecture Tradeoff Analysis Method (ATAM) and its basic idea.",
+    "parts": [{"doc": "02", "anchor": "Architecture Tradeoff Analysis Method.", "under": "ATAM", "n": 3}]
+  },
+  {
+    "id": "QUA-25", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "advanced",
+    "concept": "qualitative and quantitative evaluation",
+    "instruction": "How does qualitative architecture evaluation differ from quantitative evaluation?",
+    "parts": [
+      {"doc": "02", "anchor": "Finding risks concerning the desired quality attributes", "under": "Qualitative Evaluation", "n": 2, "label": "Qualitative evaluation"},
+      {"doc": "02", "anchor": "Instead of calculating or measuring certain characteristics", "under": "Qualitative Evaluation", "n": 1},
+      {"doc": "02", "anchor": "(syn: quantative analysis): Measure or count values", "under": "Quantitative Evaluation", "n": 2, "label": "Quantitative evaluation", "strip_prefix": "(syn: quantative analysis): "}
+    ]
+  },
+  {
+    "id": "QUA-26", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "advanced",
+    "concept": "ATAM results",
+    "instruction": "What kinds of results does an ATAM evaluation produce?",
+    "parts": [
+      {"doc": "06", "anchor": "The resulting analysis yields", "under": "6.1 ARCHITECTURE EVALUATION USING THE ATAM", "n": 1},
+      {"doc": "06", "anchor": "risks: architectural decisions that might create future problems", "under": "6.1 ARCHITECTURE EVALUATION USING THE ATAM", "bullets": 3, "join": "line"}
+    ]
+  },
+  {
+    "id": "QUA-27", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "intermediate",
+    "concept": "ATAM steps",
+    "instruction": "What are the first five steps of the ATAM?",
+    "parts": [
+      {"doc": "06", "anchor": "1. Present the ATAM:", "under": "6.1 ARCHITECTURE EVALUATION USING THE ATAM"},
+      {"doc": "06", "anchor": "2. Present the business drivers:", "under": "6.1 ARCHITECTURE EVALUATION USING THE ATAM", "join": "line"},
+      {"doc": "06", "anchor": "3. Present the architecture:", "under": "6.1 ARCHITECTURE EVALUATION USING THE ATAM", "join": "line"},
+      {"doc": "06", "anchor": "4. Identify architectural approaches:", "under": "6.1 ARCHITECTURE EVALUATION USING THE ATAM", "join": "line"},
+      {"doc": "06", "anchor": "5. Generate the quality attribute utility tree:", "under": "6.1 ARCHITECTURE EVALUATION USING THE ATAM", "join": "line"}
+    ]
+  },
+  {
+    "id": "QUA-28", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "advanced",
+    "concept": "ATAM steps 7 to 9",
+    "instruction": "What happens in the later steps 7 to 9 of the ATAM?",
+    "parts": [
+      {"doc": "06", "anchor": "7. Brainstorm and prioritize scenarios:", "under": "6.1 ARCHITECTURE EVALUATION USING THE ATAM"},
+      {"doc": "06", "anchor": "8. Analyze architectural approaches:", "under": "6.1 ARCHITECTURE EVALUATION USING THE ATAM", "join": "line"},
+      {"doc": "06", "anchor": "9. Present results:", "under": "6.1 ARCHITECTURE EVALUATION USING THE ATAM", "join": "line"}
+    ]
+  },
+  {
+    "id": "QUA-29", "area": "Design quality attributes", "category": "Advantages and disadvantages", "complexity": "advanced",
+    "concept": "modifiability in service-oriented architecture",
+    "instruction": "How does a service-oriented approach affect the modifiability of a system?",
+    "parts": [{"doc": "06", "anchor": "Modifiability is the ability to make changes to a system quickly", "under": "3.2 QUALITY ATTRIBUTE REQUIREMENTS", "n": 6}]
+  },
+  {
+    "id": "QUA-30", "area": "Design quality attributes", "category": "Advantages and disadvantages", "complexity": "advanced",
+    "concept": "performance in service-oriented architecture",
+    "instruction": "Why is performance usually negatively affected in a service-oriented architecture?",
+    "parts": [
+      {"doc": "06", "anchor": "Performance in an SOA context is usually measured", "under": "3.2 QUALITY ATTRIBUTE REQUIREMENTS", "n": 2},
+      {"doc": "06", "anchor": "SOA enables distributed computing, and the need to communicate", "under": "3.2 QUALITY ATTRIBUTE REQUIREMENTS", "bullets": 1, "join": "line"},
+      {"doc": "06", "anchor": "Intermediaries, such as the directory of services", "under": "3.2 QUALITY ATTRIBUTE REQUIREMENTS", "bullets": 2, "join": "line"}
+    ]
+  },
+  {
+    "id": "QUA-31", "area": "Design quality attributes", "category": "Advantages and disadvantages", "complexity": "advanced",
+    "concept": "testability in service-oriented architecture",
+    "instruction": "Why is testing a system that uses service-oriented architecture more complex?",
+    "parts": [{"doc": "06", "anchor": "Testability is the degree to which a system facilitates establishing test criteria", "under": "3.2 QUALITY ATTRIBUTE REQUIREMENTS", "n": "rest"}]
+  },
+  {
+    "id": "QUA-32", "area": "Design quality attributes", "category": "Conceptual understanding", "complexity": "intermediate",
+    "concept": "quality attribute scenarios",
+    "instruction": "How do quality attribute scenarios help evaluate whether an architecture satisfies a requirement?",
+    "parts": [{"doc": "05", "anchor": "Quality attribute scenarios are quality requirements", "under": "3.1 The Architecture Design", "n": 3}]
+  },
+  {
+    "id": "QUA-33", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "advanced",
+    "concept": "Performance",
+    "instruction": "Give general performance scenarios for a service-oriented system.",
+    "parts": [{"doc": "06", "anchor": "P1 - A sporadic request for service", "under": "Performance", "n": "rest"}]
+  },
+  {
+    "id": "QUA-34", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "advanced",
+    "concept": "leading and trailing indicators",
+    "instruction": "How can leading and trailing indicators be used when measuring how well an architecture satisfies a quality attribute?",
+    "parts": [{"doc": "05", "anchor": "Metrics can be used as leading indicators", "under": "3.2 Supporting Design and Analysis", "n": 4}]
+  },
+  {
+    "id": "QUA-35", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "intermediate",
+    "concept": "prototyping",
+    "instruction": "How can prototyping help to evaluate an architecture against a quality attribute requirement?",
+    "parts": [{"doc": "05", "anchor": "prototyping: Creating simplified or partial implementations", "under": "3.2 Supporting Design and Analysis", "strip_prefix": "prototyping: ", "n": 3}]
+  },
+  {
+    "id": "QUA-36", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "intermediate",
+    "concept": "tools that measure architecture quality",
+    "instruction": "Can architects rely on tools that claim to measure architecture and design quality?",
+    "parts": [{"doc": "05", "anchor": "tooling: A number of tools claim", "under": "3.2 Supporting Design and Analysis", "strip_prefix": "tooling: ", "n": 3}]
+  },
+  {
+    "id": "QUA-37", "area": "Design quality attributes", "category": "Software architecture evaluation", "complexity": "advanced",
+    "concept": "reasons for architecture analysis",
+    "instruction": "What reasons does the iSAQB Foundation curriculum give for analysing a software architecture?",
+    "parts": [
+      {"doc": "01", "anchor": "Software architects understand that there are different possible reasons", "n": 1},
+      {"doc": "01", "anchor": "identify risks and possible improvements in the architecture design", "bullets": 4, "join": "line"}
+    ]
+  }
+]

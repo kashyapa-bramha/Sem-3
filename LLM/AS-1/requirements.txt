@@ -1,0 +1,49 @@
+# Assignment 1B - LLM Adaptation & Production Optimization
+#
+# Use the existing shared environment (../.venv, relative to AS-1). Do NOT create a new one.
+# PyTorch is installed separately and is intentionally not listed here: the correct CUDA
+# build depends on the GPU/driver (this environment already has a CUDA-enabled build).
+#
+# Install (pip skips packages that are already satisfied):
+#   python -m pip install --index-url https://pypi.org/simple -r requirements.txt
+
+--index-url https://pypi.org/simple
+
+# Core utilities
+numpy
+packaging
+psutil
+tqdm
+
+# Notebook and development
+ipykernel
+jupyterlab
+notebook
+nbconvert
+pytest
+
+# PDF extraction and corpus cleaning
+PyMuPDF
+langdetect
+rapidfuzz
+
+# TLS: verify certificates against the operating-system store (needed behind a proxy that re-signs HTTPS traffic)
+truststore
+
+# Data handling and reporting
+pandas
+matplotlib
+scikit-learn
+
+# Hugging Face stack
+huggingface_hub
+safetensors
+sentencepiece
+datasets
+transformers
+accelerate
+
+# Fine-tuning and quantization
+peft
+trl
+bitsandbytes

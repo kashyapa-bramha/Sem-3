@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Film Location &amp; Permit Assistant</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; background:#f3f4f7; margin:0; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.2rem; margin: 8px 0; }
+  #log { background:#fff; border:1px solid #d0d4dc; border-radius:8px; height:60vh; overflow-y:auto; padding:12px; }
+  .msg { margin:8px 0; padding:8px 12px; border-radius:8px; white-space:pre-wrap; max-width:88%; }
+  .user { background:#dbeafe; margin-left:auto; }
+  .bot { background:#eef0f4; }
+  .tag { font-weight:600; }
+  form { display:flex; gap:8px; margin-top:10px; }
+  input { flex:1; padding:10px; border:1px solid #b6bcc8; border-radius:6px; font-size:1rem; }
+  button { padding:10px 16px; border:0; border-radius:6px; background:#1d4ed8; color:#fff; cursor:pointer; }
+  .chips button { background:#e5e7eb; color:#111; margin:6px 6px 0 0; padding:6px 10px; font-size:.85rem; }
+  small { color:#555; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Film Location &amp; Permit Assistant <small>(Group 72, synthetic data, no real permits are filed)</small></h1>
+  <div id="log" aria-live="polite"></div>
+  <form id="form">
+    <input id="msg" autocomplete="off" maxlength="500" placeholder="e.g. We're shooting Monsoon Diaries" aria-label="Message">
+    <button type="submit">Send</button>
+  </form>
+  <div class="chips" id="chips"></div>
+</main>
+<script>
+const log = document.getElementById('log');
+const input = document.getElementById('msg');
+let sessionId = sessionStorage.getItem('sid') || null;
+
+function add(text, who) {
+  const div = document.createElement('div');
+  div.className = 'msg ' + who;
+  div.textContent = text;           // textContent: user/bot text is never parsed as HTML
+  log.appendChild(div);
+  log.scrollTop = log.scrollHeight;
+}
+
+async function send(text) {
+  add(text, 'user');
+  try {
+    const res = await fetch('/api/chat', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({message: text, session_id: sessionId})
+    });
+    const data = await res.json();
+    if (data.session_id) { sessionId = data.session_id; sessionStorage.setItem('sid', sessionId); }
+    add(data.reply || data.error || 'No reply.', 'bot');
+  } catch (e) {
+    add('[FAILED] I could not reach the server. Nothing was changed.', 'bot');
+  }
+}
+
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const t = input.value.trim();
+  if (!t) return;
+  input.value = '';
+  send(t);
+});
+
+const examples = ["help", "We're shooting Monsoon Diaries", "Is Old Fort Courtyard approved for 10 Feb 2027?",
+                  "Can we fly a drone at Lakeside Park?", "Book Harbour Warehouse for 15 Jan 2027", "reset"];
+const chips = document.getElementById('chips');
+examples.forEach(t => { const b = document.createElement('button'); b.type='button'; b.textContent=t; b.onclick=()=>send(t); chips.appendChild(b); });
+add('Hello! Tell me your production and what you need: permit checks, location rules, availability, bookings or permit applications. Say "help" for examples.', 'bot');
+</script>
+</body>
+</html>

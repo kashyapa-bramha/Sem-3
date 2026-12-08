@@ -1,0 +1,105 @@
+{
+  "created_utc": "2026-12-08T10:41:55+00:00",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "adapter": "models\\adapters\\software_design_qlora",
+  "system_prompt": null,
+  "adapter_disabled_equals_base": {
+    "bf16": true,
+    "nf4": true
+  },
+  "model": "base model + Adapter B",
+  "precision": "nf4",
+  "generation_settings": {
+    "limit_300": {
+      "max_new_tokens": 300,
+      "do_sample": false,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 50,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0
+    },
+    "limit_1024": {
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 50,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0
+    }
+  },
+  "outputs": {
+    "limit_300": [
+      {
+        "prompt_id": "P1",
+        "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+        "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. The abstractions should depend on interfaces, and specific implementations should depend on abstractions. This principle is important in software design because it promotes loose coupling between modules, which makes the system more flexible and easier to maintain.",
+        "input_tokens": 27,
+        "output_tokens": 80,
+        "finish_reason": "eos",
+        "generation_time_s": 10.2,
+        "peak_allocated_gib": 4.85
+      },
+      {
+        "prompt_id": "P2",
+        "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+        "rendered_prompt": "<|im_start|>user\nCompare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The Factory Pattern and Strategy Pattern are two design patterns that are used to create objects. The Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime. The Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm",
+        "input_tokens": 27,
+        "output_tokens": 300,
+        "finish_reason": "length",
+        "generation_time_s": 40.11,
+        "peak_allocated_gib": 4.861
+      },
+      {
+        "prompt_id": "P3",
+        "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+        "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The design problem is that the high-level business logic class is tightly coupled to the low-level implementation classes. This makes the code harder to maintain and test. An appropriate improvement is to use dependency injection to pass the low-level implementation classes to the high-level business logic class. This decouples the high-level business logic class from the low-level implementation classes, making the code easier to maintain and test.",
+        "input_tokens": 38,
+        "output_tokens": 80,
+        "finish_reason": "eos",
+        "generation_time_s": 9.9,
+        "peak_allocated_gib": 4.851
+      }
+    ],
+    "limit_1024": [
+      {
+        "prompt_id": "P1",
+        "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+        "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. The abstractions should depend on interfaces, and specific implementations should depend on abstractions. This principle is important in software design because it promotes loose coupling between modules, which makes the system more flexible and easier to maintain.",
+        "input_tokens": 27,
+        "output_tokens": 80,
+        "finish_reason": "eos",
+        "generation_time_s": 10.15,
+        "peak_allocated_gib": 4.85
+      },
+      {
+        "prompt_id": "P2",
+        "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+        "rendered_prompt": "<|im_start|>user\nCompare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The Factory Pattern and Strategy Pattern are two design patterns that are used to create objects. The Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime. The Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select an algorithm at runtime.\n\nThe Factory Pattern is used to create objects, but the Strategy Pattern is used to select",
+        "input_tokens": 27,
+        "output_tokens": 1024,
+        "finish_reason": "length",
+        "generation_time_s": 136.8,
+        "peak_allocated_gib": 4.894
+      },
+      {
+        "prompt_id": "P3",
+        "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+        "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The design problem is that the high-level business logic class is tightly coupled to the low-level implementation classes. This makes the code harder to maintain and test. An appropriate improvement is to use dependency injection to pass the low-level implementation classes to the high-level business logic class. This decouples the high-level business logic class from the low-level implementation classes, making the code easier to maintain and test.",
+        "input_tokens": 38,
+        "output_tokens": 80,
+        "finish_reason": "eos",
+        "generation_time_s": 11.18,
+        "peak_allocated_gib": 4.851
+      }
+    ]
+  }
+}

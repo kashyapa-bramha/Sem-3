@@ -1,0 +1,88 @@
+prompt_id,topic,prompt,response,input_tokens,output_tokens,finish_reason,generation_time_s,tokens_per_second,peak_allocated_gib,identical_text_across_repeats
+P1,SOLID principles,Explain the Dependency Inversion Principle (DIP). Why is it important in software design?,"The Dependency Inversion Principle (DIP) is a fundamental concept in software design that emphasizes the separation of concerns and the inversion of dependencies. It states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Conversely, low-level modules should depend on abstractions, not on concrete implementations.
+
+### Key Points of Dependency Inversion Principle (DIP):
+
+1. **Abstractions Should Depend on Concrete Implementations, Not the Other Way Around:**
+   - High-level modules should depend on abstractions, not on concrete classes. This means that high-level modules should define interfaces or abstract classes that specify the behavior they expect, rather than concrete classes that implement that behavior.
+   - Low-level modules should depend on abstractions, not on concrete classes. This means that low-level modules should define interfaces or abstract classes that specify the behavior they expect, rather than concrete classes that implement that behavior.
+
+2. **Concrete Implementations Should Depend on Abstractions:**
+   - Concrete classes should depend on abstractions, not on other concrete classes. This means that concrete classes should implement the abstractions defined by high-level modules, rather than the other way around.
+
+### Importance of Dependency Inversion Principle (DIP):
+
+1. **Encapsulation of Dependencies:**
+   - DIP promotes encapsulation by allowing high-level modules to define their dependencies in a way that is independent of the specific implementation details. This makes the code more modular and easier to maintain.
+
+2. **Flex",27,300,length,21.638216700001067,13.86435879440958,2.899808883666992,True
+P2,OO design patterns,Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.,"The Factory Pattern and the Strategy Pattern are both design patterns used in software development to achieve different objectives. Here's a comparison of the two patterns, along with an example of how they can be used in a software design:
+
+### Factory Pattern
+
+**Definition:**
+The Factory Pattern is a creational design pattern that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created.
+
+**Key Points:**
+- **Creation of Objects:** The Factory Pattern allows for the creation of objects without specifying the exact class of the object to be created.
+- **Flexibility:** It provides a way to create objects in a flexible manner, allowing for different implementations of the same interface.
+- **Abstraction:** It abstracts the creation process, making it easier to change the implementation of the objects being created.
+
+**Example:**
+```java
+// Abstract Factory
+public interface Shape {
+    void draw();
+}
+
+// Concrete Factory
+public class CircleFactory implements ShapeFactory {
+    @Override
+    public Shape getShape() {
+        return new Circle();
+    }
+}
+
+public class SquareFactory implements ShapeFactory {
+    @Override
+    public Shape getShape() {
+        return new Square();
+    }
+}
+
+// Shape Factory
+public interface ShapeFactory {
+    Shape getShape();
+}
+
+// Shape
+public class Circle implements Shape {
+    @Override
+    public void draw() {
+        System.out.println(""Drawing a circle"");
+    }
+}
+
+public class Square implements Shape {",27,300,length,20.384629299998778,14.716971085660997,2.899808883666992,True
+P3,Clean code and design best practices,Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.,"The design problem in this scenario is **tight coupling**. Tight coupling occurs when a high-level class depends on low-level classes in a way that makes the system difficult to change or modify. In this case, the high-level business logic class is tightly coupled to multiple low-level implementation classes, which can lead to several issues:
+
+1. **Testability**: It becomes difficult to test the high-level business logic class independently of the low-level implementation classes.
+2. **Maintainability**: Changes in the low-level implementation classes can break the high-level business logic class without proper decoupling.
+3. **Scalability**: Adding new low-level implementation classes or modifying existing ones can lead to cascading changes in the high-level business logic class, making the system harder to scale.
+
+### Recommended Improvement
+
+To address this issue, the recommended improvement is to **use dependency injection**. Dependency injection is a design pattern that allows the high-level business logic class to receive its dependencies through a constructor or setter methods. This decouples the high-level class from the low-level implementation classes, making the system more testable, maintainable, and scalable.
+
+Here’s how you can implement dependency injection:
+
+1. **Define Interfaces**: Create interfaces for the low-level implementation classes that the high-level business logic class depends on. For example:
+
+    ```java
+    public interface PaymentProcessor {
+        void processPayment(String paymentId);
+    }
+
+    public interface OrderService {
+        void placeOrder(Order order);
+    }",38,300,length,20.892409100000805,14.359282290714308,2.90024995803833,True

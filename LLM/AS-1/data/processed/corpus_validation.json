@@ -1,0 +1,615 @@
+{
+  "checks": [
+    {
+      "check": "at least 5 .txt files in domain_corpus/",
+      "passed": true,
+      "detail": "6 files"
+    },
+    {
+      "check": "every manifest file exists and decodes as UTF-8",
+      "passed": true,
+      "detail": "6/6 readable"
+    },
+    {
+      "check": "no stray .txt files",
+      "passed": true,
+      "detail": "6 on disk"
+    },
+    {
+      "check": "file hashes are unique",
+      "passed": true,
+      "detail": "SHA-256 of each file"
+    },
+    {
+      "check": "files on disk match the manifest hashes",
+      "passed": true,
+      "detail": "all match"
+    },
+    {
+      "check": "every file has >= 500 words",
+      "passed": true,
+      "detail": "all pass"
+    },
+    {
+      "check": "no residual private-use glyphs",
+      "passed": true,
+      "detail": "0 matches"
+    },
+    {
+      "check": "no residual mojibake (U+00C3/U+0393/box-drawing)",
+      "passed": true,
+      "detail": "0 matches"
+    },
+    {
+      "check": "no residual dot-leader lines",
+      "passed": true,
+      "detail": "0 matches"
+    },
+    {
+      "check": "no residual page-number-only lines",
+      "passed": true,
+      "detail": "0 matches"
+    },
+    {
+      "check": "no residual control characters",
+      "passed": true,
+      "detail": "0 matches"
+    },
+    {
+      "check": "no paragraph consisting only of a list number or [tag]",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "check": "no line repeats on >= 40% of a file's pages (header/footer residue)",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "check": "every knowledge area is mentioned somewhere in the corpus",
+      "passed": true,
+      "detail": "SOLID principles: 48, OO design patterns: 43, Software architecture: 663, Design quality attributes: 655, Clean code & best practices: 133"
+    }
+  ],
+  "per_file": [
+    {
+      "doc_id": "01_isaqb_foundation_curriculum",
+      "words": 6954,
+      "paragraph_blocks": 312,
+      "headings": 90,
+      "bullets": 370,
+      "page_markers": 31
+    },
+    {
+      "doc_id": "02_isaqb_software_architecture_glossary",
+      "words": 16939,
+      "paragraph_blocks": 752,
+      "headings": 305,
+      "bullets": 197,
+      "page_markers": 66
+    },
+    {
+      "doc_id": "03_isaqb_req4arc",
+      "words": 6999,
+      "paragraph_blocks": 227,
+      "headings": 110,
+      "bullets": 249,
+      "page_markers": 31
+    },
+    {
+      "doc_id": "04_martin_fowler_refactoring",
+      "words": 1414,
+      "paragraph_blocks": 20,
+      "headings": 6,
+      "bullets": 0,
+      "page_markers": 2
+    },
+    {
+      "doc_id": "05_sei_holistic_architecture_analysis",
+      "words": 10472,
+      "paragraph_blocks": 180,
+      "headings": 61,
+      "bullets": 58,
+      "page_markers": 32
+    },
+    {
+      "doc_id": "06_sei_evaluating_service_oriented_architecture",
+      "words": 21479,
+      "paragraph_blocks": 477,
+      "headings": 235,
+      "bullets": 289,
+      "page_markers": 72
+    }
+  ],
+  "coverage": [
+    {
+      "doc_id": "01_isaqb_foundation_curriculum",
+      "words": 6954,
+      "SOLID principles": 13,
+      "OO design patterns": 6,
+      "Software architecture": 195,
+      "Design quality attributes": 32,
+      "Clean code & best practices": 30
+    },
+    {
+      "doc_id": "02_isaqb_software_architecture_glossary",
+      "words": 16939,
+      "SOLID principles": 26,
+      "OO design patterns": 35,
+      "Software architecture": 227,
+      "Design quality attributes": 166,
+      "Clean code & best practices": 43
+    },
+    {
+      "doc_id": "03_isaqb_req4arc",
+      "words": 6999,
+      "SOLID principles": 0,
+      "OO design patterns": 0,
+      "Software architecture": 47,
+      "Design quality attributes": 41,
+      "Clean code & best practices": 0
+    },
+    {
+      "doc_id": "04_martin_fowler_refactoring",
+      "words": 1414,
+      "SOLID principles": 0,
+      "OO design patterns": 0,
+      "Software architecture": 0,
+      "Design quality attributes": 0,
+      "Clean code & best practices": 34
+    },
+    {
+      "doc_id": "05_sei_holistic_architecture_analysis",
+      "words": 10472,
+      "SOLID principles": 9,
+      "OO design patterns": 2,
+      "Software architecture": 84,
+      "Design quality attributes": 137,
+      "Clean code & best practices": 18
+    },
+    {
+      "doc_id": "06_sei_evaluating_service_oriented_architecture",
+      "words": 21479,
+      "SOLID principles": 0,
+      "OO design patterns": 0,
+      "Software architecture": 110,
+      "Design quality attributes": 279,
+      "Clean code & best practices": 8
+    }
+  ],
+  "area_totals": {
+    "SOLID principles": 48,
+    "OO design patterns": 43,
+    "Software architecture": 663,
+    "Design quality attributes": 655,
+    "Clean code & best practices": 133
+  },
+  "concepts": [
+    {
+      "area": "SOLID principles",
+      "concept": "Single Responsibility",
+      "total": 12,
+      "documents": 3,
+      "01_isaqb_foundation_curriculum": 1,
+      "02_isaqb_software_architecture_glossary": 8,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 3,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "SOLID principles",
+      "concept": "Open/Closed",
+      "total": 4,
+      "documents": 3,
+      "01_isaqb_foundation_curriculum": 2,
+      "02_isaqb_software_architecture_glossary": 1,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 1,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "SOLID principles",
+      "concept": "Liskov Substitution",
+      "total": 7,
+      "documents": 3,
+      "01_isaqb_foundation_curriculum": 4,
+      "02_isaqb_software_architecture_glossary": 2,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 1,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "SOLID principles",
+      "concept": "Interface Segregation",
+      "total": 5,
+      "documents": 3,
+      "01_isaqb_foundation_curriculum": 1,
+      "02_isaqb_software_architecture_glossary": 3,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 1,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "SOLID principles",
+      "concept": "Dependency Inversion",
+      "total": 6,
+      "documents": 3,
+      "01_isaqb_foundation_curriculum": 2,
+      "02_isaqb_software_architecture_glossary": 3,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 1,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "OO design patterns",
+      "concept": "design pattern (term)",
+      "total": 26,
+      "documents": 2,
+      "01_isaqb_foundation_curriculum": 6,
+      "02_isaqb_software_architecture_glossary": 20,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "OO design patterns",
+      "concept": "Strategy",
+      "total": 18,
+      "documents": 4,
+      "01_isaqb_foundation_curriculum": 1,
+      "02_isaqb_software_architecture_glossary": 6,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 4,
+      "06_sei_evaluating_service_oriented_architecture": 7
+    },
+    {
+      "area": "OO design patterns",
+      "concept": "Observer",
+      "total": 5,
+      "documents": 3,
+      "01_isaqb_foundation_curriculum": 1,
+      "02_isaqb_software_architecture_glossary": 2,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 2,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "OO design patterns",
+      "concept": "Factory",
+      "total": 7,
+      "documents": 1,
+      "01_isaqb_foundation_curriculum": 0,
+      "02_isaqb_software_architecture_glossary": 7,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "OO design patterns",
+      "concept": "Singleton",
+      "total": 2,
+      "documents": 1,
+      "01_isaqb_foundation_curriculum": 0,
+      "02_isaqb_software_architecture_glossary": 2,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "OO design patterns",
+      "concept": "Proxy",
+      "total": 5,
+      "documents": 2,
+      "01_isaqb_foundation_curriculum": 1,
+      "02_isaqb_software_architecture_glossary": 4,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "OO design patterns",
+      "concept": "Adapter",
+      "total": 5,
+      "documents": 2,
+      "01_isaqb_foundation_curriculum": 1,
+      "02_isaqb_software_architecture_glossary": 4,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "OO design patterns",
+      "concept": "Facade",
+      "total": 3,
+      "documents": 2,
+      "01_isaqb_foundation_curriculum": 1,
+      "02_isaqb_software_architecture_glossary": 2,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "OO design patterns",
+      "concept": "Decorator",
+      "total": 2,
+      "documents": 2,
+      "01_isaqb_foundation_curriculum": 0,
+      "02_isaqb_software_architecture_glossary": 1,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 1,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "Software architecture",
+      "concept": "architectural style/pattern",
+      "total": 41,
+      "documents": 4,
+      "01_isaqb_foundation_curriculum": 9,
+      "02_isaqb_software_architecture_glossary": 20,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 4,
+      "06_sei_evaluating_service_oriented_architecture": 8
+    },
+    {
+      "area": "Software architecture",
+      "concept": "layers/layered",
+      "total": 35,
+      "documents": 4,
+      "01_isaqb_foundation_curriculum": 2,
+      "02_isaqb_software_architecture_glossary": 15,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 14,
+      "06_sei_evaluating_service_oriented_architecture": 4
+    },
+    {
+      "area": "Software architecture",
+      "concept": "building block",
+      "total": 66,
+      "documents": 3,
+      "01_isaqb_foundation_curriculum": 24,
+      "02_isaqb_software_architecture_glossary": 41,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 1,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "Software architecture",
+      "concept": "architectural decision",
+      "total": 71,
+      "documents": 5,
+      "01_isaqb_foundation_curriculum": 28,
+      "02_isaqb_software_architecture_glossary": 4,
+      "03_isaqb_req4arc": 7,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 22,
+      "06_sei_evaluating_service_oriented_architecture": 10
+    },
+    {
+      "area": "Software architecture",
+      "concept": "component",
+      "total": 147,
+      "documents": 5,
+      "01_isaqb_foundation_curriculum": 10,
+      "02_isaqb_software_architecture_glossary": 89,
+      "03_isaqb_req4arc": 1,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 8,
+      "06_sei_evaluating_service_oriented_architecture": 39
+    },
+    {
+      "area": "Design quality attributes",
+      "concept": "maintainability",
+      "total": 38,
+      "documents": 4,
+      "01_isaqb_foundation_curriculum": 5,
+      "02_isaqb_software_architecture_glossary": 15,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 17,
+      "06_sei_evaluating_service_oriented_architecture": 1
+    },
+    {
+      "area": "Design quality attributes",
+      "concept": "modifiability",
+      "total": 27,
+      "documents": 2,
+      "01_isaqb_foundation_curriculum": 0,
+      "02_isaqb_software_architecture_glossary": 4,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 23
+    },
+    {
+      "area": "Design quality attributes",
+      "concept": "performance",
+      "total": 74,
+      "documents": 4,
+      "01_isaqb_foundation_curriculum": 2,
+      "02_isaqb_software_architecture_glossary": 16,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 5,
+      "06_sei_evaluating_service_oriented_architecture": 51
+    },
+    {
+      "area": "Design quality attributes",
+      "concept": "security",
+      "total": 146,
+      "documents": 5,
+      "01_isaqb_foundation_curriculum": 3,
+      "02_isaqb_software_architecture_glossary": 46,
+      "03_isaqb_req4arc": 1,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 1,
+      "06_sei_evaluating_service_oriented_architecture": 95
+    },
+    {
+      "area": "Design quality attributes",
+      "concept": "reliability",
+      "total": 65,
+      "documents": 5,
+      "01_isaqb_foundation_curriculum": 5,
+      "02_isaqb_software_architecture_glossary": 11,
+      "03_isaqb_req4arc": 1,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 2,
+      "06_sei_evaluating_service_oriented_architecture": 46
+    },
+    {
+      "area": "Design quality attributes",
+      "concept": "testability",
+      "total": 14,
+      "documents": 4,
+      "01_isaqb_foundation_curriculum": 0,
+      "02_isaqb_software_architecture_glossary": 5,
+      "03_isaqb_req4arc": 3,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 2,
+      "06_sei_evaluating_service_oriented_architecture": 4
+    },
+    {
+      "area": "Design quality attributes",
+      "concept": "quality scenario",
+      "total": 29,
+      "documents": 5,
+      "01_isaqb_foundation_curriculum": 1,
+      "02_isaqb_software_architecture_glossary": 4,
+      "03_isaqb_req4arc": 3,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 7,
+      "06_sei_evaluating_service_oriented_architecture": 14
+    },
+    {
+      "area": "Design quality attributes",
+      "concept": "tradeoff",
+      "total": 71,
+      "documents": 5,
+      "01_isaqb_foundation_curriculum": 5,
+      "02_isaqb_software_architecture_glossary": 7,
+      "03_isaqb_req4arc": 1,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 28,
+      "06_sei_evaluating_service_oriented_architecture": 30
+    },
+    {
+      "area": "Clean code & best practices",
+      "concept": "refactoring",
+      "total": 40,
+      "documents": 3,
+      "01_isaqb_foundation_curriculum": 0,
+      "02_isaqb_software_architecture_glossary": 4,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 34,
+      "05_sei_holistic_architecture_analysis": 2,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "Clean code & best practices",
+      "concept": "code smell",
+      "total": 0,
+      "documents": 0,
+      "01_isaqb_foundation_curriculum": 0,
+      "02_isaqb_software_architecture_glossary": 0,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "Clean code & best practices",
+      "concept": "coupling",
+      "total": 44,
+      "documents": 4,
+      "01_isaqb_foundation_curriculum": 14,
+      "02_isaqb_software_architecture_glossary": 17,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 5,
+      "06_sei_evaluating_service_oriented_architecture": 8
+    },
+    {
+      "area": "Clean code & best practices",
+      "concept": "cohesion",
+      "total": 18,
+      "documents": 3,
+      "01_isaqb_foundation_curriculum": 2,
+      "02_isaqb_software_architecture_glossary": 14,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 2,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "Clean code & best practices",
+      "concept": "technical debt",
+      "total": 7,
+      "documents": 1,
+      "01_isaqb_foundation_curriculum": 0,
+      "02_isaqb_software_architecture_glossary": 0,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 7,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "Clean code & best practices",
+      "concept": "readability",
+      "total": 3,
+      "documents": 2,
+      "01_isaqb_foundation_curriculum": 2,
+      "02_isaqb_software_architecture_glossary": 1,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "Clean code & best practices",
+      "concept": "unit test",
+      "total": 1,
+      "documents": 1,
+      "01_isaqb_foundation_curriculum": 0,
+      "02_isaqb_software_architecture_glossary": 1,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    },
+    {
+      "area": "Clean code & best practices",
+      "concept": "separation of concerns",
+      "total": 5,
+      "documents": 2,
+      "01_isaqb_foundation_curriculum": 1,
+      "02_isaqb_software_architecture_glossary": 4,
+      "03_isaqb_req4arc": 0,
+      "04_martin_fowler_refactoring": 0,
+      "05_sei_holistic_architecture_analysis": 0,
+      "06_sei_evaluating_service_oriented_architecture": 0
+    }
+  ],
+  "top_repeated_lines": [
+    [
+      "Refer to [ISO-25010].",
+      23
+    ]
+  ]
+}

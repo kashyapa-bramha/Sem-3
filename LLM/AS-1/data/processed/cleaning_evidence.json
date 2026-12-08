@@ -1,0 +1,102 @@
+{
+  "summary": {
+    "source_pdfs": 6,
+    "extracted_documents": 6,
+    "extracted_pages": 271,
+    "extracted_words": 72751,
+    "noise_lines_removed": 983,
+    "non_content_pages_removed": 37,
+    "documents_rejected_by_length": 0,
+    "duplicate_documents_removed": 0,
+    "duplicate_pages_removed": 0,
+    "duplicate_paragraphs_removed_exact": 0,
+    "duplicate_paragraphs_removed_near": 0,
+    "documents_rejected_by_language": 0,
+    "final_txt_files": 6,
+    "final_pages": 234,
+    "final_word_count": 64257
+  },
+  "repairs": {
+    "drop_caps_merged": 1,
+    "end_of_article_marks_removed": 1,
+    "hyphens_kept": 62,
+    "hyphens_removed": 618
+  },
+  "dedup": {
+    "paragraphs_compared": 826,
+    "closest_paragraph_pairs": [
+      {
+        "jaccard": 0.719,
+        "first": "02_isaqb_software_architecture_glossary:p53",
+        "second": "02_isaqb_software_architecture_glossary:p58",
+        "first_text": "Please note: This translation table is not supposed to be complete, several Engl",
+        "second_text": "Please note: This translation table is not supposed to be complete, several Engl"
+      },
+      {
+        "jaccard": 0.593,
+        "first": "02_isaqb_software_architecture_glossary:p30",
+        "second": "02_isaqb_software_architecture_glossary:p30",
+        "first_text": "Architecture pattern, often used to implement user interfaces. It divides a syst",
+        "second_text": "Architecture pattern, often used to implement user interfaces. It divides a syst"
+      },
+      {
+        "jaccard": 0.418,
+        "first": "06_sei_evaluating_service_oriented_architecture:p66",
+        "second": "06_sei_evaluating_service_oriented_architecture:p71",
+        "first_text": "(Response) The OPC receives the duplicate request, but the consumer is not doubl",
+        "second_text": "The Consumer Web site sent a purchase order request to the OPC. The OPC processe"
+      },
+      {
+        "jaccard": 0.361,
+        "first": "02_isaqb_software_architecture_glossary:p40",
+        "second": "02_isaqb_software_architecture_glossary:p49",
+        "first_text": "Degree to which the amounts and types of resources used by a product or system, ",
+        "second_text": "Degree to which the response and processing times and throughput rates of a prod"
+      },
+      {
+        "jaccard": 0.344,
+        "first": "02_isaqb_software_architecture_glossary:p16",
+        "second": "02_isaqb_software_architecture_glossary:p46",
+        "first_text": "A fundamental principle for designing the structure of software systems (also se",
+        "second_text": "A fundamental principle for designing the structure of software systems (also se"
+      }
+    ],
+    "closest_document_pair": {
+      "jaccard": 0.0098,
+      "first": "01_isaqb_foundation_curriculum",
+      "second": "02_isaqb_software_architecture_glossary"
+    }
+  },
+  "length_profile": [
+    {
+      "doc_id": "01_isaqb_foundation_curriculum",
+      "words": 6954,
+      "pages": 31
+    },
+    {
+      "doc_id": "02_isaqb_software_architecture_glossary",
+      "words": 16939,
+      "pages": 66
+    },
+    {
+      "doc_id": "03_isaqb_req4arc",
+      "words": 6999,
+      "pages": 31
+    },
+    {
+      "doc_id": "04_martin_fowler_refactoring",
+      "words": 1414,
+      "pages": 2
+    },
+    {
+      "doc_id": "05_sei_holistic_architecture_analysis",
+      "words": 10472,
+      "pages": 32
+    },
+    {
+      "doc_id": "06_sei_evaluating_service_oriented_architecture",
+      "words": 21479,
+      "pages": 72
+    }
+  ]
+}

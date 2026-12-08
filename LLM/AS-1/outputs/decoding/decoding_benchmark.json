@@ -1,0 +1,984 @@
+{
+  "stage": "Part C Step 1 - decoding strategies and sampling",
+  "created_utc": "2026-12-08T09:02:12+00:00",
+  "model": {
+    "id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dtype": "bfloat16",
+    "adapter": null
+  },
+  "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+  "gpu_state_before": {
+    "clocks.sm": "210",
+    "clocks.max.sm": "3105",
+    "temperature.gpu": "51",
+    "power.draw": "6.99",
+    "utilization.gpu": "5",
+    "pstate": "P8"
+  },
+  "gpu_state_after": {
+    "clocks.sm": "510",
+    "clocks.max.sm": "3105",
+    "temperature.gpu": "59",
+    "power.draw": "23.90",
+    "utilization.gpu": "39",
+    "pstate": "P4"
+  },
+  "max_new_tokens": 150,
+  "seed": 42,
+  "sweep_seeds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "timing_protocol": {
+    "warmup_rounds": 2,
+    "timed_repeats": 5,
+    "order": "interleaved, rotated each round",
+    "reported": "median (min and max also stored)",
+    "measured": "model.generate only, GPU synchronised"
+  },
+  "configurations": [
+    {
+      "configuration": "Greedy",
+      "do_sample": false,
+      "num_beams": 1,
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "repetition_penalty": 1.0,
+      "max_new_tokens": 150
+    },
+    {
+      "configuration": "Beam Search",
+      "do_sample": false,
+      "num_beams": 4,
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "repetition_penalty": 1.0,
+      "max_new_tokens": 150
+    },
+    {
+      "configuration": "Top-K",
+      "do_sample": true,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 50.0,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0,
+      "max_new_tokens": 150
+    },
+    {
+      "configuration": "Top-P",
+      "do_sample": true,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 0.0,
+      "top_p": 0.9,
+      "repetition_penalty": 1.0,
+      "max_new_tokens": 150
+    },
+    {
+      "configuration": "Temp 0.2",
+      "do_sample": true,
+      "num_beams": 1,
+      "temperature": 0.2,
+      "top_k": 0.0,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0,
+      "max_new_tokens": 150
+    },
+    {
+      "configuration": "Temp 0.7",
+      "do_sample": true,
+      "num_beams": 1,
+      "temperature": 0.7,
+      "top_k": 0.0,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0,
+      "max_new_tokens": 150
+    },
+    {
+      "configuration": "Temp 1.0",
+      "do_sample": true,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 0.0,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0,
+      "max_new_tokens": 150
+    }
+  ],
+  "library_versions": {
+    "torch": "2.12.1+cu132",
+    "transformers": "5.26.0"
+  },
+  "results": [
+    {
+      "prompt_id": "P1",
+      "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+      "config": "greedy",
+      "label": "Greedy",
+      "settings": {
+        "do_sample": false,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": null,
+      "response": "The Dependency Inversion Principle (DIP) is a fundamental concept in software design that emphasizes the separation of concerns and the inversion of dependencies. It states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Conversely, low-level modules should depend on abstractions, not on concrete implementations.\n\n### Key Points of Dependency Inversion Principle (DIP):\n\n1. **Abstractions Should Depend on Concrete Implementations, Not the Other Way Around:**\n   - High-level modules should depend on abstractions, not on concrete classes. This means that high-level modules should define interfaces or abstract classes that specify the behavior they expect, rather than concrete classes that implement that behavior.\n   - Low-level modules should depend on ab",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 9.958422400000927,
+      "tokens_per_second": 15.06262678714914,
+      "latency_min_s": 7.777207899998757,
+      "latency_max_s": 14.281209500000841,
+      "latency_runs_s": [
+        8.5019,
+        7.7772,
+        9.9584,
+        14.2812,
+        12.9828
+      ],
+      "tokens_per_second_runs": [
+        17.64,
+        19.29,
+        15.06,
+        10.5,
+        11.55
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.770904541015625
+    },
+    {
+      "prompt_id": "P1",
+      "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+      "config": "beam4",
+      "label": "Beam Search",
+      "settings": {
+        "do_sample": false,
+        "num_beams": 4,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": null,
+      "response": "The Dependency Inversion Principle (DIP) is a fundamental concept in software design, introduced by Robert C. Martin (also known as Uncle Bob) in his book \"Clean Code: A Handbook of Agile Software Craftsmanship.\" DIP is a part of the SOLID principles, which are a set of guidelines for designing maintainable and scalable software systems.\n\n### What is the Dependency Inversion Principle (DIP)?\n\nThe Dependency Inversion Principle states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions.\n\n### Why is it important in software design?\n\n1. **Encapsulation**: DIP promotes encapsulation, which is the practice",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 11.497327700000824,
+      "tokens_per_second": 13.046509929432494,
+      "latency_min_s": 8.640164800001003,
+      "latency_max_s": 19.607137999999395,
+      "latency_runs_s": [
+        11.4973,
+        9.4995,
+        8.6402,
+        14.6915,
+        19.6071
+      ],
+      "tokens_per_second_runs": [
+        13.05,
+        15.79,
+        17.36,
+        10.21,
+        7.65
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.7975807189941406
+    },
+    {
+      "prompt_id": "P1",
+      "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+      "config": "top_k",
+      "label": "Top-K",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The Dependency Inversion Principle (DIP) is one of the four major SOLID principles in software design created by Robert C. Martin, commonly known as \"Don't Repeat Yourself\" (DRY). The DIP is derived from the SOLID principles, so DIP is a special case of the SOLID principle. In this context, \"object\" refers to the class. Object-Oriented Software Design (OOSD) is a method. Object-Oriented methodology is a way of creating software that is based on the principles of object-oriented programming. DIP asserts that high-level abstractions should not depend upon low-level details; both should depend upon abstractions of each other. \n\nThe Dependency Inversion Principle advocates that the code",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 8.895154900001216,
+      "tokens_per_second": 16.863112749164095,
+      "latency_min_s": 8.032289999999193,
+      "latency_max_s": 13.947185299999546,
+      "latency_runs_s": [
+        8.8952,
+        8.4798,
+        8.0323,
+        13.9472,
+        12.382
+      ],
+      "tokens_per_second_runs": [
+        16.86,
+        17.69,
+        18.67,
+        10.75,
+        12.11
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.772036552429199
+    },
+    {
+      "prompt_id": "P1",
+      "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+      "config": "top_p",
+      "label": "Top-P",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 1.0,
+        "top_k": 0,
+        "top_p": 0.9,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The Dependency Inversion Principle (DIP) is one of the four major SOLID principles in software design. It states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Similarly, abstractions should not depend on details, but details should depend on abstractions. This principle promotes the inversion of control, making it easier to change or substitute classes or modules without affecting each other.\n\nThe principle is important for several reasons:\n\n1. **Decoupling**: It promotes loose coupling between modules. Low-level modules should not depend on high-level modules, but both should depend on abstractions (interfaces or abstract classes). This helps to reduce the dependencies and thus the coupling between different parts of the software.\n\n2.",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 7.981513699998686,
+      "tokens_per_second": 18.793427617624047,
+      "latency_min_s": 7.7700206999998045,
+      "latency_max_s": 12.41424840000036,
+      "latency_runs_s": [
+        7.77,
+        9.1099,
+        7.9815,
+        7.8753,
+        12.4142
+      ],
+      "tokens_per_second_runs": [
+        19.3,
+        16.47,
+        18.79,
+        19.05,
+        12.08
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.7732648849487305
+    },
+    {
+      "prompt_id": "P1",
+      "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+      "config": "temp_0.2",
+      "label": "Temp 0.2",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 0.2,
+        "top_k": 0,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The Dependency Inversion Principle (DIP) is a fundamental concept in software design that emphasizes the separation of concerns between the high-level modules (which define the interface) and the low-level modules (which implement the interface). The principle states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Conversely, low-level modules should depend on abstractions, not on concrete implementations.\n\n### Why is DIP Important?\n\n1. **Encapsulation**: DIP promotes encapsulation by allowing high-level modules to interact with low-level modules through abstractions rather than concrete implementations. This makes the code more modular and easier to maintain.\n\n2. **Flexibility and Reusability**: By decoupling high-level and low-level",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 8.368792299999768,
+      "tokens_per_second": 17.923733153229787,
+      "latency_min_s": 8.270933399999194,
+      "latency_max_s": 18.43612039999971,
+      "latency_runs_s": [
+        8.3326,
+        8.2709,
+        8.3688,
+        18.4361,
+        11.8755
+      ],
+      "tokens_per_second_runs": [
+        18.0,
+        18.14,
+        17.92,
+        8.14,
+        12.63
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.772036552429199
+    },
+    {
+      "prompt_id": "P1",
+      "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+      "config": "temp_0.7",
+      "label": "Temp 0.7",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 0.7,
+        "top_k": 0,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The Dependency Inversion Principle (DIP) is a fundamental concept in software design and programming that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Conversely, low-level modules should depend on abstractions, not on concrete implementations. This principle emphasizes that the design of the software should be based on abstract interfaces rather than specific concrete classes.\n\n### Key Points of DIP:\n\n1. **Abstraction**: The principle promotes the use of abstractions over concrete implementations. This means that instead of depending on specific classes, high-level modules should depend on interfaces (abstract classes or interfaces), and low-level modules should depend on these interfaces.\n\n2. **Decoupling**: By decoupling the dependencies, D",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 8.317778499998894,
+      "tokens_per_second": 18.03366127145847,
+      "latency_min_s": 7.997346199999811,
+      "latency_max_s": 15.89032920000136,
+      "latency_runs_s": [
+        8.3178,
+        7.9973,
+        8.2208,
+        14.7421,
+        15.8903
+      ],
+      "tokens_per_second_runs": [
+        18.03,
+        18.76,
+        18.25,
+        10.17,
+        9.44
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.772036552429199
+    },
+    {
+      "prompt_id": "P1",
+      "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+      "config": "temp_1.0",
+      "label": "Temp 1.0",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 1.0,
+        "top_k": 0,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The Dependency Inversion Principle (DIP) is one of the four major SOLID principles in software design created by Robert C. Martin, commonly known as \"Don't Repeat Yourself\" (DRY). The DIP is derived from Kent Beck’s Extended Object-Oriented Design Patterns, observed and outlined by Grady Booch. Object composition, the immediate surrounds An object's system, must exist and be explicit. Relationships or dependencies between components should live at the syntactic level, not at the semantic level. The DIP supports a separation of concerns, asserting that high-level components should not depend upon low-level components; both should depend upon abstractions. Abstractions should not depend upon details; details should depend upon abstractions. The DIP",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 8.959452000000965,
+      "tokens_per_second": 16.742095387082138,
+      "latency_min_s": 7.3235831999991206,
+      "latency_max_s": 15.33777790000022,
+      "latency_runs_s": [
+        7.3236,
+        8.6633,
+        8.9595,
+        15.3378,
+        12.7606
+      ],
+      "tokens_per_second_runs": [
+        20.48,
+        17.31,
+        16.74,
+        9.78,
+        11.75
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.771470546722412
+    },
+    {
+      "prompt_id": "P2",
+      "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+      "config": "greedy",
+      "label": "Greedy",
+      "settings": {
+        "do_sample": false,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": null,
+      "response": "The Factory Pattern and the Strategy Pattern are both design patterns used in software development to achieve different objectives. Here's a comparison of the two patterns, along with an example of how they can be used in a software design:\n\n### Factory Pattern\n\n**Definition:**\nThe Factory Pattern is a creational design pattern that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created.\n\n**Key Points:**\n- **Creation of Objects:** The Factory Pattern allows for the creation of objects without specifying the exact class of the object to be created.\n- **Flexibility:** It provides a way to create objects in a flexible manner, allowing for different implementations of the same interface.\n- **Abstraction:** It",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 14.255128900000273,
+      "tokens_per_second": 10.522528491481907,
+      "latency_min_s": 12.405238100000133,
+      "latency_max_s": 20.886936499999138,
+      "latency_runs_s": [
+        12.4052,
+        12.5631,
+        19.9783,
+        20.8869,
+        14.2551
+      ],
+      "tokens_per_second_runs": [
+        12.09,
+        11.94,
+        7.51,
+        7.18,
+        10.52
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.770904541015625
+    },
+    {
+      "prompt_id": "P2",
+      "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+      "config": "beam4",
+      "label": "Beam Search",
+      "settings": {
+        "do_sample": false,
+        "num_beams": 4,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": null,
+      "response": "The Factory Pattern and the Strategy Pattern are both design patterns used in software development, but they serve different purposes and have distinct characteristics.\n\n### Factory Pattern\nThe Factory Pattern is a creational design pattern that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created. This pattern is useful when you need to create objects based on a set of rules or constraints that are not known at the time of object creation.\n\n**Key Characteristics:**\n1. **Object Creation Decoupling:** The Factory Pattern decouples the creation of an object from its use.\n2. **Flexibility:** It allows for the creation of different types of objects without changing the client code.\n3. **Single Responsibility:** The",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 16.369566100000156,
+      "tokens_per_second": 9.163346119479524,
+      "latency_min_s": 15.012656400000196,
+      "latency_max_s": 18.787181100000453,
+      "latency_runs_s": [
+        18.7872,
+        18.6028,
+        15.0737,
+        16.3696,
+        15.0127
+      ],
+      "tokens_per_second_runs": [
+        7.98,
+        8.06,
+        9.95,
+        9.16,
+        9.99
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.7975807189941406
+    },
+    {
+      "prompt_id": "P2",
+      "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+      "config": "top_k",
+      "label": "Top-K",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The Factory Pattern and the Strategy Pattern are both design patterns used to create behavior or methods but serve slightly different purposes in software design.\n\n### Factory Pattern\nThe Factory Pattern is a creational pattern that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created. It facilitates object creation flexibility and decouples the creation process from its usage by allowing a factory to create any subclass or subcollection of a hierarchy. This pattern also facilitates code reuse and can be used to simplify the design of composite objects.\n\n**Example:**\n```python\nclass AbstractFactory:\n    def create_product_a(self):\n        raise NotImplementedError(\"Subclass should implement this method\")\n\n    def create_product_b(self):\n        raise NotImplementedError(\"",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 14.024072099999103,
+      "tokens_per_second": 10.695894810752549,
+      "latency_min_s": 10.742884200000844,
+      "latency_max_s": 20.436638899998798,
+      "latency_runs_s": [
+        14.0241,
+        20.4366,
+        10.7429,
+        14.1933,
+        13.5556
+      ],
+      "tokens_per_second_runs": [
+        10.7,
+        7.34,
+        13.96,
+        10.57,
+        11.07
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.772036552429199
+    },
+    {
+      "prompt_id": "P2",
+      "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+      "config": "top_p",
+      "label": "Top-P",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 1.0,
+        "top_k": 0,
+        "top_p": 0.9,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The Factory Pattern and the Strategy Pattern are both design patterns used to create flexibility and ease of use in software development. However, they differ in their purposes, implementation, and usage.\n\n1. Factory Pattern:\nThe Factory Pattern is a creational pattern used to create objects without exposing instantiation details to the client. It provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created.\n\nDifference:\n- Factory Pattern is used for creating objects, whereas Strategy Pattern is used for selecting an algorithm.\n- Factory Pattern is used to create objects with different types based on the requirements, whereas Strategy Pattern is used to provide different behaviors or algorithms.\n\nExample:\n```python\nclass ShapeFactory:\n    def getShape(self,",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 13.488419799999974,
+      "tokens_per_second": 11.120650322582657,
+      "latency_min_s": 11.942377599998508,
+      "latency_max_s": 16.45160720000058,
+      "latency_runs_s": [
+        15.0071,
+        16.4516,
+        11.9424,
+        13.4884,
+        12.955
+      ],
+      "tokens_per_second_runs": [
+        10.0,
+        9.12,
+        12.56,
+        11.12,
+        11.58
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.7732648849487305
+    },
+    {
+      "prompt_id": "P2",
+      "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+      "config": "temp_0.2",
+      "label": "Temp 0.2",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 0.2,
+        "top_k": 0,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The Factory Pattern and the Strategy Pattern are both design patterns used in software development to achieve various design goals, but they serve different purposes and have distinct characteristics.\n\n### Factory Pattern\n\n**Purpose:**\nThe Factory Pattern is used to encapsulate the creation of objects so that the details of object creation are hidden from the client. This allows for flexibility in creating objects without changing the client code.\n\n**Usage:**\n- **Encapsulation:** The client does not need to know how objects are created.\n- **Flexibility:** The creation process can be changed without affecting the client code.\n- **Dependency Injection:** The client can pass the object creation process to the factory, which can then create the object.\n\n**Example:**\n```java\npublic interface Shape {",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 15.487422899999729,
+      "tokens_per_second": 9.685278239545111,
+      "latency_min_s": 11.828651199999513,
+      "latency_max_s": 17.79941940000026,
+      "latency_runs_s": [
+        16.5566,
+        11.8287,
+        17.7994,
+        15.4874,
+        13.0109
+      ],
+      "tokens_per_second_runs": [
+        9.06,
+        12.68,
+        8.43,
+        9.69,
+        11.53
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.772036552429199
+    },
+    {
+      "prompt_id": "P2",
+      "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+      "config": "temp_0.7",
+      "label": "Temp 0.7",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 0.7,
+        "top_k": 0,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The Factory Pattern and the Strategy Pattern are both design patterns used to solve different problems in software design. Here's a comparison of these two patterns and a simple example of their usage:\n\n1. Factory Pattern:\nThe Factory Pattern is a creational pattern that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created. It's useful when you want to provide a flexible mechanism for creating objects without specifying their exact classes.\n\n2. Strategy Pattern:\nThe Strategy Pattern is a behavioral design pattern that allows you to define a family of algorithms, encapsulate each one, and make them interchangeable. This allows for flexible behavior without altering the client code.\n\nDifferences:\n- Factory Pattern is about creating objects, while",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 13.151437000000442,
+      "tokens_per_second": 11.405597730498572,
+      "latency_min_s": 10.40545579999889,
+      "latency_max_s": 31.847612300000037,
+      "latency_runs_s": [
+        13.1514,
+        10.4055,
+        31.8476,
+        13.9706,
+        11.4443
+      ],
+      "tokens_per_second_runs": [
+        11.41,
+        14.42,
+        4.71,
+        10.74,
+        13.11
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.772036552429199
+    },
+    {
+      "prompt_id": "P2",
+      "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+      "config": "temp_1.0",
+      "label": "Temp 1.0",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 1.0,
+        "top_k": 0,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The Factory Pattern and the Strategy Pattern are both design patterns used to create behavior or methods but serve slightly different purposes in software design.\n\n### Factory Pattern\nThe Factory Pattern is a creational pattern that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created. It facilitates object creation flexibility and decouples the creation process from its usage by allowing a builder to create and return an object.\n\n**Example:**\n```python\nfrom abc import ABC, abstractmethod\n\n# Abstract Base Class for the Factory\nclass AbstractProduct(ABC):\n    @abstractmethod\n    def product_function(self) -> None:\n        pass\n\n# Concrete Product A\nclass ConcreteProductA(AbstractProduct):\n    def product_function(self",
+      "input_tokens": 27,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 12.913810599999124,
+      "tokens_per_second": 11.615471578931952,
+      "latency_min_s": 11.4011131999996,
+      "latency_max_s": 25.37129079999977,
+      "latency_runs_s": [
+        12.9101,
+        11.4011,
+        25.3713,
+        19.0584,
+        12.9138
+      ],
+      "tokens_per_second_runs": [
+        11.62,
+        13.16,
+        5.91,
+        7.87,
+        11.62
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.771470546722412
+    },
+    {
+      "prompt_id": "P3",
+      "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+      "config": "greedy",
+      "label": "Greedy",
+      "settings": {
+        "do_sample": false,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": null,
+      "response": "The design problem in this scenario is **tight coupling**. Tight coupling occurs when a high-level class depends on low-level classes in a way that makes the system difficult to change or modify. In this case, the high-level business logic class is tightly coupled to multiple low-level implementation classes, which can lead to several issues:\n\n1. **Testability**: It becomes difficult to test the high-level business logic class independently of the low-level implementation classes.\n2. **Maintainability**: Changes in the low-level implementation classes can break the high-level business logic class without proper decoupling.\n3. **Scalability**: Adding new low-level implementation classes or modifying existing ones can lead to cascading changes in the high-level business logic class, making",
+      "input_tokens": 38,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 13.427894899999956,
+      "tokens_per_second": 11.170775547252793,
+      "latency_min_s": 12.85450370000035,
+      "latency_max_s": 16.878054699998756,
+      "latency_runs_s": [
+        15.1272,
+        16.8781,
+        12.8545,
+        13.3259,
+        13.4279
+      ],
+      "tokens_per_second_runs": [
+        9.92,
+        8.89,
+        11.67,
+        11.26,
+        11.17
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.77128267288208
+    },
+    {
+      "prompt_id": "P3",
+      "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+      "config": "beam4",
+      "label": "Beam Search",
+      "settings": {
+        "do_sample": false,
+        "num_beams": 4,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": null,
+      "response": "The design problem in this scenario is the **tight coupling** between the high-level business logic class and the low-level implementation classes. This tight coupling can lead to several issues:\n\n1. **Testability**: It becomes difficult to test the high-level business logic class independently of the low-level implementation classes.\n2. **Maintainability**: Changes in the low-level implementation classes can affect the high-level business logic class without proper decoupling.\n3. **Scalability**: Adding new low-level implementation classes or modifying existing ones can complicate the high-level business logic class.\n4. **Reusability**: The high-level business logic class may become tightly bound to specific implementations, reducing its reusability.\n\nTo address these issues, an appropriate improvement",
+      "input_tokens": 38,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 15.468093900000895,
+      "tokens_per_second": 9.697381006976647,
+      "latency_min_s": 13.989115399999719,
+      "latency_max_s": 18.971194100000503,
+      "latency_runs_s": [
+        13.9891,
+        14.8738,
+        15.4681,
+        18.9712,
+        16.5727
+      ],
+      "tokens_per_second_runs": [
+        10.72,
+        10.08,
+        9.7,
+        7.91,
+        9.05
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.8003721237182617
+    },
+    {
+      "prompt_id": "P3",
+      "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+      "config": "top_k",
+      "label": "Top-K",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The design problem identified in this situation is a high coupling between the business logic and the implementation details. In object-oriented design, high coupling leads to tight integration between different parts of a system, making it harder to maintain and modify. When a high-level business logic class directly relies on low-level implementation classes, it violates the Single Responsibility Principle, which states that each class should have only one reason to change and only one responsibility.\n\nTo resolve this issue and improve the design, consider the following implementation approaches:\n\n1. **Dependency Inversion Principle (DIP):**\n   Use DIP principles to ensure that abstractions depend on their implementations. Implement the low-level classes and expose high-level abstractions instead of using or coupling directly with the low-level classes.",
+      "input_tokens": 38,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 16.208678000000873,
+      "tokens_per_second": 9.254301923944194,
+      "latency_min_s": 12.12550740000006,
+      "latency_max_s": 19.284939299999678,
+      "latency_runs_s": [
+        12.1255,
+        14.9521,
+        18.2687,
+        16.2087,
+        19.2849
+      ],
+      "tokens_per_second_runs": [
+        12.37,
+        10.03,
+        8.21,
+        9.25,
+        7.78
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.7724146842956543
+    },
+    {
+      "prompt_id": "P3",
+      "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+      "config": "top_p",
+      "label": "Top-P",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 1.0,
+        "top_k": 0,
+        "top_p": 0.9,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The design problem identified in this scenario is a high coupling between the business logic class and the low-level implementation classes. This can lead to increased complexity, making the system harder to maintain and extend, and may also increase the likelihood of bugs due to tight coupling.\n\nAn appropriate improvement is to decouple the business logic class from the low-level implementation classes by creating an interface that the business logic class can implement and then use. This approach, known as a Service-Oriented Architecture (SOA), can help improve the maintainability, scalability, and reusability of the code. Here is an example:\n\n1. **Define an Interface for the Business Logic:**\n```java\n// Define an interface for the business logic\ninterface BusinessLogic {",
+      "input_tokens": 38,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 13.86309699999947,
+      "tokens_per_second": 10.820093085982572,
+      "latency_min_s": 12.663700499999322,
+      "latency_max_s": 22.60158330000013,
+      "latency_runs_s": [
+        13.8529,
+        12.6637,
+        13.8631,
+        14.0626,
+        22.6016
+      ],
+      "tokens_per_second_runs": [
+        10.83,
+        11.84,
+        10.82,
+        10.67,
+        6.64
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.7735586166381836
+    },
+    {
+      "prompt_id": "P3",
+      "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+      "config": "temp_0.2",
+      "label": "Temp 0.2",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 0.2,
+        "top_k": 0,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The design problem in this scenario is **tight coupling**. Tight coupling occurs when a high-level class depends on low-level classes in a way that makes it difficult to change the implementation of the low-level classes without affecting the high-level class. This can lead to maintenance issues and make the system harder to test and modify.\n\n### Recommendation for Improvement\n\nTo address this issue, the recommended improvement is to refactor the code to promote loose coupling. This can be achieved through several strategies:\n\n1. **Dependency Injection**: Instead of having the high-level class directly instantiate the low-level classes, use dependency injection. The high-level class should accept the low-level classes as parameters when it is instantiated. This allows the low-level classes to be replaced at runtime without affecting the",
+      "input_tokens": 38,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 14.240344799998638,
+      "tokens_per_second": 10.533452813587376,
+      "latency_min_s": 12.07174379999924,
+      "latency_max_s": 15.760904599999776,
+      "latency_runs_s": [
+        12.0717,
+        14.2403,
+        14.4719,
+        14.0366,
+        15.7609
+      ],
+      "tokens_per_second_runs": [
+        12.43,
+        10.53,
+        10.36,
+        10.69,
+        9.52
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.7724146842956543
+    },
+    {
+      "prompt_id": "P3",
+      "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+      "config": "temp_0.7",
+      "label": "Temp 0.7",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 0.7,
+        "top_k": 0,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The design problem identified in this situation is a **tight coupling** between the high-level business logic class and the low-level implementation classes. This means that changes to the low-level implementations can affect the business logic, making it difficult to maintain or change the business logic without also modifying the low-level implementations. This can lead to maintenance issues and potential bugs.\n\n**Recommended Improvement:**\n\nTo address this issue, consider adopting a **Design by Contract** (DbC) approach or implementing **Dependency Injection**. DbC is a programming methodology that provides a way to specify the contracts that must be met by a function or method being called. This can help ensure that the low-level classes adhere to the expected behavior and reduce coupling between the business logic and the implementation",
+      "input_tokens": 38,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 14.866466400000718,
+      "tokens_per_second": 10.089822017153502,
+      "latency_min_s": 14.06308109999918,
+      "latency_max_s": 22.087203999999474,
+      "latency_runs_s": [
+        15.2402,
+        14.7751,
+        14.0631,
+        14.8665,
+        22.0872
+      ],
+      "tokens_per_second_runs": [
+        9.84,
+        10.15,
+        10.67,
+        10.09,
+        6.79
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.7724146842956543
+    },
+    {
+      "prompt_id": "P3",
+      "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+      "config": "temp_1.0",
+      "label": "Temp 1.0",
+      "settings": {
+        "do_sample": true,
+        "num_beams": 1,
+        "repetition_penalty": 1.0,
+        "temperature": 1.0,
+        "top_k": 0,
+        "top_p": 1.0,
+        "max_new_tokens": 150
+      },
+      "seed": 42,
+      "response": "The design problem identified in this situation is a high coupling between the business logic and the implementation details. In object-oriented design, high coupling leads to non-reusability, increased complexity, and difficulty in maintaining or modifying the system. By decoupling the objects so that the business logic does not directly depend on the implementation details, we can improve the modularity, reusability, and maintainability of the software.\n\nThe appropriate improvement would be to refactor the code so that the business logic interacts with the implementation only through an interface or a higher-level abstraction. To achieve this, you can create a new interface or abstract class that encapsulates the common functionality of the low-level classes and expose all the crucial or unique functionality as methods. Here is a",
+      "input_tokens": 38,
+      "output_tokens": 150,
+      "finish_reason": "length",
+      "latency_s": 14.940737900000386,
+      "tokens_per_second": 10.039664774522022,
+      "latency_min_s": 13.449266999999963,
+      "latency_max_s": 18.574298699999417,
+      "latency_runs_s": [
+        13.8151,
+        15.6809,
+        13.4493,
+        14.9407,
+        18.5743
+      ],
+      "tokens_per_second_runs": [
+        10.86,
+        9.57,
+        11.15,
+        10.04,
+        8.08
+      ],
+      "repeats": 5,
+      "identical_text_across_repeats": true,
+      "identical_tokens_across_repeats": true,
+      "peak_allocated_gib": 3.771848678588867
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "stage": "Part A Step 2 - baseline model output (no system prompt)",
+  "created_utc": "2026-12-08T10:25:19+00:00",
+  "model": {
+    "id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dtype": "torch.bfloat16"
+  },
+  "hardware": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10",
+    "cpu_logical_cores": 28,
+    "system_ram_gib": 63.6,
+    "torch": "2.12.1+cu132",
+    "cuda_runtime": "13.2",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+    "compute_capability": "8.9",
+    "multiprocessors": 40,
+    "total_vram_gib": 11.99,
+    "free_vram_gib": 10.87,
+    "bf16_reported_supported": true,
+    "driver_version": "597.30",
+    "power_limit_w": null,
+    "vram_in_use_by_system_mib": 462.0
+  },
+  "vram": {
+    "after_load": {
+      "allocated_gib": 2.883,
+      "peak_allocated_gib": 2.883,
+      "reserved_gib": 2.938,
+      "free_gib": 7.894,
+      "total_gib": 11.994
+    },
+    "after_generation": {
+      "allocated_gib": 2.883,
+      "peak_allocated_gib": 2.9,
+      "reserved_gib": 2.943,
+      "free_gib": 7.888,
+      "total_gib": 11.994
+    },
+    "peak_allocated_during_generation_gib": 2.9
+  },
+  "generation_settings": {
+    "max_new_tokens": 300,
+    "do_sample": false,
+    "num_beams": 1,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "repetition_penalty": 1.0
+  },
+  "timing_protocol": {
+    "warmup_generations": 1,
+    "timed_repeats_per_prompt": 3,
+    "reported": "median of repeats",
+    "measured": "model.generate only, GPU synchronised"
+  },
+  "library_versions": {
+    "transformers": "5.26.0",
+    "peft": "0.22.0",
+    "trl": "1.19.0",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.16.0",
+    "datasets": "5.2.0",
+    "torch": "2.12.1+cu132"
+  },
+  "prompts": [
+    {
+      "prompt_id": "P1",
+      "topic": "SOLID principles",
+      "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+      "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
+      "response": "The Dependency Inversion Principle (DIP) is a fundamental concept in software design that emphasizes the separation of concerns and the inversion of dependencies. It states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Conversely, low-level modules should depend on abstractions, not on concrete implementations.\n\n### Key Points of Dependency Inversion Principle (DIP):\n\n1. **Abstractions Should Depend on Concrete Implementations, Not the Other Way Around:**\n   - High-level modules should depend on abstractions, not on concrete classes. This means that high-level modules should define interfaces or abstract classes that specify the behavior they expect, rather than concrete classes that implement that behavior.\n   - Low-level modules should depend on abstractions, not on concrete classes. This means that low-level modules should define interfaces or abstract classes that specify the behavior they expect, rather than concrete classes that implement that behavior.\n\n2. **Concrete Implementations Should Depend on Abstractions:**\n   - Concrete classes should depend on abstractions, not on other concrete classes. This means that concrete classes should implement the abstractions defined by high-level modules, rather than the other way around.\n\n### Importance of Dependency Inversion Principle (DIP):\n\n1. **Encapsulation of Dependencies:**\n   - DIP promotes encapsulation by allowing high-level modules to define their dependencies in a way that is independent of the specific implementation details. This makes the code more modular and easier to maintain.\n\n2. **Flex",
+      "input_tokens": 27,
+      "output_tokens": 300,
+      "finish_reason": "length",
+      "generation_time_s": 21.638216700001067,
+      "tokens_per_second": 13.86435879440958,
+      "time_runs_s": [
+        23.5027,
+        21.6382,
+        20.957
+      ],
+      "tokens_per_second_runs": [
+        12.76,
+        13.86,
+        14.32
+      ],
+      "repeats": 3,
+      "identical_text_across_repeats": true,
+      "identical_output_tokens_across_repeats": true,
+      "peak_allocated_gib": 2.899808883666992,
+      "settings": {
+        "max_new_tokens": 300,
+        "do_sample": false,
+        "num_beams": 1,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "repetition_penalty": 1.0
+      }
+    },
+    {
+      "prompt_id": "P2",
+      "topic": "OO design patterns",
+      "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+      "rendered_prompt": "<|im_start|>user\nCompare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "The Factory Pattern and the Strategy Pattern are both design patterns used in software development to achieve different objectives. Here's a comparison of the two patterns, along with an example of how they can be used in a software design:\n\n### Factory Pattern\n\n**Definition:**\nThe Factory Pattern is a creational design pattern that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created.\n\n**Key Points:**\n- **Creation of Objects:** The Factory Pattern allows for the creation of objects without specifying the exact class of the object to be created.\n- **Flexibility:** It provides a way to create objects in a flexible manner, allowing for different implementations of the same interface.\n- **Abstraction:** It abstracts the creation process, making it easier to change the implementation of the objects being created.\n\n**Example:**\n```java\n// Abstract Factory\npublic interface Shape {\n    void draw();\n}\n\n// Concrete Factory\npublic class CircleFactory implements ShapeFactory {\n    @Override\n    public Shape getShape() {\n        return new Circle();\n    }\n}\n\npublic class SquareFactory implements ShapeFactory {\n    @Override\n    public Shape getShape() {\n        return new Square();\n    }\n}\n\n// Shape Factory\npublic interface ShapeFactory {\n    Shape getShape();\n}\n\n// Shape\npublic class Circle implements Shape {\n    @Override\n    public void draw() {\n        System.out.println(\"Drawing a circle\");\n    }\n}\n\npublic class Square implements Shape {",
+      "input_tokens": 27,
+      "output_tokens": 300,
+      "finish_reason": "length",
+      "generation_time_s": 20.384629299998778,
+      "tokens_per_second": 14.716971085660997,
+      "time_runs_s": [
+        20.1834,
+        20.3963,
+        20.3846
+      ],
+      "tokens_per_second_runs": [
+        14.86,
+        14.71,
+        14.72
+      ],
+      "repeats": 3,
+      "identical_text_across_repeats": true,
+      "identical_output_tokens_across_repeats": true,
+      "peak_allocated_gib": 2.899808883666992,
+      "settings": {
+        "max_new_tokens": 300,
+        "do_sample": false,
+        "num_beams": 1,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "repetition_penalty": 1.0
+      }
+    },
+    {
+      "prompt_id": "P3",
+      "topic": "Clean code and design best practices",
+      "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+      "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
+      "response": "The design problem in this scenario is **tight coupling**. Tight coupling occurs when a high-level class depends on low-level classes in a way that makes the system difficult to change or modify. In this case, the high-level business logic class is tightly coupled to multiple low-level implementation classes, which can lead to several issues:\n\n1. **Testability**: It becomes difficult to test the high-level business logic class independently of the low-level implementation classes.\n2. **Maintainability**: Changes in the low-level implementation classes can break the high-level business logic class without proper decoupling.\n3. **Scalability**: Adding new low-level implementation classes or modifying existing ones can lead to cascading changes in the high-level business logic class, making the system harder to scale.\n\n### Recommended Improvement\n\nTo address this issue, the recommended improvement is to **use dependency injection**. Dependency injection is a design pattern that allows the high-level business logic class to receive its dependencies through a constructor or setter methods. This decouples the high-level class from the low-level implementation classes, making the system more testable, maintainable, and scalable.\n\nHere’s how you can implement dependency injection:\n\n1. **Define Interfaces**: Create interfaces for the low-level implementation classes that the high-level business logic class depends on. For example:\n\n    ```java\n    public interface PaymentProcessor {\n        void processPayment(String paymentId);\n    }\n\n    public interface OrderService {\n        void placeOrder(Order order);\n    }",
+      "input_tokens": 38,
+      "output_tokens": 300,
+      "finish_reason": "length",
+      "generation_time_s": 20.892409100000805,
+      "tokens_per_second": 14.359282290714308,
+      "time_runs_s": [
+        22.542,
+        19.9697,
+        20.8924
+      ],
+      "tokens_per_second_runs": [
+        13.31,
+        15.02,
+        14.36
+      ],
+      "repeats": 3,
+      "identical_text_across_repeats": true,
+      "identical_output_tokens_across_repeats": true,
+      "peak_allocated_gib": 2.90024995803833,
+      "settings": {
+        "max_new_tokens": 300,
+        "do_sample": false,
+        "num_beams": 1,
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "repetition_penalty": 1.0
+      }
+    }
+  ]
+}

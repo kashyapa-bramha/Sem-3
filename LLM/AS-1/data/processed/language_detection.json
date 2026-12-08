@@ -1,0 +1,69 @@
+[
+  {
+    "doc_id": "01_isaqb_foundation_curriculum",
+    "source_file": "01_iSAQB_Foundation_Curriculum.pdf",
+    "language": "en",
+    "english_share": 1.0,
+    "chunks_sampled": 35,
+    "votes": {
+      "en": 35
+    },
+    "decision": "retained"
+  },
+  {
+    "doc_id": "02_isaqb_software_architecture_glossary",
+    "source_file": "02_iSAQB_Software_Architecture_Glossary.pdf",
+    "language": "en",
+    "english_share": 0.983,
+    "chunks_sampled": 60,
+    "votes": {
+      "en": 59,
+      "de": 1
+    },
+    "decision": "retained"
+  },
+  {
+    "doc_id": "03_isaqb_req4arc",
+    "source_file": "03_iSAQB_REQ4ARC.pdf",
+    "language": "en",
+    "english_share": 1.0,
+    "chunks_sampled": 36,
+    "votes": {
+      "en": 36
+    },
+    "decision": "retained"
+  },
+  {
+    "doc_id": "04_martin_fowler_refactoring",
+    "source_file": "04_Martin_Fowler_Refactoring.pdf",
+    "language": "en",
+    "english_share": 1.0,
+    "chunks_sampled": 8,
+    "votes": {
+      "en": 8
+    },
+    "decision": "retained"
+  },
+  {
+    "doc_id": "05_sei_holistic_architecture_analysis",
+    "source_file": "05_SEI_Holistic_Architecture_Analysis.pdf",
+    "language": "en",
+    "english_share": 1.0,
+    "chunks_sampled": 53,
+    "votes": {
+      "en": 53
+    },
+    "decision": "retained"
+  },
+  {
+    "doc_id": "06_sei_evaluating_service_oriented_architecture",
+    "source_file": "06_SEI_Evaluating_Service_Oriented_Architecture.pdf",
+    "language": "en",
+    "english_share": 1.0,
+    "chunks_sampled": 60,
+    "votes": {
+      "en": 60
+    },
+    "decision": "retained"
+  }
+]

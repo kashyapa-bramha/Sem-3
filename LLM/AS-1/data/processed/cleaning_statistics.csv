@@ -1,0 +1,14 @@
+Step,Operation,Unit removed,Items removed,Docs before,Docs after,Pages before,Pages after,Words before,Words after
+0,"Raw extraction (PyMuPDF, page-by-page)",-,0,6,6,271,271,72751,72751
+1,"Noise removal (headers, footers, page numbers, decoration, icon glyphs)",lines,983,6,6,271,271,72751,70182
+2,"Layout reflow (paragraphs, headings, bullets, de-hyphenation)",label fragments,566,6,6,271,271,70182,68245
+3,"Non-content page removal (contents, legal, cover, blank)",pages,37,6,6,271,234,68245,64257
+4,Length filter (documents below minimum words),documents,0,6,6,234,234,64257,64257
+5,Exact duplicate documents (SHA-256 of normalised text),documents,0,6,6,234,234,64257,64257
+6,Exact duplicate pages (SHA-256),pages,0,6,6,234,234,64257,64257
+7,Exact duplicate paragraphs/sections (SHA-256),paragraphs,0,6,6,234,234,64257,64257
+8,Near-duplicate paragraphs/sections (shingle Jaccard),paragraphs,0,6,6,234,234,64257,64257
+9,Near-duplicate documents (shingle Jaccard),documents,0,6,6,234,234,64257,64257
+10,"Tidy after deduplication (orphan headings, empty pages)",headings/pages,0,6,6,234,234,64257,64257
+11,Length re-check after deduplication,documents,0,6,6,234,234,64257,64257
+12,"Language filter (langdetect, English only)",documents,0,6,6,234,234,64257,64257

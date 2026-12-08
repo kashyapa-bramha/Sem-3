@@ -1,0 +1,38 @@
+{
+  "hardware": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10",
+    "cpu_logical_cores": 28,
+    "system_ram_gib": 63.6,
+    "torch": "2.12.1+cu132",
+    "cuda_runtime": "13.2",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+    "compute_capability": "8.9",
+    "multiprocessors": 40,
+    "total_vram_gib": 11.99,
+    "free_vram_gib": 10.87,
+    "bf16_reported_supported": true,
+    "driver_version": "597.30",
+    "power_limit_w": null,
+    "vram_in_use_by_system_mib": 462.0
+  },
+  "bf16_validation": {
+    "bf16_matmul_relative_error": 0.0051791672594845295,
+    "tolerance": 0.02,
+    "finite": true,
+    "passed": true
+  },
+  "qlora_stack": {
+    "versions": {
+      "transformers": "5.26.0",
+      "peft": "0.22.0",
+      "trl": "1.19.0",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.16.0",
+      "datasets": "5.2.0"
+    },
+    "nf4_forward_passed": true,
+    "error": null
+  }
+}

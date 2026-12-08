@@ -1,0 +1,122 @@
+[
+  {
+    "doc_id": "01_isaqb_foundation_curriculum",
+    "zone": "bottom",
+    "pattern": "#.#-rev#-en-# (valid from april #, #)",
+    "pages": 34,
+    "of_pages": 35,
+    "example": "2025.1-rev2-EN-20250427 (valid from April 1, 2025)"
+  },
+  {
+    "doc_id": "01_isaqb_foundation_curriculum",
+    "zone": "bottom",
+    "pattern": "© isaqb® e.v.",
+    "pages": 34,
+    "of_pages": 35,
+    "example": "© iSAQB® e.V."
+  },
+  {
+    "doc_id": "01_isaqb_foundation_curriculum",
+    "zone": "top",
+    "pattern": "isaqb curriculum for foundation level",
+    "pages": 34,
+    "of_pages": 35,
+    "example": "iSAQB Curriculum for Foundation Level"
+  },
+  {
+    "doc_id": "02_isaqb_software_architecture_glossary",
+    "zone": "bottom",
+    "pattern": "#.#.#-#-en-#",
+    "pages": 67,
+    "of_pages": 70,
+    "example": "2026.11.26-1-EN-20261126"
+  },
+  {
+    "doc_id": "02_isaqb_software_architecture_glossary",
+    "zone": "bottom",
+    "pattern": "© isaqb® e. v.",
+    "pages": 67,
+    "of_pages": 70,
+    "example": "© iSAQB® e. V."
+  },
+  {
+    "doc_id": "02_isaqb_software_architecture_glossary",
+    "zone": "top",
+    "pattern": "isaqb® glossary of software architecture terminology",
+    "pages": 67,
+    "of_pages": 70,
+    "example": "iSAQB® Glossary of Software Architecture Terminology"
+  },
+  {
+    "doc_id": "03_isaqb_req4arc",
+    "zone": "bottom",
+    "pattern": "#.#-rev#-en-#",
+    "pages": 34,
+    "of_pages": 36,
+    "example": "2026.1-rev1-EN-20260730"
+  },
+  {
+    "doc_id": "03_isaqb_req4arc",
+    "zone": "bottom",
+    "pattern": "© isaqb® e. v.",
+    "pages": 34,
+    "of_pages": 36,
+    "example": "© iSAQB® e. V."
+  },
+  {
+    "doc_id": "03_isaqb_req4arc",
+    "zone": "top",
+    "pattern": "isaqb curriculum for advanced level: req#arc",
+    "pages": 34,
+    "of_pages": 36,
+    "example": "iSAQB Curriculum for Advanced Level: REQ4ARC"
+  },
+  {
+    "doc_id": "04_martin_fowler_refactoring",
+    "zone": "bottom",
+    "pattern": "computing",
+    "pages": 2,
+    "of_pages": 2,
+    "example": "Computing"
+  },
+  {
+    "doc_id": "04_martin_fowler_refactoring",
+    "zone": "bottom",
+    "pattern": "distributed",
+    "pages": 2,
+    "of_pages": 2,
+    "example": "DISTRIBUTED"
+  },
+  {
+    "doc_id": "05_sei_holistic_architecture_analysis",
+    "zone": "bottom",
+    "pattern": "cmu/sei-#-tr-# | software engineering institute | carnegie mellon university",
+    "pages": 36,
+    "of_pages": 37,
+    "example": "CMU/SEI-2023-TR-004 | SOFTWARE ENGINEERING INSTITUTE | CARNEGIE MELLON UNIVERSITY"
+  },
+  {
+    "doc_id": "05_sei_holistic_architecture_analysis",
+    "zone": "bottom",
+    "pattern": "distribution statement a. approved for public release: distribution unlimited.",
+    "pages": 36,
+    "of_pages": 37,
+    "example": "DISTRIBUTION STATEMENT A. Approved for public release: distribution unlimited."
+  },
+  {
+    "doc_id": "06_sei_evaluating_service_oriented_architecture",
+    "zone": "bottom",
+    "pattern": "# | cmu/sei-#-tr-#",
+    "pages": 44,
+    "of_pages": 91,
+    "example": "ii | CMU/SEI-2007-TR-015"
+  },
+  {
+    "doc_id": "06_sei_evaluating_service_oriented_architecture",
+    "zone": "bottom",
+    "pattern": "software engineering institute | #",
+    "pages": 44,
+    "of_pages": 91,
+    "example": "SOFTWARE ENGINEERING INSTITUTE | i"
+  }
+]

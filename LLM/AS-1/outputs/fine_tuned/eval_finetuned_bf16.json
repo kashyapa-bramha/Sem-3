@@ -1,0 +1,105 @@
+{
+  "created_utc": "2026-12-08T10:41:55+00:00",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "adapter": "models\\adapters\\software_design_qlora",
+  "system_prompt": null,
+  "adapter_disabled_equals_base": {
+    "bf16": true,
+    "nf4": true
+  },
+  "model": "base model + Adapter B",
+  "precision": "bf16",
+  "generation_settings": {
+    "limit_300": {
+      "max_new_tokens": 300,
+      "do_sample": false,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 50,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0
+    },
+    "limit_1024": {
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "num_beams": 1,
+      "temperature": 1.0,
+      "top_k": 50,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0
+    }
+  },
+  "outputs": {
+    "limit_300": [
+      {
+        "prompt_id": "P1",
+        "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+        "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. This principle is important in software design because it promotes a more modular and maintainable codebase. By separating the dependencies between high-level and low-level modules, it makes it easier to change or replace one without affecting the other.",
+        "input_tokens": 27,
+        "output_tokens": 97,
+        "finish_reason": "eos",
+        "generation_time_s": 8.29,
+        "peak_allocated_gib": 7.305
+      },
+      {
+        "prompt_id": "P2",
+        "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+        "rendered_prompt": "<|im_start|>user\nCompare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The Factory Pattern and Strategy Pattern are two design patterns that are used to create objects. The Factory Pattern is used to create objects without specifying the exact class of the object. The Strategy Pattern is used to define a family of algorithms, encapsulate each one, and make them interchangeable.",
+        "input_tokens": 27,
+        "output_tokens": 57,
+        "finish_reason": "eos",
+        "generation_time_s": 5.0,
+        "peak_allocated_gib": 7.303
+      },
+      {
+        "prompt_id": "P3",
+        "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+        "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The design problem is that the high-level business logic class is tightly coupled with the low-level implementation classes, which makes the code harder to maintain and test. A better design would be to decouple the business logic from the implementation details by using interfaces or abstract classes for the low-level classes, and then have the high-level class depend on these interfaces or abstract classes.",
+        "input_tokens": 38,
+        "output_tokens": 74,
+        "finish_reason": "eos",
+        "generation_time_s": 7.12,
+        "peak_allocated_gib": 7.305
+      }
+    ],
+    "limit_1024": [
+      {
+        "prompt_id": "P1",
+        "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
+        "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. This principle is important in software design because it promotes a more modular and maintainable codebase. By separating the dependencies between high-level and low-level modules, it makes it easier to change or replace one without affecting the other.",
+        "input_tokens": 27,
+        "output_tokens": 97,
+        "finish_reason": "eos",
+        "generation_time_s": 8.38,
+        "peak_allocated_gib": 7.305
+      },
+      {
+        "prompt_id": "P2",
+        "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
+        "rendered_prompt": "<|im_start|>user\nCompare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The Factory Pattern and Strategy Pattern are two design patterns that are used to create objects. The Factory Pattern is used to create objects without specifying the exact class of the object. The Strategy Pattern is used to define a family of algorithms, encapsulate each one, and make them interchangeable.",
+        "input_tokens": 27,
+        "output_tokens": 57,
+        "finish_reason": "eos",
+        "generation_time_s": 4.82,
+        "peak_allocated_gib": 7.303
+      },
+      {
+        "prompt_id": "P3",
+        "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
+        "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
+        "response": "The design problem is that the high-level business logic class is tightly coupled with the low-level implementation classes, which makes the code harder to maintain and test. A better design would be to decouple the business logic from the implementation details by using interfaces or abstract classes for the low-level classes, and then have the high-level class depend on these interfaces or abstract classes.",
+        "input_tokens": 38,
+        "output_tokens": 74,
+        "finish_reason": "eos",
+        "generation_time_s": 6.29,
+        "peak_allocated_gib": 7.305
+      }
+    ]
+  }
+}

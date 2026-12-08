@@ -1,0 +1,74 @@
+[
+  {
+    "doc_id": "01_isaqb_foundation_curriculum",
+    "source_file": "01_iSAQB_Foundation_Curriculum.pdf",
+    "sha256": "945bf637f0d9c027db777e811bb7e899ae07e37e77e7a1f9d0b93b6f4635885d",
+    "title": "Curriculum forCertified Professional forSoftware Architecture (CPSA)®: Foundation Level",
+    "author": "",
+    "creation_date": "D:20250427204211+00'00'",
+    "pages": 35,
+    "pages_without_text": [],
+    "image_blocks": 35,
+    "extracted_words": 8297
+  },
+  {
+    "doc_id": "02_isaqb_software_architecture_glossary",
+    "source_file": "02_iSAQB_Software_Architecture_Glossary.pdf",
+    "sha256": "565418b2351cd854536b77c7996086a9d4c6a501eb143ed6b680c7566637cb64",
+    "title": "iSAQB® Glossary of Software Architecture Terminology",
+    "author": "",
+    "creation_date": "D:20261126153039+00'00'",
+    "pages": 70,
+    "pages_without_text": [],
+    "image_blocks": 76,
+    "extracted_words": 18701
+  },
+  {
+    "doc_id": "03_isaqb_req4arc",
+    "source_file": "03_iSAQB_REQ4ARC.pdf",
+    "sha256": "b1a778a70cb7cff39b1d41b2335176add280b6c4684d42a4bcc3b25e7e5dbd3c",
+    "title": "Curriculum for Certified Professional for Software Architecture (CPSA)® Advanced Level: REQ4ARC – Requirements for Software Architects",
+    "author": "",
+    "creation_date": "D:20260730074608+00'00'",
+    "pages": 36,
+    "pages_without_text": [],
+    "image_blocks": 36,
+    "extracted_words": 8156
+  },
+  {
+    "doc_id": "04_martin_fowler_refactoring",
+    "source_file": "04_Martin_Fowler_Refactoring.pdf",
+    "sha256": "aec3524b7a8c43ba6ca1439fe4a5ca07bd78d9d8400cd6b57a3449517ea77bc7",
+    "title": "DC9809.columns.map",
+    "author": "",
+    "creation_date": "D:19981231161520",
+    "pages": 2,
+    "pages_without_text": [],
+    "image_blocks": 1,
+    "extracted_words": 1471
+  },
+  {
+    "doc_id": "05_sei_holistic_architecture_analysis",
+    "source_file": "05_SEI_Holistic_Architecture_Analysis.pdf",
+    "sha256": "798316910d89109483772b595178b237a10b22d7a348a462ca77a9380d647d6f",
+    "title": "A Holistic View of Architecture Definition, Evolution, and Analysis",
+    "author": "Rick Kazman, Sebasian Echeverria, James Ivers",
+    "creation_date": "D:20230824064715-04'00'",
+    "pages": 37,
+    "pages_without_text": [],
+    "image_blocks": 3,
+    "extracted_words": 12442
+  },
+  {
+    "doc_id": "06_sei_evaluating_service_oriented_architecture",
+    "source_file": "06_SEI_Evaluating_Service_Oriented_Architecture.pdf",
+    "sha256": "1173e9f501f4a8a473eb574b4fb96a5871e219378ce557e74b4efce0590e3071",
+    "title": "Evaluating a Service-Oriented Architecture",
+    "author": "pw",
+    "creation_date": "D:20070901000000-04'00'",
+    "pages": 91,
+    "pages_without_text": [],
+    "image_blocks": 13,
+    "extracted_words": 23684
+  }
+]

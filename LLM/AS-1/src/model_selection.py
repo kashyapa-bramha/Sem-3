@@ -5,25 +5,35 @@ from __future__ import annotations
 import pandas as pd
 from huggingface_hub import HfApi
 from transformers import AutoConfig, AutoTokenizer
+from src import hf_runtime
 
 GIB = 2**30
 PERMISSIVE_LICENSES = {"apache-2.0", "mit"}
 
 
 def hub_status(timeout: float = 15.0) -> dict:
-    """Check that the Hugging Face Hub is reachable (this machine routes traffic through a proxy)."""
-    import requests
-
-    try:
-        response = requests.get("https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct", timeout=timeout)
-        return {"reachable": response.ok, "detail": f"HTTP {response.status_code}"}
-    except requests.exceptions.RequestException as exc:
-        detail = "407 Proxy authentication required" if "407" in str(exc) else type(exc).__name__
-        return {"reachable": False, "detail": detail}
+    """Check that the Hugging Face Hub is reachable."""
+    return hf_runtime.initialize(timeout=timeout)
 
 
 def hub_facts(repo_id: str) -> dict:
     """Parameter count, licence, gating and revision of a Hub model (metadata only; no weights)."""
+    
+    if hf_runtime.is_offline():
+        raise RuntimeError(
+            f"Hub metadata unavailable in offline mode: {repo_id}"
+        )
+
+    try:
+        info = HfApi().model_info(repo_id)
+
+    except Exception as exc:
+        if hf_runtime.is_network_error(exc):
+            hf_runtime.switch_to_offline(
+                f"Hub metadata request failed: {exc}"
+            )
+        raise
+
     info = HfApi().model_info(repo_id)
     licence = next((tag.split(":", 1)[1] for tag in info.tags if tag.startswith("license:")), None)
     return {
@@ -102,7 +112,8 @@ def check_peft_lora_compatibility(model_id: str, target_modules=("q_proj", "v_pr
     from peft import LoraConfig, get_peft_model
     from transformers import AutoModelForCausalLM
 
-    real = AutoConfig.from_pretrained(model_id)
+    real = hf_runtime.hf_load(AutoConfig.from_pretrained, model_id)
+    
     tiny_cfg = real.__class__(
         vocab_size=512, hidden_size=64, intermediate_size=128, num_hidden_layers=2,
         num_attention_heads=4, num_key_value_heads=2, max_position_embeddings=128,
@@ -130,8 +141,10 @@ def check_peft_lora_compatibility(model_id: str, target_modules=("q_proj", "v_pr
 
 def check_draft_compatibility(target_id: str, draft_id: str) -> dict:
     """Speculative decoding needs identical vocabularies; compare tokenizers, templates and configs."""
-    target_tok, draft_tok = AutoTokenizer.from_pretrained(target_id), AutoTokenizer.from_pretrained(draft_id)
-    target_cfg, draft_cfg = AutoConfig.from_pretrained(target_id), AutoConfig.from_pretrained(draft_id)
+    target_tok = hf_runtime.hf_load(AutoTokenizer.from_pretrained, target_id)
+    draft_tok = hf_runtime.hf_load(AutoTokenizer.from_pretrained, draft_id)
+    target_cfg = hf_runtime.hf_load(AutoConfig.from_pretrained, target_id)
+    draft_cfg = hf_runtime.hf_load(AutoConfig.from_pretrained, draft_id)
     return {
         "target": target_id,
         "draft": draft_id,

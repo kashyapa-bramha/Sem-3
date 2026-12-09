@@ -20,6 +20,7 @@ from transformers import AutoConfig, AutoModelForCausalLM, AutoTokenizer, BitsAn
 from trl import SFTConfig, SFTTrainer
 
 from src import config, modeling
+from src import hf_runtime
 
 GIB = 2**30
 
@@ -114,7 +115,7 @@ def inspect_modules(model, adapter: AdapterConfig) -> dict:
 
 def inspect_architecture_without_weights(model_id: str, adapter: AdapterConfig) -> dict:
     """Inspect module names on the meta device: needs only config.json, allocates no memory."""
-    cfg = AutoConfig.from_pretrained(model_id)
+    cfg = hf_runtime.hf_load(AutoConfig.from_pretrained, model_id)
     with torch.device("meta"):
         model = AutoModelForCausalLM.from_config(cfg)
     report = inspect_modules(model, adapter)
@@ -211,8 +212,13 @@ def validate_encoding(tokenizer, pairs: list[dict], encoded: list[dict], max_len
 # --------------------------------------------------------------------------------------
 def load_quantized_model(model_id: str, bnb_config: BitsAndBytesConfig, compute_dtype: torch.dtype):
     """Load the base model in 4-bit onto the GPU. `use_kernels=False` avoids Hub downloads at load time."""
-    model = AutoModelForCausalLM.from_pretrained(
-        model_id, quantization_config=bnb_config, dtype=compute_dtype, device_map={"": 0}, use_kernels=False
+    model = hf_runtime.hf_load(
+        AutoModelForCausalLM.from_pretrained,
+        model_id,
+        quantization_config=bnb_config,
+        dtype=compute_dtype,
+        device_map={"": 0},
+        use_kernels=False
     )
     model.config.use_cache = False  # incompatible with gradient checkpointing
     return model
@@ -310,7 +316,7 @@ def run_training(
     """Fine-tune, record metrics, save only the adapter, and return (and write) a report of what was measured."""
     set_seed(settings.seed)
     compute_dtype, dtype_note = choose_compute_dtype()
-    tokenizer = AutoTokenizer.from_pretrained(model_id)
+    tokenizer = hf_runtime.hf_load(AutoTokenizer.from_pretrained, model_id)
     train_pairs, eval_pairs = load_pairs(train_path), load_pairs(eval_path)
     train_ds, train_enc = build_dataset(train_pairs, tokenizer)
     eval_ds, eval_enc = build_dataset(eval_pairs, tokenizer)

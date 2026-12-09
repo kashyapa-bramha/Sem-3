@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-08T10:41:55+00:00",
+  "created_utc": "2026-12-09T08:38:58+00:00",
   "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
   "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
   "adapter": "models\\adapters\\software_design_qlora",
@@ -36,22 +36,22 @@
         "prompt_id": "P1",
         "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
         "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. This principle is important in software design because it promotes a more modular and maintainable codebase. By separating the dependencies between high-level and low-level modules, it makes it easier to change or replace one without affecting the other.",
+        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. This principle is important in software design because it promotes loose coupling between modules, which makes the system more flexible and easier to maintain.",
         "input_tokens": 27,
-        "output_tokens": 97,
+        "output_tokens": 78,
         "finish_reason": "eos",
-        "generation_time_s": 8.29,
-        "peak_allocated_gib": 7.305
+        "generation_time_s": 11.72,
+        "peak_allocated_gib": 7.304
       },
       {
         "prompt_id": "P2",
         "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
         "rendered_prompt": "<|im_start|>user\nCompare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The Factory Pattern and Strategy Pattern are two design patterns that are used to create objects. The Factory Pattern is used to create objects without specifying the exact class of the object. The Strategy Pattern is used to define a family of algorithms, encapsulate each one, and make them interchangeable.",
+        "response": "The Factory Pattern and Strategy Pattern are two design patterns that are used to solve different problems. The Factory Pattern is used to create objects without specifying the exact class of the object. The Strategy Pattern is used to encapsulate algorithms and make them interchangeable.",
         "input_tokens": 27,
-        "output_tokens": 57,
+        "output_tokens": 50,
         "finish_reason": "eos",
-        "generation_time_s": 5.0,
+        "generation_time_s": 8.27,
         "peak_allocated_gib": 7.303
       },
       {
@@ -62,7 +62,7 @@
         "input_tokens": 38,
         "output_tokens": 74,
         "finish_reason": "eos",
-        "generation_time_s": 7.12,
+        "generation_time_s": 11.48,
         "peak_allocated_gib": 7.305
       }
     ],
@@ -71,22 +71,22 @@
         "prompt_id": "P1",
         "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
         "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. This principle is important in software design because it promotes a more modular and maintainable codebase. By separating the dependencies between high-level and low-level modules, it makes it easier to change or replace one without affecting the other.",
+        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. This principle is important in software design because it promotes loose coupling between modules, which makes the system more flexible and easier to maintain.",
         "input_tokens": 27,
-        "output_tokens": 97,
+        "output_tokens": 78,
         "finish_reason": "eos",
-        "generation_time_s": 8.38,
-        "peak_allocated_gib": 7.305
+        "generation_time_s": 13.68,
+        "peak_allocated_gib": 7.304
       },
       {
         "prompt_id": "P2",
         "prompt": "Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.",
         "rendered_prompt": "<|im_start|>user\nCompare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The Factory Pattern and Strategy Pattern are two design patterns that are used to create objects. The Factory Pattern is used to create objects without specifying the exact class of the object. The Strategy Pattern is used to define a family of algorithms, encapsulate each one, and make them interchangeable.",
+        "response": "The Factory Pattern and Strategy Pattern are two design patterns that are used to solve different problems. The Factory Pattern is used to create objects without specifying the exact class of the object. The Strategy Pattern is used to encapsulate algorithms and make them interchangeable.",
         "input_tokens": 27,
-        "output_tokens": 57,
+        "output_tokens": 50,
         "finish_reason": "eos",
-        "generation_time_s": 4.82,
+        "generation_time_s": 9.17,
         "peak_allocated_gib": 7.303
       },
       {
@@ -97,7 +97,7 @@
         "input_tokens": 38,
         "output_tokens": 74,
         "finish_reason": "eos",
-        "generation_time_s": 6.29,
+        "generation_time_s": 12.64,
         "peak_allocated_gib": 7.305
       }
     ]

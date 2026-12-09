@@ -15,7 +15,7 @@ P1,SOLID principles,Explain the Dependency Inversion Principle (DIP). Why is it 
 1. **Encapsulation of Dependencies:**
    - DIP promotes encapsulation by allowing high-level modules to define their dependencies in a way that is independent of the specific implementation details. This makes the code more modular and easier to maintain.
 
-2. **Flex",27,300,length,21.638216700001067,13.86435879440958,2.899808883666992,True
+2. **Flex",27,300,length,25.456959099989035,11.784596849202197,2.899808883666992,True
 P2,OO design patterns,Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.,"The Factory Pattern and the Strategy Pattern are both design patterns used in software development to achieve different objectives. Here's a comparison of the two patterns, along with an example of how they can be used in a software design:
 
 ### Factory Pattern
@@ -63,7 +63,7 @@ public class Circle implements Shape {
     }
 }
 
-public class Square implements Shape {",27,300,length,20.384629299998778,14.716971085660997,2.899808883666992,True
+public class Square implements Shape {",27,300,length,21.503353799998877,13.95131209718624,2.899808883666992,True
 P3,Clean code and design best practices,Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.,"The design problem in this scenario is **tight coupling**. Tight coupling occurs when a high-level class depends on low-level classes in a way that makes the system difficult to change or modify. In this case, the high-level business logic class is tightly coupled to multiple low-level implementation classes, which can lead to several issues:
 
 1. **Testability**: It becomes difficult to test the high-level business logic class independently of the low-level implementation classes.
@@ -85,4 +85,4 @@ Here’s how you can implement dependency injection:
 
     public interface OrderService {
         void placeOrder(Order order);
-    }",38,300,length,20.892409100000805,14.359282290714308,2.90024995803833,True
+    }",38,300,length,19.372218600008637,15.48609409145663,2.90024995803833,True

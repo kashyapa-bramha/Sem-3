@@ -15,6 +15,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 import torch
+from src import hf_runtime
 from huggingface_hub import snapshot_download
 from transformers import AutoModelForCausalLM, AutoTokenizer, GenerationConfig
 
@@ -35,8 +36,11 @@ def resolve_revision(model_id: str) -> str | None:
 
 
 def load_tokenizer(model_id: str):
-    """Load the model's own tokenizer (never a different model's tokenizer)."""
-    return AutoTokenizer.from_pretrained(model_id)
+    """Load tokenizer with automatic online/offline fallback."""
+    return hf_runtime.hf_load(
+        AutoTokenizer.from_pretrained,
+        model_id
+    )
 
 
 def load_model_bf16(model_id: str, device: str = "cuda:0"):
@@ -46,9 +50,12 @@ def load_model_bf16(model_id: str, device: str = "cuda:0"):
     kernels from the Hub at load time, which breaks offline use, runs downloaded code and would change
     what the benchmarks measure. Use the same setting for every model compared in Part C.
     """
-    model = AutoModelForCausalLM.from_pretrained(
-        model_id, dtype=torch.bfloat16, device_map={"": device}, use_kernels=False
-    )
+    model = hf_runtime.hf_load(
+        AutoModelForCausalLM.from_pretrained, 
+        model_id, dtype=torch.bfloat16,
+        device_map={"": device},
+        use_kernels=False
+)
     model.eval()
     return model
 

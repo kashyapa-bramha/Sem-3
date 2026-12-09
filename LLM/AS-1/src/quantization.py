@@ -26,6 +26,7 @@ import torch
 from transformers import AutoModelForCausalLM
 
 from src import benchmarking as bm
+from src import hf_runtime
 from src import config, dataset_creation, fine_tuning, modeling
 from src import speculative as sp
 
@@ -127,9 +128,13 @@ def load_target(precision: str):
         model = modeling.load_model_bf16(config.BASE_MODEL_ID)
     else:
         dtype, _ = fine_tuning.choose_compute_dtype()
-        model = AutoModelForCausalLM.from_pretrained(
-            config.BASE_MODEL_ID, quantization_config=fine_tuning.make_bnb_config(dtype), dtype=dtype,
-            device_map={"": 0}, use_kernels=False)
+        model = hf_runtime.hf_load(
+            AutoModelForCausalLM.from_pretrained,
+            config.BASE_MODEL_ID, quantization_config=fine_tuning.make_bnb_config(dtype),
+            dtype=dtype,
+            device_map={"": 0},
+            use_kernels=False
+        )
         model.eval()
     torch.cuda.synchronize()
     return model, time.perf_counter() - start

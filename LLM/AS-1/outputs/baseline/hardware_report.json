@@ -15,7 +15,7 @@
     "bf16_reported_supported": true,
     "driver_version": "597.30",
     "power_limit_w": null,
-    "vram_in_use_by_system_mib": 462.0
+    "vram_in_use_by_system_mib": 599.0
   },
   "bf16_validation": {
     "bf16_matmul_relative_error": 0.0051791672594845295,

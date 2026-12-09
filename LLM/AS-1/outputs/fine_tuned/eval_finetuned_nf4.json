@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-08T10:41:55+00:00",
+  "created_utc": "2026-12-09T08:38:58+00:00",
   "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
   "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
   "adapter": "models\\adapters\\software_design_qlora",
@@ -36,11 +36,11 @@
         "prompt_id": "P1",
         "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
         "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. The abstractions should depend on interfaces, and specific implementations should depend on abstractions. This principle is important in software design because it promotes loose coupling between modules, which makes the system more flexible and easier to maintain.",
+        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. The abstractions should depend on interfaces, and specific implementations should depend on abstractions. This principle is important in software design because it promotes loose coupling between modules, making the system more flexible and easier to maintain.",
         "input_tokens": 27,
-        "output_tokens": 80,
+        "output_tokens": 79,
         "finish_reason": "eos",
-        "generation_time_s": 10.2,
+        "generation_time_s": 17.4,
         "peak_allocated_gib": 4.85
       },
       {
@@ -51,19 +51,19 @@
         "input_tokens": 27,
         "output_tokens": 300,
         "finish_reason": "length",
-        "generation_time_s": 40.11,
+        "generation_time_s": 48.28,
         "peak_allocated_gib": 4.861
       },
       {
         "prompt_id": "P3",
         "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
         "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The design problem is that the high-level business logic class is tightly coupled to the low-level implementation classes. This makes the code harder to maintain and test. An appropriate improvement is to use dependency injection to pass the low-level implementation classes to the high-level business logic class. This decouples the high-level business logic class from the low-level implementation classes, making the code easier to maintain and test.",
+        "response": "The design problem is that the high-level business logic class is tightly coupled to the low-level implementation classes. This makes the code harder to maintain and test. A better design would be to decouple the high-level business logic class from the low-level implementation classes. This can be achieved by creating a separate interface or contract that the high-level business logic class adheres to, and then implementing that interface or contract in the low-level implementation classes. This way, the high-level business logic class can be tested independently of the low-level implementation classes.",
         "input_tokens": 38,
-        "output_tokens": 80,
+        "output_tokens": 109,
         "finish_reason": "eos",
-        "generation_time_s": 9.9,
-        "peak_allocated_gib": 4.851
+        "generation_time_s": 21.75,
+        "peak_allocated_gib": 4.852
       }
     ],
     "limit_1024": [
@@ -71,11 +71,11 @@
         "prompt_id": "P1",
         "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
         "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. The abstractions should depend on interfaces, and specific implementations should depend on abstractions. This principle is important in software design because it promotes loose coupling between modules, which makes the system more flexible and easier to maintain.",
+        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. The abstractions should depend on interfaces, and specific implementations should depend on abstractions. This principle is important in software design because it promotes loose coupling between modules, making the system more flexible and easier to maintain.",
         "input_tokens": 27,
-        "output_tokens": 80,
+        "output_tokens": 79,
         "finish_reason": "eos",
-        "generation_time_s": 10.15,
+        "generation_time_s": 11.99,
         "peak_allocated_gib": 4.85
       },
       {
@@ -86,19 +86,19 @@
         "input_tokens": 27,
         "output_tokens": 1024,
         "finish_reason": "length",
-        "generation_time_s": 136.8,
+        "generation_time_s": 146.42,
         "peak_allocated_gib": 4.894
       },
       {
         "prompt_id": "P3",
         "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
         "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The design problem is that the high-level business logic class is tightly coupled to the low-level implementation classes. This makes the code harder to maintain and test. An appropriate improvement is to use dependency injection to pass the low-level implementation classes to the high-level business logic class. This decouples the high-level business logic class from the low-level implementation classes, making the code easier to maintain and test.",
+        "response": "The design problem is that the high-level business logic class is tightly coupled to the low-level implementation classes. This makes the code harder to maintain and test. A better design would be to decouple the high-level business logic class from the low-level implementation classes. This can be achieved by creating a separate interface or contract that the high-level business logic class adheres to, and then implementing that interface or contract in the low-level implementation classes. This way, the high-level business logic class can be tested independently of the low-level implementation classes.",
         "input_tokens": 38,
-        "output_tokens": 80,
+        "output_tokens": 109,
         "finish_reason": "eos",
-        "generation_time_s": 11.18,
-        "peak_allocated_gib": 4.851
+        "generation_time_s": 16.58,
+        "peak_allocated_gib": 4.852
       }
     ]
   }

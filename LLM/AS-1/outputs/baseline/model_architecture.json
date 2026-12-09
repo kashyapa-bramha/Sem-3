@@ -67,7 +67,7 @@
     "all_parameters_bf16": true,
     "model_dtype": "torch.bfloat16"
   },
-  "load_seconds": 4.02,
+  "load_seconds": 3.44,
   "vram_before_load": {
     "allocated_gib": 0.008,
     "peak_allocated_gib": 0.008,

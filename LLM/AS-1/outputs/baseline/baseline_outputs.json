@@ -1,6 +1,6 @@
 {
   "stage": "Part A Step 2 - baseline model output (no system prompt)",
-  "created_utc": "2026-12-08T10:25:19+00:00",
+  "created_utc": "2026-12-09T08:13:02+00:00",
   "model": {
     "id": "Qwen/Qwen2.5-1.5B-Instruct",
     "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
@@ -22,7 +22,7 @@
     "bf16_reported_supported": true,
     "driver_version": "597.30",
     "power_limit_w": null,
-    "vram_in_use_by_system_mib": 462.0
+    "vram_in_use_by_system_mib": 599.0
   },
   "vram": {
     "after_load": {
@@ -75,17 +75,17 @@
       "input_tokens": 27,
       "output_tokens": 300,
       "finish_reason": "length",
-      "generation_time_s": 21.638216700001067,
-      "tokens_per_second": 13.86435879440958,
+      "generation_time_s": 25.456959099989035,
+      "tokens_per_second": 11.784596849202197,
       "time_runs_s": [
-        23.5027,
-        21.6382,
-        20.957
+        22.8246,
+        25.457,
+        29.819
       ],
       "tokens_per_second_runs": [
-        12.76,
-        13.86,
-        14.32
+        13.14,
+        11.78,
+        10.06
       ],
       "repeats": 3,
       "identical_text_across_repeats": true,
@@ -110,17 +110,17 @@
       "input_tokens": 27,
       "output_tokens": 300,
       "finish_reason": "length",
-      "generation_time_s": 20.384629299998778,
-      "tokens_per_second": 14.716971085660997,
+      "generation_time_s": 21.503353799998877,
+      "tokens_per_second": 13.95131209718624,
       "time_runs_s": [
-        20.1834,
-        20.3963,
-        20.3846
+        26.5365,
+        21.5034,
+        19.805
       ],
       "tokens_per_second_runs": [
-        14.86,
-        14.71,
-        14.72
+        11.31,
+        13.95,
+        15.15
       ],
       "repeats": 3,
       "identical_text_across_repeats": true,
@@ -145,17 +145,17 @@
       "input_tokens": 38,
       "output_tokens": 300,
       "finish_reason": "length",
-      "generation_time_s": 20.892409100000805,
-      "tokens_per_second": 14.359282290714308,
+      "generation_time_s": 19.372218600008637,
+      "tokens_per_second": 15.48609409145663,
       "time_runs_s": [
-        22.542,
-        19.9697,
-        20.8924
+        19.1061,
+        20.1973,
+        19.3722
       ],
       "tokens_per_second_runs": [
-        13.31,
-        15.02,
-        14.36
+        15.7,
+        14.85,
+        15.49
       ],
       "repeats": 3,
       "identical_text_across_repeats": true,

@@ -1,0 +1,597 @@
+2026-11-28 11:44:16,003 | INFO | src.api.main | GET /docs -> 200 (0.88 ms)
+2026-11-28 11:44:17,715 | INFO | src.api.main | GET /docs -> 200 (0.57 ms)
+2026-11-28 11:44:19,321 | INFO | src.api.main | GET /openapi.json -> 200 (10.53 ms)
+2026-11-28 11:45:09,324 | INFO | src.api.main | Health check requested.
+2026-11-28 11:45:09,326 | INFO | src.api.main | GET /health -> 200 (25.04 ms)
+2026-11-28 11:45:11,100 | INFO | src.api.main | Health check requested.
+2026-11-28 11:45:11,101 | INFO | src.api.main | GET /health -> 200 (2.20 ms)
+2026-11-28 11:45:26,699 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:45:26,751 | INFO | src.api.main | GET /pipeline/status -> 200 (52.85 ms)
+2026-11-28 11:45:35,780 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 11:45:35,791 | INFO | src.api.main | GET /pipeline/runs -> 200 (12.30 ms)
+2026-11-28 11:45:45,950 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 11:45:46,035 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (86.57 ms)
+2026-11-28 11:47:09,703 | INFO | src.api.main | Application info requested.
+2026-11-28 11:47:09,706 | INFO | src.api.main | GET / -> 200 (3.33 ms)
+2026-11-28 11:47:09,737 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:47:09,884 | INFO | src.api.main | GET /dataset -> 200 (147.34 ms)
+2026-11-28 11:47:09,891 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:47:09,894 | INFO | src.api.main | GET /pipeline/status -> 200 (2.95 ms)
+2026-11-28 11:47:11,489 | INFO | src.api.main | Application info requested.
+2026-11-28 11:47:11,491 | INFO | src.api.main | GET / -> 200 (1.81 ms)
+2026-11-28 11:47:11,493 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:47:11,495 | INFO | src.api.main | GET /pipeline/status -> 200 (1.73 ms)
+2026-11-28 11:47:20,038 | INFO | src.api.main | Application info requested.
+2026-11-28 11:47:20,040 | INFO | src.api.main | GET / -> 200 (2.69 ms)
+2026-11-28 11:47:20,044 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:47:20,047 | INFO | src.api.main | GET /pipeline/status -> 200 (2.48 ms)
+2026-11-28 11:47:37,208 | INFO | src.api.main | Application info requested.
+2026-11-28 11:47:37,209 | INFO | src.api.main | GET / -> 200 (1.66 ms)
+2026-11-28 11:47:37,239 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:47:37,241 | INFO | src.api.main | GET /dataset -> 200 (2.73 ms)
+2026-11-28 11:47:37,270 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:47:37,271 | INFO | src.api.main | GET /pipeline/status -> 200 (1.78 ms)
+2026-11-28 11:48:19,178 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 11:48:19,181 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.65 ms)
+2026-11-28 11:48:24,411 | INFO | src.api.main | Application info requested.
+2026-11-28 11:48:24,413 | INFO | src.api.main | GET / -> 200 (1.95 ms)
+2026-11-28 11:48:24,442 | INFO | src.api.main | Health check requested.
+2026-11-28 11:48:24,443 | INFO | src.api.main | GET /health -> 200 (1.54 ms)
+2026-11-28 11:48:24,458 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:48:24,462 | INFO | src.api.main | GET /dataset -> 200 (4.97 ms)
+2026-11-28 11:48:24,488 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:48:24,490 | INFO | src.api.main | GET /pipeline/status -> 200 (2.28 ms)
+2026-11-28 11:48:24,519 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 11:48:24,520 | INFO | src.api.main | GET /pipeline/runs -> 200 (1.45 ms)
+2026-11-28 11:48:24,534 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 11:48:24,538 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (5.03 ms)
+2026-11-28 11:48:24,564 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 11:48:24,570 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (5.85 ms)
+2026-11-28 11:48:24,596 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 11:48:24,597 | INFO | src.api.main | GET /model/metrics -> 200 (2.38 ms)
+2026-11-28 11:48:54,722 | INFO | src.api.main | Application info requested.
+2026-11-28 11:48:54,722 | INFO | src.api.main | GET / -> 200 (2.16 ms)
+2026-11-28 11:48:54,730 | INFO | src.api.main | Health check requested.
+2026-11-28 11:48:54,732 | INFO | src.api.main | GET /health -> 200 (2.70 ms)
+2026-11-28 11:48:54,736 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:48:54,739 | INFO | src.api.main | GET /dataset -> 200 (3.85 ms)
+2026-11-28 11:48:54,766 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:48:54,768 | INFO | src.api.main | GET /pipeline/status -> 200 (2.13 ms)
+2026-11-28 11:48:54,798 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 11:48:54,800 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.38 ms)
+2026-11-28 11:48:54,803 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 11:48:54,809 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (5.19 ms)
+2026-11-28 11:48:54,830 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 11:48:54,834 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (5.02 ms)
+2026-11-28 11:48:54,861 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 11:48:54,862 | INFO | src.api.main | GET /model/metrics -> 200 (2.06 ms)
+2026-11-28 11:49:14,044 | INFO | src.api.main | Application info requested.
+2026-11-28 11:49:14,046 | INFO | src.api.main | GET / -> 200 (1.77 ms)
+2026-11-28 11:49:14,053 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:49:14,058 | INFO | src.api.main | GET /dataset -> 200 (4.80 ms)
+2026-11-28 11:49:14,063 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:49:14,065 | INFO | src.api.main | GET /pipeline/status -> 200 (1.84 ms)
+2026-11-28 11:49:44,185 | INFO | src.api.main | Application info requested.
+2026-11-28 11:49:44,186 | INFO | src.api.main | GET / -> 200 (1.95 ms)
+2026-11-28 11:49:44,216 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:49:44,220 | INFO | src.api.main | GET /dataset -> 200 (5.30 ms)
+2026-11-28 11:49:44,228 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:49:44,231 | INFO | src.api.main | GET /pipeline/status -> 200 (3.61 ms)
+2026-11-28 11:50:28,502 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 11:50:28,504 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.52 ms)
+2026-11-28 11:50:31,375 | INFO | src.api.main | Application info requested.
+2026-11-28 11:50:31,377 | INFO | src.api.main | GET / -> 200 (2.07 ms)
+2026-11-28 11:50:31,393 | INFO | src.api.main | Health check requested.
+2026-11-28 11:50:31,395 | INFO | src.api.main | GET /health -> 200 (3.06 ms)
+2026-11-28 11:50:31,423 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:50:31,430 | INFO | src.api.main | GET /dataset -> 200 (6.64 ms)
+2026-11-28 11:50:31,439 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:50:31,442 | INFO | src.api.main | GET /pipeline/status -> 200 (3.83 ms)
+2026-11-28 11:50:31,471 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 11:50:31,473 | INFO | src.api.main | GET /pipeline/runs -> 200 (3.85 ms)
+2026-11-28 11:50:31,501 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 11:50:31,506 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (5.47 ms)
+2026-11-28 11:50:31,533 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 11:50:31,542 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (9.21 ms)
+2026-11-28 11:50:31,564 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 11:50:31,566 | INFO | src.api.main | GET /model/metrics -> 200 (2.65 ms)
+2026-11-28 11:55:38,465 | INFO | src.api.main | Application info requested.
+2026-11-28 11:55:38,469 | INFO | src.api.main | GET / -> 200 (25.38 ms)
+2026-11-28 11:55:38,494 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:55:38,640 | INFO | src.api.main | GET /dataset -> 200 (146.89 ms)
+2026-11-28 11:55:38,666 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:55:38,702 | INFO | src.api.main | GET /pipeline/status -> 200 (38.16 ms)
+2026-11-28 11:55:56,915 | INFO | src.api.main | Application info requested.
+2026-11-28 11:55:56,917 | INFO | src.api.main | GET / -> 200 (4.46 ms)
+2026-11-28 11:55:57,044 | INFO | src.api.main | GET /favicon.ico -> 404 (1.17 ms)
+2026-11-28 11:56:09,634 | INFO | src.api.main | GET /docs -> 200 (0.46 ms)
+2026-11-28 11:56:09,876 | INFO | src.api.main | GET /openapi.json -> 200 (14.23 ms)
+2026-11-28 11:56:45,110 | INFO | src.api.main | Application info requested.
+2026-11-28 11:56:45,113 | INFO | src.api.main | GET / -> 200 (3.06 ms)
+2026-11-28 11:56:45,140 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:56:45,146 | INFO | src.api.main | GET /dataset -> 200 (5.83 ms)
+2026-11-28 11:56:45,172 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:56:45,175 | INFO | src.api.main | GET /pipeline/status -> 200 (2.90 ms)
+2026-11-28 11:57:00,856 | INFO | src.api.main | Application info requested.
+2026-11-28 11:57:00,858 | INFO | src.api.main | GET / -> 200 (1.64 ms)
+2026-11-28 11:57:00,874 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:57:00,876 | INFO | src.api.main | GET /pipeline/status -> 200 (3.48 ms)
+2026-11-28 11:57:04,202 | INFO | src.api.main | Health check requested.
+2026-11-28 11:57:04,204 | INFO | src.api.main | GET /health -> 200 (4.11 ms)
+2026-11-28 11:57:04,231 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:57:04,239 | INFO | src.api.main | GET /dataset -> 200 (12.02 ms)
+2026-11-28 11:57:04,258 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:57:04,260 | INFO | src.api.main | GET /dataset -> 404 (3.45 ms)
+2026-11-28 11:57:04,290 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 11:57:04,366 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (79.88 ms)
+2026-11-28 11:57:30,962 | INFO | src.api.main | Application info requested.
+2026-11-28 11:57:30,964 | INFO | src.api.main | GET / -> 200 (1.37 ms)
+2026-11-28 11:57:30,969 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:57:30,975 | INFO | src.api.main | GET /dataset -> 200 (5.95 ms)
+2026-11-28 11:57:30,989 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:57:30,992 | INFO | src.api.main | GET /pipeline/status -> 200 (2.18 ms)
+2026-11-28 11:58:01,084 | INFO | src.api.main | Application info requested.
+2026-11-28 11:58:01,085 | INFO | src.api.main | GET / -> 200 (1.47 ms)
+2026-11-28 11:58:01,107 | INFO | src.api.main | Dataset information requested.
+2026-11-28 11:58:01,110 | INFO | src.api.main | GET /dataset -> 200 (3.70 ms)
+2026-11-28 11:58:01,138 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 11:58:01,138 | INFO | src.api.main | GET /pipeline/status -> 200 (1.47 ms)
+2026-11-28 12:08:03,215 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:08:03,221 | INFO | src.api.main | GET /pipeline/runs -> 200 (7.20 ms)
+2026-11-28 12:08:33,516 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:08:33,518 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.60 ms)
+2026-11-28 12:09:03,694 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:09:03,697 | INFO | src.api.main | GET /pipeline/runs -> 200 (3.27 ms)
+2026-11-28 12:09:11,251 | INFO | src.api.main | Application info requested.
+2026-11-28 12:09:11,252 | INFO | src.api.main | GET / -> 200 (1.85 ms)
+2026-11-28 12:09:11,259 | INFO | src.api.main | Health check requested.
+2026-11-28 12:09:11,261 | INFO | src.api.main | GET /health -> 200 (3.29 ms)
+2026-11-28 12:09:11,292 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:09:11,298 | INFO | src.api.main | GET /dataset -> 200 (8.08 ms)
+2026-11-28 12:09:11,324 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 12:09:11,326 | INFO | src.api.main | GET /pipeline/status -> 200 (3.43 ms)
+2026-11-28 12:09:11,331 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:09:11,333 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.89 ms)
+2026-11-28 12:09:11,354 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:09:11,363 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (10.78 ms)
+2026-11-28 12:09:11,386 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 12:09:11,393 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (8.47 ms)
+2026-11-28 12:09:11,417 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 12:09:11,420 | INFO | src.api.main | GET /model/metrics -> 200 (4.56 ms)
+2026-11-28 12:09:41,521 | INFO | src.api.main | Application info requested.
+2026-11-28 12:09:41,523 | INFO | src.api.main | GET / -> 200 (2.42 ms)
+2026-11-28 12:09:41,529 | INFO | src.api.main | Health check requested.
+2026-11-28 12:09:41,531 | INFO | src.api.main | GET /health -> 200 (2.93 ms)
+2026-11-28 12:09:41,555 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:09:41,701 | INFO | src.api.main | GET /dataset -> 200 (146.97 ms)
+2026-11-28 12:09:41,727 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 12:09:41,766 | INFO | src.api.main | GET /pipeline/status -> 200 (40.21 ms)
+2026-11-28 12:09:41,790 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:09:41,792 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.43 ms)
+2026-11-28 12:09:41,822 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:09:41,903 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (81.89 ms)
+2026-11-28 12:09:41,931 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 12:09:41,939 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (9.15 ms)
+2026-11-28 12:09:41,961 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 12:09:41,964 | INFO | src.api.main | GET /model/metrics -> 200 (3.50 ms)
+2026-11-28 12:10:12,136 | INFO | src.api.main | Application info requested.
+2026-11-28 12:10:12,138 | INFO | src.api.main | GET / -> 200 (4.14 ms)
+2026-11-28 12:10:12,166 | INFO | src.api.main | Health check requested.
+2026-11-28 12:10:12,168 | INFO | src.api.main | GET /health -> 200 (3.36 ms)
+2026-11-28 12:10:12,176 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:10:12,186 | INFO | src.api.main | GET /dataset -> 200 (10.38 ms)
+2026-11-28 12:10:12,213 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 12:10:12,217 | INFO | src.api.main | GET /pipeline/status -> 200 (4.87 ms)
+2026-11-28 12:10:12,226 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:10:12,229 | INFO | src.api.main | GET /pipeline/runs -> 200 (4.48 ms)
+2026-11-28 12:10:12,259 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:10:12,270 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (11.29 ms)
+2026-11-28 12:10:12,291 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 12:10:12,302 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (12.01 ms)
+2026-11-28 12:10:12,321 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 12:10:12,324 | INFO | src.api.main | GET /model/metrics -> 200 (3.17 ms)
+2026-11-28 12:10:42,428 | INFO | src.api.main | Application info requested.
+2026-11-28 12:10:42,429 | INFO | src.api.main | GET / -> 200 (1.44 ms)
+2026-11-28 12:10:42,444 | INFO | src.api.main | Health check requested.
+2026-11-28 12:10:42,446 | INFO | src.api.main | GET /health -> 200 (2.70 ms)
+2026-11-28 12:10:42,475 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:10:42,481 | INFO | src.api.main | GET /dataset -> 200 (6.52 ms)
+2026-11-28 12:10:42,505 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 12:10:42,508 | INFO | src.api.main | GET /pipeline/status -> 200 (2.28 ms)
+2026-11-28 12:10:42,537 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:10:42,538 | INFO | src.api.main | GET /pipeline/runs -> 200 (1.71 ms)
+2026-11-28 12:10:42,567 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:10:42,571 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (3.79 ms)
+2026-11-28 12:10:42,597 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 12:10:42,601 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (4.06 ms)
+2026-11-28 12:10:42,628 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 12:10:42,631 | INFO | src.api.main | GET /model/metrics -> 200 (3.63 ms)
+2026-11-28 12:11:12,705 | INFO | src.api.main | Application info requested.
+2026-11-28 12:11:12,707 | INFO | src.api.main | GET / -> 200 (2.00 ms)
+2026-11-28 12:11:12,724 | INFO | src.api.main | Health check requested.
+2026-11-28 12:11:12,725 | INFO | src.api.main | GET /health -> 200 (2.14 ms)
+2026-11-28 12:11:12,753 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:11:12,755 | INFO | src.api.main | GET /dataset -> 200 (3.51 ms)
+2026-11-28 12:11:12,784 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 12:11:12,786 | INFO | src.api.main | GET /pipeline/status -> 200 (2.09 ms)
+2026-11-28 12:11:12,800 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:11:12,801 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.17 ms)
+2026-11-28 12:11:12,816 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:11:12,821 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (4.78 ms)
+2026-11-28 12:11:12,848 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 12:11:12,852 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (3.97 ms)
+2026-11-28 12:11:12,878 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 12:11:12,880 | INFO | src.api.main | GET /model/metrics -> 200 (1.48 ms)
+2026-11-28 12:11:42,982 | INFO | src.api.main | Application info requested.
+2026-11-28 12:11:42,984 | INFO | src.api.main | GET / -> 200 (1.88 ms)
+2026-11-28 12:11:42,998 | INFO | src.api.main | Health check requested.
+2026-11-28 12:11:43,000 | INFO | src.api.main | GET /health -> 200 (2.39 ms)
+2026-11-28 12:11:43,029 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:11:43,033 | INFO | src.api.main | GET /dataset -> 200 (3.98 ms)
+2026-11-28 12:11:43,059 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 12:11:43,061 | INFO | src.api.main | GET /pipeline/status -> 200 (1.86 ms)
+2026-11-28 12:11:43,075 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:11:43,078 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.70 ms)
+2026-11-28 12:11:43,105 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:11:43,111 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (5.35 ms)
+2026-11-28 12:11:43,138 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 12:11:43,142 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (4.53 ms)
+2026-11-28 12:11:43,169 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 12:11:43,170 | INFO | src.api.main | GET /model/metrics -> 200 (1.53 ms)
+2026-11-28 12:11:54,337 | INFO | src.api.main | Health check requested.
+2026-11-28 12:11:54,339 | INFO | src.api.main | GET /health -> 200 (27.43 ms)
+2026-11-28 12:11:54,352 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:11:54,358 | INFO | src.api.main | GET /dataset -> 200 (6.18 ms)
+2026-11-28 12:11:54,370 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:11:54,372 | INFO | src.api.main | GET /dataset -> 404 (3.59 ms)
+2026-11-28 12:11:54,398 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:11:54,473 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (78.28 ms)
+2026-11-28 12:12:13,257 | INFO | src.api.main | Application info requested.
+2026-11-28 12:12:13,258 | INFO | src.api.main | GET / -> 200 (1.47 ms)
+2026-11-28 12:12:13,272 | INFO | src.api.main | Health check requested.
+2026-11-28 12:12:13,274 | INFO | src.api.main | GET /health -> 200 (2.20 ms)
+2026-11-28 12:12:13,302 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:12:13,305 | INFO | src.api.main | GET /dataset -> 200 (2.91 ms)
+2026-11-28 12:12:13,318 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 12:12:13,319 | INFO | src.api.main | GET /pipeline/status -> 200 (1.89 ms)
+2026-11-28 12:12:13,335 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:12:13,336 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.04 ms)
+2026-11-28 12:12:13,351 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:12:13,355 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (3.89 ms)
+2026-11-28 12:12:13,382 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 12:12:13,388 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (5.52 ms)
+2026-11-28 12:12:13,414 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 12:12:13,416 | INFO | src.api.main | GET /model/metrics -> 200 (1.54 ms)
+2026-11-28 12:12:43,509 | INFO | src.api.main | Application info requested.
+2026-11-28 12:12:43,510 | INFO | src.api.main | GET / -> 200 (1.52 ms)
+2026-11-28 12:12:43,524 | INFO | src.api.main | Health check requested.
+2026-11-28 12:12:43,526 | INFO | src.api.main | GET /health -> 200 (1.49 ms)
+2026-11-28 12:12:43,539 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:12:43,542 | INFO | src.api.main | GET /dataset -> 200 (2.97 ms)
+2026-11-28 12:12:43,556 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 12:12:43,557 | INFO | src.api.main | GET /pipeline/status -> 200 (2.23 ms)
+2026-11-28 12:12:43,572 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:12:43,573 | INFO | src.api.main | GET /pipeline/runs -> 200 (1.77 ms)
+2026-11-28 12:12:43,587 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:12:43,591 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (4.03 ms)
+2026-11-28 12:12:43,617 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 12:12:43,621 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (4.03 ms)
+2026-11-28 12:12:43,648 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 12:12:43,649 | INFO | src.api.main | GET /model/metrics -> 200 (1.88 ms)
+2026-11-28 12:13:13,718 | INFO | src.api.main | Application info requested.
+2026-11-28 12:13:13,718 | INFO | src.api.main | GET / -> 200 (1.56 ms)
+2026-11-28 12:13:13,745 | INFO | src.api.main | Health check requested.
+2026-11-28 12:13:13,746 | INFO | src.api.main | GET /health -> 200 (2.22 ms)
+2026-11-28 12:13:13,776 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:13:13,780 | INFO | src.api.main | GET /dataset -> 200 (2.95 ms)
+2026-11-28 12:13:13,792 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 12:13:13,793 | INFO | src.api.main | GET /pipeline/status -> 200 (1.57 ms)
+2026-11-28 12:13:13,807 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:13:13,809 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.20 ms)
+2026-11-28 12:13:13,824 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:13:13,830 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (5.80 ms)
+2026-11-28 12:13:13,854 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 12:13:13,859 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (4.39 ms)
+2026-11-28 12:13:13,887 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 12:13:13,888 | INFO | src.api.main | GET /model/metrics -> 200 (2.20 ms)
+2026-11-28 12:13:43,960 | INFO | src.api.main | Application info requested.
+2026-11-28 12:13:43,962 | INFO | src.api.main | GET / -> 200 (1.78 ms)
+2026-11-28 12:13:43,966 | INFO | src.api.main | Health check requested.
+2026-11-28 12:13:43,968 | INFO | src.api.main | GET /health -> 200 (1.32 ms)
+2026-11-28 12:13:43,991 | INFO | src.api.main | Dataset information requested.
+2026-11-28 12:13:43,994 | INFO | src.api.main | GET /dataset -> 200 (3.73 ms)
+2026-11-28 12:13:44,022 | INFO | src.api.main | Latest pipeline run status requested.
+2026-11-28 12:13:44,024 | INFO | src.api.main | GET /pipeline/status -> 200 (2.27 ms)
+2026-11-28 12:13:44,052 | INFO | src.api.main | Pipeline execution history requested.
+2026-11-28 12:13:44,054 | INFO | src.api.main | GET /pipeline/runs -> 200 (1.77 ms)
+2026-11-28 12:13:44,069 | INFO | src.api.main | Failure summary analytics requested.
+2026-11-28 12:13:44,075 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (6.35 ms)
+2026-11-28 12:13:44,100 | INFO | src.api.main | Feature importance analytics requested.
+2026-11-28 12:13:44,103 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (4.08 ms)
+2026-11-28 12:13:44,130 | INFO | src.api.main | Model evaluation metrics requested.
+2026-11-28 12:13:44,131 | INFO | src.api.main | GET /model/metrics -> 200 (1.50 ms)
+2026-12-05 00:08:08,972 | INFO | src.api.main | Application info requested.
+2026-12-05 00:08:08,974 | INFO | src.api.main | GET / -> 200 (7.02 ms)
+2026-12-05 00:08:09,084 | INFO | src.api.main | GET /favicon.ico -> 404 (0.39 ms)
+2026-12-05 00:08:19,353 | INFO | src.api.main | Application info requested.
+2026-12-05 00:08:19,355 | INFO | src.api.main | GET / -> 200 (2.53 ms)
+2026-12-05 00:10:33,295 | INFO | src.api.main | Application info requested.
+2026-12-05 00:10:33,296 | INFO | src.api.main | GET / -> 200 (1.17 ms)
+2026-12-05 00:10:33,301 | INFO | src.api.main | Dataset information requested.
+2026-12-05 00:10:33,449 | INFO | src.api.main | GET /dataset -> 200 (148.37 ms)
+2026-12-05 00:10:33,469 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 00:10:33,510 | INFO | src.api.main | GET /pipeline/status -> 200 (42.13 ms)
+2026-12-05 00:10:37,128 | INFO | src.api.main | Application info requested.
+2026-12-05 00:10:37,129 | INFO | src.api.main | GET / -> 200 (1.23 ms)
+2026-12-05 00:10:37,142 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 00:10:37,144 | INFO | src.api.main | GET /pipeline/status -> 200 (2.47 ms)
+2026-12-05 00:10:49,704 | INFO | src.api.main | Application info requested.
+2026-12-05 00:10:49,704 | INFO | src.api.main | GET / -> 200 (1.34 ms)
+2026-12-05 00:10:49,721 | INFO | src.api.main | Health check requested.
+2026-12-05 00:10:49,722 | INFO | src.api.main | GET /health -> 200 (2.43 ms)
+2026-12-05 00:10:49,751 | INFO | src.api.main | Dataset information requested.
+2026-12-05 00:10:49,757 | INFO | src.api.main | GET /dataset -> 200 (8.23 ms)
+2026-12-05 00:10:49,781 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 00:10:49,783 | INFO | src.api.main | GET /pipeline/status -> 200 (1.96 ms)
+2026-12-05 00:10:49,811 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:10:49,814 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.84 ms)
+2026-12-05 00:10:49,844 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-05 00:10:49,932 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (89.88 ms)
+2026-12-05 00:10:49,951 | INFO | src.api.main | Feature importance analytics requested.
+2026-12-05 00:10:49,955 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (5.55 ms)
+2026-12-05 00:10:49,982 | INFO | src.api.main | Model evaluation metrics requested.
+2026-12-05 00:10:49,984 | INFO | src.api.main | GET /model/metrics -> 200 (2.91 ms)
+2026-12-05 00:18:03,002 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:18:03,027 | INFO | src.api.main | GET /pipeline/runs -> 200 (26.79 ms)
+2026-12-05 00:18:33,171 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:18:33,173 | INFO | src.api.main | GET /pipeline/runs -> 200 (1.90 ms)
+2026-12-05 00:19:03,286 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:19:03,288 | INFO | src.api.main | GET /pipeline/runs -> 200 (1.70 ms)
+2026-12-05 00:19:33,443 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:19:33,487 | INFO | src.api.main | GET /pipeline/runs -> 200 (43.63 ms)
+2026-12-05 00:20:03,658 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:20:03,661 | INFO | src.api.main | GET /pipeline/runs -> 200 (4.03 ms)
+2026-12-05 00:20:33,808 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:20:33,810 | INFO | src.api.main | GET /pipeline/runs -> 200 (3.14 ms)
+2026-12-05 00:21:03,933 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:21:03,935 | INFO | src.api.main | GET /pipeline/runs -> 200 (1.75 ms)
+2026-12-05 00:21:34,082 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:21:34,125 | INFO | src.api.main | GET /pipeline/runs -> 200 (43.45 ms)
+2026-12-05 00:22:04,260 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:22:04,262 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.17 ms)
+2026-12-05 00:22:29,726 | INFO | src.api.main | GET /docs -> 200 (0.40 ms)
+2026-12-05 00:22:32,884 | INFO | src.api.main | GET /openapi.json -> 200 (16.83 ms)
+2026-12-05 00:22:34,404 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:22:34,448 | INFO | src.api.main | GET /pipeline/runs -> 200 (43.56 ms)
+2026-12-05 00:23:04,579 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:23:04,581 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.50 ms)
+2026-12-05 00:23:34,693 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:23:34,695 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.10 ms)
+2026-12-05 00:24:04,804 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 00:24:04,844 | INFO | src.api.main | GET /pipeline/runs -> 200 (40.08 ms)
+2026-12-05 14:42:43,279 | INFO | src.api.main | GET /docs -> 200 (1.12 ms)
+2026-12-05 14:42:45,002 | INFO | src.api.main | GET /openapi.json -> 200 (44.81 ms)
+2026-12-05 14:43:27,409 | INFO | src.api.main | Application info requested.
+2026-12-05 14:43:27,414 | INFO | src.api.main | GET / -> 200 (61.52 ms)
+2026-12-05 14:43:27,428 | INFO | src.api.main | Dataset information requested.
+2026-12-05 14:43:27,580 | INFO | src.api.main | GET /dataset -> 200 (152.95 ms)
+2026-12-05 14:43:27,592 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 14:43:27,634 | INFO | src.api.main | GET /pipeline/status -> 200 (43.63 ms)
+2026-12-05 14:44:30,655 | INFO | src.api.main | Health check requested.
+2026-12-05 14:44:30,658 | INFO | src.api.main | GET /health -> 200 (5.51 ms)
+2026-12-05 14:44:30,695 | INFO | src.api.main | Dataset information requested.
+2026-12-05 14:44:30,699 | INFO | src.api.main | GET /dataset -> 200 (7.15 ms)
+2026-12-05 14:44:30,722 | INFO | src.api.main | Dataset information requested.
+2026-12-05 14:44:30,725 | INFO | src.api.main | GET /dataset -> 404 (4.44 ms)
+2026-12-05 14:44:30,755 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-05 14:44:30,849 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (99.72 ms)
+2026-12-05 14:46:37,724 | INFO | src.api.main | Application info requested.
+2026-12-05 14:46:37,727 | INFO | src.api.main | GET / -> 200 (2.85 ms)
+2026-12-05 14:46:37,738 | INFO | src.api.main | Dataset information requested.
+2026-12-05 14:46:37,883 | INFO | src.api.main | GET /dataset -> 200 (147.00 ms)
+2026-12-05 14:46:37,893 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 14:46:37,936 | INFO | src.api.main | GET /pipeline/status -> 200 (43.95 ms)
+2026-12-05 15:17:48,937 | INFO | src.api.main | GET /docs -> 200 (0.50 ms)
+2026-12-05 15:17:49,253 | INFO | src.api.main | GET /openapi.json -> 200 (1.01 ms)
+2026-12-05 15:32:55,856 | INFO | src.api.main | Dataset information requested.
+2026-12-05 15:32:55,860 | INFO | src.api.main | GET /dataset -> 200 (5.22 ms)
+2026-12-05 15:33:59,256 | INFO | src.api.main | Health check requested.
+2026-12-05 15:33:59,258 | INFO | src.api.main | GET /health -> 200 (3.28 ms)
+2026-12-05 15:34:50,328 | INFO | src.api.main | Model evaluation metrics requested.
+2026-12-05 15:34:50,330 | INFO | src.api.main | GET /model/metrics -> 200 (2.67 ms)
+2026-12-05 15:35:47,627 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 15:35:47,677 | INFO | src.api.main | GET /pipeline/status -> 200 (52.08 ms)
+2026-12-05 18:15:59,401 | INFO | src.api.main | Health check requested.
+2026-12-05 18:15:59,402 | INFO | src.api.main | GET /health -> 200 (15.80 ms)
+2026-12-05 18:15:59,413 | INFO | src.api.main | Dataset information requested.
+2026-12-05 18:15:59,415 | INFO | src.api.main | GET /dataset -> 200 (4.07 ms)
+2026-12-05 18:15:59,427 | INFO | src.api.main | Dataset information requested.
+2026-12-05 18:15:59,428 | INFO | src.api.main | GET /dataset -> 404 (2.70 ms)
+2026-12-05 18:15:59,444 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-05 18:15:59,497 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (56.10 ms)
+2026-12-05 18:32:07,348 | INFO | src.api.main | Application info requested.
+2026-12-05 18:32:07,350 | INFO | src.api.main | GET / -> 200 (2.86 ms)
+2026-12-05 18:32:07,362 | INFO | src.api.main | Dataset information requested.
+2026-12-05 18:32:07,513 | INFO | src.api.main | GET /dataset -> 200 (151.85 ms)
+2026-12-05 18:32:07,543 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 18:32:07,548 | INFO | src.api.main | GET /pipeline/status -> 200 (5.56 ms)
+2026-12-05 18:32:37,636 | INFO | src.api.main | Application info requested.
+2026-12-05 18:32:37,638 | INFO | src.api.main | GET / -> 200 (2.57 ms)
+2026-12-05 18:32:37,666 | INFO | src.api.main | Dataset information requested.
+2026-12-05 18:32:37,670 | INFO | src.api.main | GET /dataset -> 200 (4.01 ms)
+2026-12-05 18:32:37,675 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 18:32:37,722 | INFO | src.api.main | GET /pipeline/status -> 200 (46.93 ms)
+2026-12-05 18:33:07,843 | INFO | src.api.main | Application info requested.
+2026-12-05 18:33:07,844 | INFO | src.api.main | GET / -> 200 (1.95 ms)
+2026-12-05 18:33:07,874 | INFO | src.api.main | Dataset information requested.
+2026-12-05 18:33:07,879 | INFO | src.api.main | GET /dataset -> 200 (5.50 ms)
+2026-12-05 18:33:07,904 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 18:33:07,907 | INFO | src.api.main | GET /pipeline/status -> 200 (3.83 ms)
+2026-12-05 18:33:37,994 | INFO | src.api.main | Application info requested.
+2026-12-05 18:33:37,996 | INFO | src.api.main | GET / -> 200 (2.09 ms)
+2026-12-05 18:33:38,023 | INFO | src.api.main | Dataset information requested.
+2026-12-05 18:33:38,028 | INFO | src.api.main | GET /dataset -> 200 (6.84 ms)
+2026-12-05 18:33:38,035 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 18:33:38,037 | INFO | src.api.main | GET /pipeline/status -> 200 (2.93 ms)
+2026-12-05 18:33:51,205 | INFO | src.api.main | Application info requested.
+2026-12-05 18:33:51,206 | INFO | src.api.main | GET / -> 200 (2.85 ms)
+2026-12-05 18:33:51,234 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 18:33:51,237 | INFO | src.api.main | GET /pipeline/status -> 200 (3.52 ms)
+2026-12-05 18:33:54,012 | INFO | src.api.main | Application info requested.
+2026-12-05 18:33:54,013 | INFO | src.api.main | GET / -> 200 (1.54 ms)
+2026-12-05 18:33:54,028 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 18:33:54,031 | INFO | src.api.main | GET /pipeline/status -> 200 (2.52 ms)
+2026-12-05 18:34:24,137 | INFO | src.api.main | Application info requested.
+2026-12-05 18:34:24,141 | INFO | src.api.main | GET / -> 200 (4.01 ms)
+2026-12-05 18:34:24,169 | INFO | src.api.main | Dataset information requested.
+2026-12-05 18:34:24,324 | INFO | src.api.main | GET /dataset -> 200 (156.57 ms)
+2026-12-05 18:34:24,338 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 18:34:24,385 | INFO | src.api.main | GET /pipeline/status -> 200 (46.07 ms)
+2026-12-05 18:34:54,549 | INFO | src.api.main | Application info requested.
+2026-12-05 18:34:54,553 | INFO | src.api.main | GET / -> 200 (3.30 ms)
+2026-12-05 18:34:54,565 | INFO | src.api.main | Dataset information requested.
+2026-12-05 18:34:54,571 | INFO | src.api.main | GET /dataset -> 200 (6.36 ms)
+2026-12-05 18:34:54,579 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 18:34:54,584 | INFO | src.api.main | GET /pipeline/status -> 200 (4.09 ms)
+2026-12-05 19:10:48,153 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 19:10:48,210 | INFO | src.api.main | GET /pipeline/runs -> 200 (58.94 ms)
+2026-12-05 19:11:18,390 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 19:11:18,392 | INFO | src.api.main | GET /pipeline/runs -> 200 (3.17 ms)
+2026-12-05 19:11:37,410 | INFO | src.api.main | Application info requested.
+2026-12-05 19:11:37,411 | INFO | src.api.main | GET / -> 200 (2.29 ms)
+2026-12-05 19:11:37,436 | INFO | src.api.main | Health check requested.
+2026-12-05 19:11:37,437 | INFO | src.api.main | GET /health -> 200 (1.69 ms)
+2026-12-05 19:11:37,468 | INFO | src.api.main | Dataset information requested.
+2026-12-05 19:11:37,624 | INFO | src.api.main | GET /dataset -> 200 (157.15 ms)
+2026-12-05 19:11:37,641 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 19:11:37,643 | INFO | src.api.main | GET /pipeline/status -> 200 (2.40 ms)
+2026-12-05 19:11:37,656 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 19:11:37,661 | INFO | src.api.main | GET /pipeline/runs -> 200 (4.53 ms)
+2026-12-05 19:11:37,664 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-05 19:11:37,711 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (47.91 ms)
+2026-12-05 19:11:37,735 | INFO | src.api.main | Feature importance analytics requested.
+2026-12-05 19:11:37,741 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (6.96 ms)
+2026-12-05 19:11:37,766 | INFO | src.api.main | Model evaluation metrics requested.
+2026-12-05 19:11:37,769 | INFO | src.api.main | GET /model/metrics -> 200 (3.22 ms)
+2026-12-05 19:12:07,921 | INFO | src.api.main | Application info requested.
+2026-12-05 19:12:07,922 | INFO | src.api.main | GET / -> 200 (2.62 ms)
+2026-12-05 19:12:07,953 | INFO | src.api.main | Health check requested.
+2026-12-05 19:12:07,955 | INFO | src.api.main | GET /health -> 200 (2.52 ms)
+2026-12-05 19:12:07,984 | INFO | src.api.main | Dataset information requested.
+2026-12-05 19:12:08,150 | INFO | src.api.main | GET /dataset -> 200 (166.36 ms)
+2026-12-05 19:12:08,158 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 19:12:08,220 | INFO | src.api.main | GET /pipeline/status -> 200 (61.46 ms)
+2026-12-05 19:12:08,251 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 19:12:08,256 | INFO | src.api.main | GET /pipeline/runs -> 200 (7.87 ms)
+2026-12-05 19:12:08,266 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-05 19:12:08,383 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (116.96 ms)
+2026-12-05 19:12:08,402 | INFO | src.api.main | Feature importance analytics requested.
+2026-12-05 19:12:08,411 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (9.31 ms)
+2026-12-05 19:12:08,418 | INFO | src.api.main | Model evaluation metrics requested.
+2026-12-05 19:12:08,421 | INFO | src.api.main | GET /model/metrics -> 200 (3.86 ms)
+2026-12-05 19:12:38,516 | INFO | src.api.main | Application info requested.
+2026-12-05 19:12:38,517 | INFO | src.api.main | GET / -> 200 (1.20 ms)
+2026-12-05 19:12:38,521 | INFO | src.api.main | Health check requested.
+2026-12-05 19:12:38,522 | INFO | src.api.main | GET /health -> 200 (2.10 ms)
+2026-12-05 19:12:38,549 | INFO | src.api.main | Dataset information requested.
+2026-12-05 19:12:38,552 | INFO | src.api.main | GET /dataset -> 200 (3.14 ms)
+2026-12-05 19:12:38,555 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 19:12:38,556 | INFO | src.api.main | GET /pipeline/status -> 200 (1.44 ms)
+2026-12-05 19:12:38,559 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 19:12:38,561 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.04 ms)
+2026-12-05 19:12:38,579 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-05 19:12:38,582 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (3.82 ms)
+2026-12-05 19:12:38,594 | INFO | src.api.main | Feature importance analytics requested.
+2026-12-05 19:12:38,598 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (4.43 ms)
+2026-12-05 19:12:38,627 | INFO | src.api.main | Model evaluation metrics requested.
+2026-12-05 19:12:38,629 | INFO | src.api.main | GET /model/metrics -> 200 (2.80 ms)
+2026-12-05 19:13:08,714 | INFO | src.api.main | Application info requested.
+2026-12-05 19:13:08,715 | INFO | src.api.main | GET / -> 200 (1.65 ms)
+2026-12-05 19:13:08,736 | INFO | src.api.main | Health check requested.
+2026-12-05 19:13:08,738 | INFO | src.api.main | GET /health -> 200 (2.74 ms)
+2026-12-05 19:13:08,742 | INFO | src.api.main | Dataset information requested.
+2026-12-05 19:13:08,745 | INFO | src.api.main | GET /dataset -> 200 (2.91 ms)
+2026-12-05 19:13:08,747 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 19:13:08,749 | INFO | src.api.main | GET /pipeline/status -> 200 (1.54 ms)
+2026-12-05 19:13:08,751 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 19:13:08,753 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.38 ms)
+2026-12-05 19:13:08,755 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-05 19:13:08,758 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (3.39 ms)
+2026-12-05 19:13:08,783 | INFO | src.api.main | Feature importance analytics requested.
+2026-12-05 19:13:08,788 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (5.83 ms)
+2026-12-05 19:13:08,815 | INFO | src.api.main | Model evaluation metrics requested.
+2026-12-05 19:13:08,817 | INFO | src.api.main | GET /model/metrics -> 200 (2.94 ms)
+2026-12-05 19:13:38,920 | INFO | src.api.main | Application info requested.
+2026-12-05 19:13:38,920 | INFO | src.api.main | GET / -> 200 (1.60 ms)
+2026-12-05 19:13:38,924 | INFO | src.api.main | Health check requested.
+2026-12-05 19:13:38,925 | INFO | src.api.main | GET /health -> 200 (1.04 ms)
+2026-12-05 19:13:38,927 | INFO | src.api.main | Dataset information requested.
+2026-12-05 19:13:38,930 | INFO | src.api.main | GET /dataset -> 200 (2.98 ms)
+2026-12-05 19:13:38,932 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 19:13:38,934 | INFO | src.api.main | GET /pipeline/status -> 200 (2.37 ms)
+2026-12-05 19:13:38,950 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 19:13:38,952 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.27 ms)
+2026-12-05 19:13:38,965 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-05 19:13:38,969 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (5.10 ms)
+2026-12-05 19:13:38,972 | INFO | src.api.main | Feature importance analytics requested.
+2026-12-05 19:13:38,976 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (3.68 ms)
+2026-12-05 19:13:38,978 | INFO | src.api.main | Model evaluation metrics requested.
+2026-12-05 19:13:38,979 | INFO | src.api.main | GET /model/metrics -> 200 (1.07 ms)
+2026-12-05 19:14:09,068 | INFO | src.api.main | Application info requested.
+2026-12-05 19:14:09,068 | INFO | src.api.main | GET / -> 200 (0.94 ms)
+2026-12-05 19:14:09,071 | INFO | src.api.main | Health check requested.
+2026-12-05 19:14:09,072 | INFO | src.api.main | GET /health -> 200 (0.96 ms)
+2026-12-05 19:14:09,092 | INFO | src.api.main | Dataset information requested.
+2026-12-05 19:14:09,211 | INFO | src.api.main | GET /dataset -> 200 (119.61 ms)
+2026-12-05 19:14:09,232 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 19:14:09,265 | INFO | src.api.main | GET /pipeline/status -> 200 (33.00 ms)
+2026-12-05 19:14:09,280 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 19:14:09,283 | INFO | src.api.main | GET /pipeline/runs -> 200 (4.85 ms)
+2026-12-05 19:14:09,310 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-05 19:14:09,372 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (62.75 ms)
+2026-12-05 19:14:09,388 | INFO | src.api.main | Feature importance analytics requested.
+2026-12-05 19:14:09,395 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (8.12 ms)
+2026-12-05 19:14:09,419 | INFO | src.api.main | Model evaluation metrics requested.
+2026-12-05 19:14:09,421 | INFO | src.api.main | GET /model/metrics -> 200 (3.19 ms)
+2026-12-05 19:14:39,490 | INFO | src.api.main | Application info requested.
+2026-12-05 19:14:39,491 | INFO | src.api.main | GET / -> 200 (1.17 ms)
+2026-12-05 19:14:39,493 | INFO | src.api.main | Health check requested.
+2026-12-05 19:14:39,494 | INFO | src.api.main | GET /health -> 200 (1.09 ms)
+2026-12-05 19:14:39,499 | INFO | src.api.main | Dataset information requested.
+2026-12-05 19:14:39,501 | INFO | src.api.main | GET /dataset -> 200 (2.68 ms)
+2026-12-05 19:14:39,504 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-05 19:14:39,505 | INFO | src.api.main | GET /pipeline/status -> 200 (1.53 ms)
+2026-12-05 19:14:39,526 | INFO | src.api.main | Pipeline execution history requested.
+2026-12-05 19:14:39,528 | INFO | src.api.main | GET /pipeline/runs -> 200 (2.39 ms)
+2026-12-05 19:14:39,530 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-05 19:14:39,534 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (3.65 ms)
+2026-12-05 19:14:39,569 | INFO | src.api.main | Feature importance analytics requested.
+2026-12-05 19:14:39,576 | INFO | src.api.main | GET /analytics/feature-importance -> 200 (19.93 ms)
+2026-12-05 19:14:39,603 | INFO | src.api.main | Model evaluation metrics requested.
+2026-12-05 19:14:39,604 | INFO | src.api.main | GET /model/metrics -> 200 (1.44 ms)
+2026-12-09 18:31:32,700 | INFO | src.api.main | GET /docs -> 200 (1.85 ms)
+2026-12-09 18:31:33,036 | INFO | src.api.main | GET /openapi.json -> 200 (28.83 ms)
+2026-12-09 18:32:34,204 | INFO | src.api.main | Application info requested.
+2026-12-09 18:32:34,206 | INFO | src.api.main | GET / -> 200 (27.77 ms)
+2026-12-09 18:32:34,236 | INFO | src.api.main | Dataset information requested.
+2026-12-09 18:32:34,340 | INFO | src.api.main | GET /dataset -> 200 (104.60 ms)
+2026-12-09 18:32:34,360 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-09 18:32:34,393 | INFO | src.api.main | GET /pipeline/status -> 200 (32.84 ms)
+2026-12-09 18:32:36,661 | INFO | src.api.main | Application info requested.
+2026-12-09 18:32:36,663 | INFO | src.api.main | GET / -> 200 (3.68 ms)
+2026-12-09 18:32:36,678 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-09 18:32:36,686 | INFO | src.api.main | GET /pipeline/status -> 200 (9.27 ms)
+2026-12-09 18:33:42,361 | INFO | src.api.main | Health check requested.
+2026-12-09 18:33:42,366 | INFO | src.api.main | GET /health -> 200 (10.16 ms)
+2026-12-09 18:33:42,425 | INFO | src.api.main | Dataset information requested.
+2026-12-09 18:33:42,438 | INFO | src.api.main | GET /dataset -> 200 (18.78 ms)
+2026-12-09 18:33:42,475 | INFO | src.api.main | Dataset information requested.
+2026-12-09 18:33:42,478 | INFO | src.api.main | GET /dataset -> 404 (5.79 ms)
+2026-12-09 18:33:42,532 | INFO | src.api.main | Failure summary analytics requested.
+2026-12-09 18:33:42,619 | INFO | src.api.main | GET /analytics/failure-summary -> 200 (94.01 ms)
+2026-12-09 18:38:25,830 | INFO | src.api.main | Latest pipeline run status requested.
+2026-12-09 18:38:25,871 | INFO | src.api.main | GET /pipeline/status -> 200 (41.01 ms)
+2026-12-09 18:47:58,871 | INFO | src.api.main | Health check requested.
+2026-12-09 18:47:58,872 | INFO | src.api.main | GET /health -> 200 (3.63 ms)
+2026-12-09 18:48:28,036 | INFO | src.api.main | Dataset information requested.
+2026-12-09 18:48:28,041 | INFO | src.api.main | GET /dataset -> 200 (6.33 ms)

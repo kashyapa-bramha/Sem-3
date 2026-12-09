@@ -1,0 +1,81 @@
+{
+  "run_id": "f9c0cf8a-a207-49ec-947c-ee7fba49b83a",
+  "timestamp": "2026-12-09T18:53:58",
+  "feature_columns": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Type_H",
+    "Type_L",
+    "Type_M"
+  ],
+  "scaled_columns": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "class_distribution": {
+    "0": 0.9661,
+    "1": 0.0339
+  },
+  "train_size": 8000,
+  "test_size": 2000,
+  "model_results": {
+    "logistic_regression": {
+      "accuracy": 0.8245,
+      "precision": 0.1418,
+      "recall": 0.8235,
+      "f1_score": 0.2419,
+      "confusion_matrix": [
+        [
+          1593,
+          339
+        ],
+        [
+          12,
+          56
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.9795,
+      "precision": 0.7213,
+      "recall": 0.6471,
+      "f1_score": 0.6822,
+      "confusion_matrix": [
+        [
+          1915,
+          17
+        ],
+        [
+          24,
+          44
+        ]
+      ]
+    }
+  },
+  "best_model": "random_forest",
+  "random_forest_feature_importance": {
+    "Rotational speed [rpm]": 0.30436435885983676,
+    "Torque [Nm]": 0.2996231164688552,
+    "Tool wear [min]": 0.2101899882124055,
+    "Air temperature [K]": 0.09812063975912709,
+    "Process temperature [K]": 0.06929165887121622,
+    "Type_L": 0.008714196951840392,
+    "Type_M": 0.006448933192999213,
+    "Type_H": 0.0032471076837197405
+  },
+  "chart_paths": {
+    "rf_feature_importance": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\rf_feature_importance.png",
+    "model_comparison": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\model_comparison.png"
+  },
+  "artifact_paths": {
+    "logistic_regression_model": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\models\\logistic_regression_model.joblib",
+    "random_forest_model": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\models\\random_forest_model.joblib",
+    "feature_scaler": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\models\\model_feature_scaler.joblib"
+  }
+}

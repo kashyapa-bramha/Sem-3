@@ -1,0 +1,322 @@
+{
+  "run_id": "40bc4eaf-e350-49e1-804c-2d29a03d6e47",
+  "timestamp": "2026-12-09T18:53:43",
+  "original_shape": [
+    10000,
+    14
+  ],
+  "final_shape": [
+    10000,
+    16
+  ],
+  "descriptive_statistics": {
+    "UDI": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 5000.5,
+      "std": 2886.8956799071675,
+      "min": 1.0,
+      "25%": 2500.75,
+      "50%": 5000.5,
+      "75%": 7500.25,
+      "max": 10000.0
+    },
+    "Product ID": {
+      "count": 10000,
+      "unique": 10000,
+      "top": "M14860",
+      "freq": 1,
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "25%": NaN,
+      "50%": NaN,
+      "75%": NaN,
+      "max": NaN
+    },
+    "Type": {
+      "count": 10000,
+      "unique": 3,
+      "top": "L",
+      "freq": 6000,
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "25%": NaN,
+      "50%": NaN,
+      "75%": NaN,
+      "max": NaN
+    },
+    "Air temperature [K]": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 300.00493,
+      "std": 2.0002586829157516,
+      "min": 295.3,
+      "25%": 298.3,
+      "50%": 300.1,
+      "75%": 301.5,
+      "max": 304.5
+    },
+    "Process temperature [K]": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 310.00555999999995,
+      "std": 1.4837342191657208,
+      "min": 305.7,
+      "25%": 308.8,
+      "50%": 310.1,
+      "75%": 311.1,
+      "max": 313.8
+    },
+    "Rotational speed [rpm]": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 1538.7761,
+      "std": 179.2840959134266,
+      "min": 1168.0,
+      "25%": 1423.0,
+      "50%": 1503.0,
+      "75%": 1612.0,
+      "max": 2886.0
+    },
+    "Torque [Nm]": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 39.986909999999995,
+      "std": 9.968933725121337,
+      "min": 3.8,
+      "25%": 33.2,
+      "50%": 40.1,
+      "75%": 46.8,
+      "max": 76.6
+    },
+    "Tool wear [min]": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 107.951,
+      "std": 63.65414663663636,
+      "min": 0.0,
+      "25%": 53.0,
+      "50%": 108.0,
+      "75%": 162.0,
+      "max": 253.0
+    },
+    "Machine failure": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 0.0339,
+      "std": 0.18098084265065362,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "TWF": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 0.0046,
+      "std": 0.06767051004531426,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "HDF": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 0.0115,
+      "std": 0.10662498247919606,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "PWF": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 0.0095,
+      "std": 0.09700871645943425,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "OSF": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 0.0098,
+      "std": 0.09851360562404211,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "RNF": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 0.0019,
+      "std": 0.043549737748530666,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    }
+  },
+  "missing_values": {
+    "UDI": 0,
+    "Product ID": 0,
+    "Type": 0,
+    "Air temperature [K]": 0,
+    "Process temperature [K]": 0,
+    "Rotational speed [rpm]": 0,
+    "Torque [Nm]": 0,
+    "Tool wear [min]": 0,
+    "Machine failure": 0,
+    "TWF": 0,
+    "HDF": 0,
+    "PWF": 0,
+    "OSF": 0,
+    "RNF": 0
+  },
+  "missing_value_percentage": {
+    "UDI": 0.0,
+    "Product ID": 0.0,
+    "Type": 0.0,
+    "Air temperature [K]": 0.0,
+    "Process temperature [K]": 0.0,
+    "Rotational speed [rpm]": 0.0,
+    "Torque [Nm]": 0.0,
+    "Tool wear [min]": 0.0,
+    "Machine failure": 0.0,
+    "TWF": 0.0,
+    "HDF": 0.0,
+    "PWF": 0.0,
+    "OSF": 0.0,
+    "RNF": 0.0
+  },
+  "column_dtypes": {
+    "UDI": "int64",
+    "Product ID": "str",
+    "Type": "str",
+    "Air temperature [K]": "float64",
+    "Process temperature [K]": "float64",
+    "Rotational speed [rpm]": "int64",
+    "Torque [Nm]": "float64",
+    "Tool wear [min]": "int64",
+    "Machine failure": "int64",
+    "TWF": "int64",
+    "HDF": "int64",
+    "PWF": "int64",
+    "OSF": "int64",
+    "RNF": "int64"
+  },
+  "numeric_columns": [
+    "UDI",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Machine failure",
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "categorical_columns": [
+    "Product ID",
+    "Type"
+  ],
+  "numeric_columns_imputed": [],
+  "categorical_columns_imputed": [],
+  "duplicate_rows_detected": 0,
+  "duplicate_rows_removed": 0,
+  "outlier_summary": {
+    "Air temperature [K]": {
+      "lower_bound": 293.5,
+      "upper_bound": 306.3,
+      "outlier_count": 0
+    },
+    "Process temperature [K]": {
+      "lower_bound": 305.35,
+      "upper_bound": 314.55,
+      "outlier_count": 0
+    },
+    "Rotational speed [rpm]": {
+      "lower_bound": 1139.5,
+      "upper_bound": 1895.5,
+      "outlier_count": 418
+    },
+    "Torque [Nm]": {
+      "lower_bound": 12.8,
+      "upper_bound": 67.2,
+      "outlier_count": 69
+    },
+    "Tool wear [min]": {
+      "lower_bound": -110.5,
+      "upper_bound": 325.5,
+      "outlier_count": 0
+    }
+  },
+  "scaled_columns": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "encoded_source_columns": [
+    "Type"
+  ],
+  "encoded_output_columns": [
+    "Type_H",
+    "Type_L",
+    "Type_M"
+  ],
+  "excluded_from_transformation": {
+    "id_columns": [
+      "UDI",
+      "Product ID"
+    ],
+    "target_column": "Machine failure",
+    "leakage_columns": [
+      "TWF",
+      "HDF",
+      "PWF",
+      "OSF",
+      "RNF"
+    ]
+  }
+}

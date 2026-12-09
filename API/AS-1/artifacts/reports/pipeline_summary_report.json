@@ -1,0 +1,56 @@
+{
+  "run_id": "504615ca-b9b8-471e-a3dd-28ff4875a3a0",
+  "generated_at": "2026-12-09T18:54:00",
+  "preprocessing_report_path": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\reports\\preprocessing_report.json",
+  "eda_report_path": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\reports\\eda_report.json",
+  "model_evaluation_report_path": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\reports\\model_evaluation_report.json",
+  "chart_paths": {
+    "numeric_histograms": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\numeric_feature_histograms.png",
+    "boxplots": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\boxplots_numeric_features.png",
+    "correlation_heatmap": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\correlation_heatmap.png",
+    "failure_distribution": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\failure_distribution.png",
+    "failure_by_type": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\failure_distribution_by_type.png",
+    "failure_by_operational_parameter": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\failure_by_operational_parameter.png",
+    "torque_vs_rotational_speed": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\torque_vs_rotational_speed.html",
+    "temperature_analysis": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\temperature_analysis.png",
+    "tool_wear_vs_failure": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\tool_wear_vs_failure.png",
+    "feature_importance": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\feature_importance.png",
+    "rf_feature_importance": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\rf_feature_importance.png",
+    "model_comparison": "C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\artifacts\\charts\\model_comparison.png"
+  },
+  "best_model": "random_forest",
+  "model_results": {
+    "logistic_regression": {
+      "accuracy": 0.8245,
+      "precision": 0.1418,
+      "recall": 0.8235,
+      "f1_score": 0.2419,
+      "confusion_matrix": [
+        [
+          1593,
+          339
+        ],
+        [
+          12,
+          56
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.9795,
+      "precision": 0.7213,
+      "recall": 0.6471,
+      "f1_score": 0.6822,
+      "confusion_matrix": [
+        [
+          1915,
+          17
+        ],
+        [
+          24,
+          44
+        ]
+      ]
+    }
+  }
+}

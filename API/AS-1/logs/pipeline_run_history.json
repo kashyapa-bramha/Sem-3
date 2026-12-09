@@ -1,0 +1,2162 @@
+[
+  {
+    "run_id": "c14b076d-850c-44dd-9793-679069a150ee",
+    "start_time": "2026-11-28T11:34:06",
+    "end_time": "2026-11-28T11:34:16",
+    "duration_seconds": 10.537,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b2765cd3-f410-4e2e-be46-fb4d4af6059c",
+    "start_time": "2026-12-04T23:59:03",
+    "end_time": "2026-12-04T23:59:11",
+    "duration_seconds": 7.755,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "120787f1-34e6-4f32-9e1f-e8a3ef6acb82",
+    "start_time": "2026-12-05T00:03:05",
+    "end_time": "2026-12-05T00:03:13",
+    "duration_seconds": 8.895,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "1a61e8b9-6f1b-476c-987c-dd5a58cd68d7",
+    "start_time": "2026-12-05T00:05:13",
+    "end_time": "2026-12-05T00:05:25",
+    "duration_seconds": 12.173,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "a3768771-2314-47b4-8bd9-d6d2a2ed9284",
+    "start_time": "2026-12-05T00:07:12",
+    "end_time": "2026-12-05T00:07:20",
+    "duration_seconds": 7.946,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "101a60aa-99cf-4325-9f84-2881a155a23b",
+    "start_time": "2026-12-05T00:09:04",
+    "end_time": "2026-12-05T00:09:12",
+    "duration_seconds": 7.741,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "12b87110-3b1e-4094-b71b-997d42bb3e64",
+    "start_time": "2026-12-05T00:11:13",
+    "end_time": "2026-12-05T00:11:21",
+    "duration_seconds": 8.048,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "8fba0813-d6cf-4200-a079-ff42b579d7c7",
+    "start_time": "2026-12-05T00:13:07",
+    "end_time": "2026-12-05T00:13:15",
+    "duration_seconds": 8.424,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "dc4e3d51-feee-4d6f-ac93-543514a263a5",
+    "start_time": "2026-12-05T00:15:07",
+    "end_time": "2026-12-05T00:15:17",
+    "duration_seconds": 10.253,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "7ecedf13-fbc1-4ccf-8ce5-34352e172eb7",
+    "start_time": "2026-12-05T00:17:05",
+    "end_time": "2026-12-05T00:17:12",
+    "duration_seconds": 7.502,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "a49b69a4-8f41-4685-8210-adcff6f4aa46",
+    "start_time": "2026-12-05T00:19:13",
+    "end_time": "2026-12-05T00:19:22",
+    "duration_seconds": 9.244,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0099fce2-1924-4348-ad4d-c66de6922ff3",
+    "start_time": "2026-12-05T00:21:06",
+    "end_time": "2026-12-05T00:21:16",
+    "duration_seconds": 10.146,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "902ffa58-5778-49bc-99f7-d084f4ea90ca",
+    "start_time": "2026-12-05T00:23:36",
+    "end_time": "2026-12-05T00:23:45",
+    "duration_seconds": 9.395,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "8d25ce58-411b-4a24-b8cd-19b50a6b8160",
+    "start_time": "2026-12-05T14:20:37",
+    "end_time": "2026-12-05T14:20:49",
+    "duration_seconds": 12.405,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "ee434886-b66d-432f-b63c-d94b058e2e2d",
+    "start_time": "2026-12-05T14:40:05",
+    "end_time": "2026-12-05T14:40:19",
+    "duration_seconds": 14.336,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "ac6f31b1-4e62-4ab9-8148-29077e808fa8",
+    "start_time": "2026-12-05T14:40:15",
+    "end_time": "2026-12-05T14:40:32",
+    "duration_seconds": 17.114,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9324b522-7762-48a1-ad32-9bae01e262ed",
+    "start_time": "2026-12-05T14:40:29",
+    "end_time": "2026-12-05T14:40:44",
+    "duration_seconds": 15.504,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "50277f5a-6b21-4c03-9ecd-3d457f61756d",
+    "start_time": "2026-12-05T14:40:40",
+    "end_time": "2026-12-05T14:40:58",
+    "duration_seconds": 18.132,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "13dad49b-e24e-4714-8b87-d2ff7c2a5584",
+    "start_time": "2026-12-05T14:40:53",
+    "end_time": "2026-12-05T14:41:12",
+    "duration_seconds": 19.29,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "1baffc60-0121-4672-9315-0e7f452d22ea",
+    "start_time": "2026-12-05T14:41:06",
+    "end_time": "2026-12-05T14:41:24",
+    "duration_seconds": 17.669,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "7f23d3a4-67b5-486a-8f1b-78bce4982960",
+    "start_time": "2026-12-05T14:41:21",
+    "end_time": "2026-12-05T14:41:42",
+    "duration_seconds": 21.522,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "81e6faec-779e-4b86-8213-3c9240c45cd7",
+    "start_time": "2026-12-05T14:41:35",
+    "end_time": "2026-12-05T14:42:00",
+    "duration_seconds": 25.074,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "df9c34ac-f883-453d-88c0-49039c31f0ef",
+    "start_time": "2026-12-05T14:41:51",
+    "end_time": "2026-12-05T14:42:13",
+    "duration_seconds": 22.728,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "652b0791-15bb-4e00-9f4e-b8d126061279",
+    "start_time": "2026-12-05T14:42:07",
+    "end_time": "2026-12-05T14:42:24",
+    "duration_seconds": 16.926,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "d326e7fb-e8a0-4cc5-804a-41cb12f3cb11",
+    "start_time": "2026-12-05T14:42:19",
+    "end_time": "2026-12-05T14:42:36",
+    "duration_seconds": 16.14,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "6f12cc39-f73c-490a-ab1c-51e58ed3bbc2",
+    "start_time": "2026-12-05T14:42:32",
+    "end_time": "2026-12-05T14:43:00",
+    "duration_seconds": 27.806,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "d5901114-07b0-4f0d-8f03-61c0fd10b33a",
+    "start_time": "2026-12-05T14:42:53",
+    "end_time": "2026-12-05T14:43:11",
+    "duration_seconds": 18.149,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "aa2bdd2f-822f-4fe0-99b7-9b98ea4e0017",
+    "start_time": "2026-12-05T14:43:08",
+    "end_time": "2026-12-05T14:43:27",
+    "duration_seconds": 19.598,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "f6a9b017-ff19-4d24-884b-6240c26565dd",
+    "start_time": "2026-12-05T14:43:24",
+    "end_time": "2026-12-05T14:43:41",
+    "duration_seconds": 17.468,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "57dce6b0-ddf9-4b7d-a4b5-9c6262cfbb49",
+    "start_time": "2026-12-05T14:43:36",
+    "end_time": "2026-12-05T14:43:51",
+    "duration_seconds": 14.831,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "39626439-ed8c-4799-b501-4a53d8b4a74c",
+    "start_time": "2026-12-05T14:43:47",
+    "end_time": "2026-12-05T14:44:01",
+    "duration_seconds": 13.764,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "29f7fc1f-a5bb-4241-a872-21416748f229",
+    "start_time": "2026-12-05T14:43:58",
+    "end_time": "2026-12-05T14:44:15",
+    "duration_seconds": 16.611,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b9caefb2-730d-4574-8213-2bebb8a84477",
+    "start_time": "2026-12-05T14:44:12",
+    "end_time": "2026-12-05T14:44:27",
+    "duration_seconds": 14.612,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "bd8e2b19-a9b0-48bc-8d5c-ae8932e2cc96",
+    "start_time": "2026-12-05T14:44:24",
+    "end_time": "2026-12-05T14:44:39",
+    "duration_seconds": 15.147,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "6ff456e9-2ed1-46f5-aa4b-19dcb6996f02",
+    "start_time": "2026-12-05T14:44:36",
+    "end_time": "2026-12-05T14:44:50",
+    "duration_seconds": 14.498,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "cfab2850-e07e-435e-af26-7b2cc9779863",
+    "start_time": "2026-12-05T14:44:48",
+    "end_time": "2026-12-05T14:45:06",
+    "duration_seconds": 17.838,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "65c12fac-2a1b-4916-aba0-e18075159bfa",
+    "start_time": "2026-12-05T14:45:02",
+    "end_time": "2026-12-05T14:45:18",
+    "duration_seconds": 16.178,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "14fafc9d-1a44-40f6-8486-86d655aa86a1",
+    "start_time": "2026-12-05T14:45:13",
+    "end_time": "2026-12-05T14:45:28",
+    "duration_seconds": 14.922,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "c445c66f-448b-4105-a87d-b669ba4b560d",
+    "start_time": "2026-12-05T14:45:23",
+    "end_time": "2026-12-05T14:45:38",
+    "duration_seconds": 15.129,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "c26555d3-c0b3-462b-8fbb-48263a8701af",
+    "start_time": "2026-12-05T14:45:33",
+    "end_time": "2026-12-05T14:45:49",
+    "duration_seconds": 15.861,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "f8015bc6-fa53-407f-b7c4-4cd78391bfb0",
+    "start_time": "2026-12-05T14:45:44",
+    "end_time": "2026-12-05T14:45:59",
+    "duration_seconds": 14.588,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "990da7e7-4242-4cde-8c01-7362ff363432",
+    "start_time": "2026-12-05T14:45:54",
+    "end_time": "2026-12-05T14:46:10",
+    "duration_seconds": 15.596,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "58e17b5d-9742-49c3-bffb-2f1ed2584e49",
+    "start_time": "2026-12-05T14:46:05",
+    "end_time": "2026-12-05T14:46:20",
+    "duration_seconds": 15.409,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0a8fe3fd-b0f0-447f-b8ba-caef598d35ad",
+    "start_time": "2026-12-05T14:46:15",
+    "end_time": "2026-12-05T14:46:30",
+    "duration_seconds": 15.459,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "a4018805-894e-4617-bc66-448d578aa800",
+    "start_time": "2026-12-05T14:46:26",
+    "end_time": "2026-12-05T14:46:44",
+    "duration_seconds": 17.301,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b9658c39-3bd4-42ae-a536-71824bbcef16",
+    "start_time": "2026-12-05T14:46:38",
+    "end_time": "2026-12-05T14:46:59",
+    "duration_seconds": 20.387,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "e28d2f1f-233a-44ca-ac06-e53d8e60c088",
+    "start_time": "2026-12-05T14:46:52",
+    "end_time": "2026-12-05T14:47:09",
+    "duration_seconds": 16.324,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "5dc49b07-421d-4d35-a185-3d0d9007bd86",
+    "start_time": "2026-12-05T14:47:03",
+    "end_time": "2026-12-05T14:47:22",
+    "duration_seconds": 18.809,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "43661865-3304-46cc-a00f-c4a495020a89",
+    "start_time": "2026-12-05T14:47:16",
+    "end_time": "2026-12-05T14:47:33",
+    "duration_seconds": 17.444,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "603f6eea-c684-4dbf-bc3e-ca001c4ae555",
+    "start_time": "2026-12-05T14:47:27",
+    "end_time": "2026-12-05T14:47:44",
+    "duration_seconds": 16.872,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0e0632bb-246e-4455-a2fa-9844e0b58960",
+    "start_time": "2026-12-05T14:47:38",
+    "end_time": "2026-12-05T14:47:56",
+    "duration_seconds": 17.499,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9aef0312-4172-458a-9a17-e24d1ac2eaf3",
+    "start_time": "2026-12-05T14:47:50",
+    "end_time": "2026-12-05T14:48:10",
+    "duration_seconds": 19.688,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "8bdf003b-4323-4a59-9044-97dc85c79805",
+    "start_time": "2026-12-05T14:48:02",
+    "end_time": "2026-12-05T14:48:17",
+    "duration_seconds": 14.423,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "3428e3e5-0d09-465f-87cb-7cb4a7acb4db",
+    "start_time": "2026-12-05T14:48:29",
+    "end_time": "2026-12-05T14:48:45",
+    "duration_seconds": 16.43,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "d6790b58-4b4a-4e12-afd0-39acee955ab1",
+    "start_time": "2026-12-05T14:48:39",
+    "end_time": "2026-12-05T14:48:56",
+    "duration_seconds": 17.143,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "7be7bcf8-d5ea-4f8b-83f0-0d5d1a09b73f",
+    "start_time": "2026-12-05T14:48:51",
+    "end_time": "2026-12-05T14:49:07",
+    "duration_seconds": 15.775,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "79eeb566-11a0-4e40-9590-3e618e0634a1",
+    "start_time": "2026-12-05T14:49:02",
+    "end_time": "2026-12-05T14:49:16",
+    "duration_seconds": 14.303,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "aed55f89-2406-491e-a4a2-0c2f4645adc3",
+    "start_time": "2026-12-05T14:49:11",
+    "end_time": "2026-12-05T14:49:26",
+    "duration_seconds": 14.411,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "28a9e1b4-1621-49c9-a476-191a137d3239",
+    "start_time": "2026-12-05T14:49:21",
+    "end_time": "2026-12-05T14:49:36",
+    "duration_seconds": 14.952,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "375dd838-ce80-46b3-87ce-171614ec5125",
+    "start_time": "2026-12-05T14:49:31",
+    "end_time": "2026-12-05T14:49:42",
+    "duration_seconds": 11.028,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "d6e9dab4-425b-4370-a154-df4aac8e4f05",
+    "start_time": "2026-12-05T14:50:04",
+    "end_time": "2026-12-05T14:50:18",
+    "duration_seconds": 14.02,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "dd7d76e3-d90c-47eb-a02d-308e63915b93",
+    "start_time": "2026-12-05T14:51:59",
+    "end_time": "2026-12-05T14:52:12",
+    "duration_seconds": 12.38,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "e8d46625-8d86-436d-8097-05748e1c0e4b",
+    "start_time": "2026-12-05T14:53:52",
+    "end_time": "2026-12-05T14:54:02",
+    "duration_seconds": 9.612,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "1828d9ec-4818-4a5c-9074-53ebac0b008c",
+    "start_time": "2026-12-05T14:55:58",
+    "end_time": "2026-12-05T14:56:12",
+    "duration_seconds": 14.496,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "aa77b768-2f9a-4781-be8a-cae520e3e469",
+    "start_time": "2026-12-05T14:57:55",
+    "end_time": "2026-12-05T14:58:09",
+    "duration_seconds": 13.683,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b1fc6a89-df91-4105-8010-cae29fde52d7",
+    "start_time": "2026-12-05T14:59:54",
+    "end_time": "2026-12-05T15:00:06",
+    "duration_seconds": 11.433,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9a587126-ab5e-4011-a89a-b7156d0878ec",
+    "start_time": "2026-12-05T15:01:56",
+    "end_time": "2026-12-05T15:02:10",
+    "duration_seconds": 14.053,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "512d6b20-0a57-4bc4-95e7-3757dd9ed94e",
+    "start_time": "2026-12-05T15:03:56",
+    "end_time": "2026-12-05T15:04:06",
+    "duration_seconds": 10.284,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "bdd6be04-3913-47fd-ad9e-124b3bed983b",
+    "start_time": "2026-12-05T15:06:04",
+    "end_time": "2026-12-05T15:06:28",
+    "duration_seconds": 23.978,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "a5b7090a-0b47-4c9b-b7c8-168cf41532dc",
+    "start_time": "2026-12-05T15:07:52",
+    "end_time": "2026-12-05T15:08:03",
+    "duration_seconds": 10.728,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "3103f4bd-1826-4e9c-a6b4-7beb537d5deb",
+    "start_time": "2026-12-05T15:09:57",
+    "end_time": "2026-12-05T15:10:09",
+    "duration_seconds": 11.937,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "d4096702-8e9f-469b-97cf-60291816a84b",
+    "start_time": "2026-12-05T15:11:59",
+    "end_time": "2026-12-05T15:12:10",
+    "duration_seconds": 10.683,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "53f76f75-52a9-4925-8a57-d5b875f618a2",
+    "start_time": "2026-12-05T15:13:53",
+    "end_time": "2026-12-05T15:14:03",
+    "duration_seconds": 9.617,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b1c0f895-ce6f-4a9e-acbb-e9b88e017332",
+    "start_time": "2026-12-05T15:16:08",
+    "end_time": "2026-12-05T15:16:24",
+    "duration_seconds": 16.088,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0ae187ec-213a-4814-a140-0a8cc326efd8",
+    "start_time": "2026-12-05T15:17:58",
+    "end_time": "2026-12-05T15:18:09",
+    "duration_seconds": 11.341,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "92f49d28-8ef7-4dcc-8fba-e21b8a65ade4",
+    "start_time": "2026-12-05T15:19:53",
+    "end_time": "2026-12-05T15:20:03",
+    "duration_seconds": 9.521,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9adbef60-379f-4514-b1d8-572aad4e6b67",
+    "start_time": "2026-12-05T15:21:54",
+    "end_time": "2026-12-05T15:22:05",
+    "duration_seconds": 10.507,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "719a9f99-803c-46b2-9643-9bddb433c60a",
+    "start_time": "2026-12-05T15:24:01",
+    "end_time": "2026-12-05T15:24:12",
+    "duration_seconds": 10.789,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "27ab6f0f-ed58-464d-a0fb-24bc2f052cff",
+    "start_time": "2026-12-05T15:26:01",
+    "end_time": "2026-12-05T15:26:12",
+    "duration_seconds": 10.321,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "77d83c4b-90a4-4229-9e41-7cdda1f7c44e",
+    "start_time": "2026-12-05T15:27:54",
+    "end_time": "2026-12-05T15:28:06",
+    "duration_seconds": 11.805,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "bfec20af-1bbb-432d-8d0a-f7ec7674fb3a",
+    "start_time": "2026-12-05T15:29:52",
+    "end_time": "2026-12-05T15:30:02",
+    "duration_seconds": 10.035,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "d3282ccc-81f1-4e7f-990c-293215ef6977",
+    "start_time": "2026-12-05T15:32:06",
+    "end_time": "2026-12-05T15:32:16",
+    "duration_seconds": 10.845,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "a1fd54e1-d181-44e1-b2f9-51b014f0fc91",
+    "start_time": "2026-12-05T15:33:57",
+    "end_time": "2026-12-05T15:34:06",
+    "duration_seconds": 9.481,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "f5c8850c-7491-49f7-864b-4b5066c618d5",
+    "start_time": "2026-12-05T15:35:55",
+    "end_time": "2026-12-05T15:36:04",
+    "duration_seconds": 9.429,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9570d641-1930-4606-b623-2ab7db87864a",
+    "start_time": "2026-12-05T15:37:54",
+    "end_time": "2026-12-05T15:38:07",
+    "duration_seconds": 12.548,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "09fb54e5-ed70-4a86-9ce9-845140209a26",
+    "start_time": "2026-12-05T15:39:52",
+    "end_time": "2026-12-05T15:40:01",
+    "duration_seconds": 8.46,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "fae2ef3c-d1a2-4bca-b7b2-240aa8887bbf",
+    "start_time": "2026-12-05T15:41:53",
+    "end_time": "2026-12-05T15:42:01",
+    "duration_seconds": 7.595,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "a206ea8b-7fdc-4d55-996e-b4dea24ccbe7",
+    "start_time": "2026-12-05T15:43:58",
+    "end_time": "2026-12-05T15:44:07",
+    "duration_seconds": 9.204,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "aa3134b8-9e73-469d-ada6-c2d778bd74c1",
+    "start_time": "2026-12-05T15:46:01",
+    "end_time": "2026-12-05T15:46:09",
+    "duration_seconds": 8.084,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "bfc09683-e28a-45de-b2cb-98160f01b208",
+    "start_time": "2026-12-05T15:47:56",
+    "end_time": "2026-12-05T15:48:04",
+    "duration_seconds": 8.529,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "048939ae-fd08-4306-bd1f-5b6821b8b6a9",
+    "start_time": "2026-12-05T15:50:09",
+    "end_time": "2026-12-05T15:50:20",
+    "duration_seconds": 10.555,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b1e18f4d-8248-4f7f-98d0-11ce9371e4a4",
+    "start_time": "2026-12-05T15:51:57",
+    "end_time": "2026-12-05T15:52:05",
+    "duration_seconds": 7.784,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "bf1ead86-fc86-4bf4-baca-0f32649eb5a5",
+    "start_time": "2026-12-05T15:53:58",
+    "end_time": "2026-12-05T15:54:09",
+    "duration_seconds": 11.318,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "d6c7442f-ea92-4658-9dcb-d7cda666f022",
+    "start_time": "2026-12-05T15:56:08",
+    "end_time": "2026-12-05T15:56:19",
+    "duration_seconds": 10.57,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "84d2fe1d-cf27-4808-859a-2facfdbd8647",
+    "start_time": "2026-12-05T15:57:56",
+    "end_time": "2026-12-05T15:58:04",
+    "duration_seconds": 8.439,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "dc68f3bc-4d58-4925-aa25-1eeefad69428",
+    "start_time": "2026-12-05T15:59:55",
+    "end_time": "2026-12-05T16:00:03",
+    "duration_seconds": 8.286,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "6188c01f-cbd3-4f08-96b6-df00c76f27e7",
+    "start_time": "2026-12-05T16:01:56",
+    "end_time": "2026-12-05T16:02:03",
+    "duration_seconds": 7.781,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "c723d6ab-f872-403c-9b4c-d5a9d40600c3",
+    "start_time": "2026-12-05T16:04:05",
+    "end_time": "2026-12-05T16:04:16",
+    "duration_seconds": 10.625,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "73029ea0-e198-4495-9c8b-041991abaf14",
+    "start_time": "2026-12-05T16:05:54",
+    "end_time": "2026-12-05T16:06:01",
+    "duration_seconds": 7.344,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "3b7cab12-0025-48c0-ad2d-8faa0544b3ca",
+    "start_time": "2026-12-05T16:07:54",
+    "end_time": "2026-12-05T16:08:02",
+    "duration_seconds": 7.961,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "7c8243b3-acb7-4073-8ddb-f45b10d5919d",
+    "start_time": "2026-12-05T16:09:57",
+    "end_time": "2026-12-05T16:10:05",
+    "duration_seconds": 7.655,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "02dc5a4e-8f2b-482e-96db-5df9eb5fd139",
+    "start_time": "2026-12-05T16:11:53",
+    "end_time": "2026-12-05T16:12:01",
+    "duration_seconds": 8.106,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "1aaa67bf-d053-4eeb-86ee-8a4d44f5b468",
+    "start_time": "2026-12-05T16:14:00",
+    "end_time": "2026-12-05T16:14:08",
+    "duration_seconds": 8.478,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "5b15e436-f7a0-47e6-b2ae-914a4b145199",
+    "start_time": "2026-12-05T16:15:58",
+    "end_time": "2026-12-05T16:16:06",
+    "duration_seconds": 7.711,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0f8e9a1b-dc65-4a3c-aea2-9bcfa919cca1",
+    "start_time": "2026-12-05T16:17:56",
+    "end_time": "2026-12-05T16:18:03",
+    "duration_seconds": 7.781,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "4a87e461-8dcd-4702-b9bd-ae2b2f3135bd",
+    "start_time": "2026-12-05T16:19:55",
+    "end_time": "2026-12-05T16:20:03",
+    "duration_seconds": 7.833,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "1e09e590-6d2f-4f0b-a362-ac88ea4c94f6",
+    "start_time": "2026-12-05T16:21:52",
+    "end_time": "2026-12-05T16:21:59",
+    "duration_seconds": 7.433,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "e59f2e70-e3e2-4587-b5ab-c747957946ae",
+    "start_time": "2026-12-05T16:23:55",
+    "end_time": "2026-12-05T16:24:05",
+    "duration_seconds": 9.383,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "391a330e-2efd-4bb5-a938-cfb98c9f1f2b",
+    "start_time": "2026-12-05T16:25:53",
+    "end_time": "2026-12-05T16:26:02",
+    "duration_seconds": 9.133,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "ce0cb98e-d22d-49af-a63f-63d8970a6f90",
+    "start_time": "2026-12-05T16:27:53",
+    "end_time": "2026-12-05T16:28:01",
+    "duration_seconds": 8.354,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "3cecb97c-4524-4a1a-9fbf-c0a21ed86f48",
+    "start_time": "2026-12-05T16:29:53",
+    "end_time": "2026-12-05T16:30:01",
+    "duration_seconds": 7.924,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "bc39bab0-4e66-4da8-a541-7442aafeb7a9",
+    "start_time": "2026-12-05T16:31:53",
+    "end_time": "2026-12-05T16:32:02",
+    "duration_seconds": 9.023,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "bca8f7d1-9e48-4889-8507-c1cc55e5690f",
+    "start_time": "2026-12-05T16:34:11",
+    "end_time": "2026-12-05T16:34:22",
+    "duration_seconds": 11.1,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "81c3fe17-20db-4359-a40c-4e19d1e28b18",
+    "start_time": "2026-12-05T16:35:59",
+    "end_time": "2026-12-05T16:36:07",
+    "duration_seconds": 8.073,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "e2f6f083-6992-4e96-b528-d5808940dd06",
+    "start_time": "2026-12-05T16:37:53",
+    "end_time": "2026-12-05T16:38:01",
+    "duration_seconds": 8.211,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "333610e2-a740-4548-87b9-4deb5fe7c9ea",
+    "start_time": "2026-12-05T16:39:53",
+    "end_time": "2026-12-05T16:40:00",
+    "duration_seconds": 7.839,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "bcc76797-5d6c-4c53-ad38-b0cce056fa6c",
+    "start_time": "2026-12-05T16:41:52",
+    "end_time": "2026-12-05T16:42:00",
+    "duration_seconds": 7.836,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "2e46b8db-4c96-4c2f-96a4-7c2a4872e0e0",
+    "start_time": "2026-12-05T16:43:53",
+    "end_time": "2026-12-05T16:44:01",
+    "duration_seconds": 7.958,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "135fa6f5-d820-4c62-aa89-356e87bf6921",
+    "start_time": "2026-12-05T16:45:55",
+    "end_time": "2026-12-05T16:46:03",
+    "duration_seconds": 7.981,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "36fc983b-8fb2-449f-88ac-30dc5a4efcfa",
+    "start_time": "2026-12-05T16:47:57",
+    "end_time": "2026-12-05T16:48:05",
+    "duration_seconds": 8.722,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "7de67da4-2cb1-4bb8-9933-051a72e0b7f3",
+    "start_time": "2026-12-05T16:49:52",
+    "end_time": "2026-12-05T16:50:00",
+    "duration_seconds": 7.618,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "cd96bb8c-f9e0-4a39-a652-fc8c54807006",
+    "start_time": "2026-12-05T16:51:57",
+    "end_time": "2026-12-05T16:52:05",
+    "duration_seconds": 8.289,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "a1ba1781-447e-4acf-8cbd-fa06953a013b",
+    "start_time": "2026-12-05T16:54:02",
+    "end_time": "2026-12-05T16:54:09",
+    "duration_seconds": 7.621,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "483d621d-4f46-407a-97b2-c7ac70be3e5b",
+    "start_time": "2026-12-05T16:55:56",
+    "end_time": "2026-12-05T16:56:05",
+    "duration_seconds": 8.314,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "e21fd636-3ab9-474a-a1e0-761cddff8b17",
+    "start_time": "2026-12-05T16:57:52",
+    "end_time": "2026-12-05T16:58:00",
+    "duration_seconds": 8.449,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "5bcdb5a6-01bc-47c7-b399-ccddefeb678d",
+    "start_time": "2026-12-05T16:59:53",
+    "end_time": "2026-12-05T17:00:00",
+    "duration_seconds": 7.78,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "e264aac2-4c29-4e5a-9094-2d574d243d77",
+    "start_time": "2026-12-05T17:01:55",
+    "end_time": "2026-12-05T17:02:03",
+    "duration_seconds": 7.767,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "d50ecde9-02a6-4317-894a-db9303d8e858",
+    "start_time": "2026-12-05T17:04:10",
+    "end_time": "2026-12-05T17:04:21",
+    "duration_seconds": 10.986,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "cc4f7c89-28fb-4fd2-bc8c-78b62e3d769c",
+    "start_time": "2026-12-05T17:05:54",
+    "end_time": "2026-12-05T17:06:01",
+    "duration_seconds": 7.514,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "6fdb2784-4ea8-4c7c-8f86-b19bcae6e787",
+    "start_time": "2026-12-05T17:07:55",
+    "end_time": "2026-12-05T17:08:03",
+    "duration_seconds": 8.031,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "ba294f2d-bbe9-4bfb-8179-9c4dcf70dcbb",
+    "start_time": "2026-12-05T17:09:58",
+    "end_time": "2026-12-05T17:10:05",
+    "duration_seconds": 7.618,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0739173b-e0d3-4adf-af0c-4a512c79effe",
+    "start_time": "2026-12-05T17:11:58",
+    "end_time": "2026-12-05T17:12:06",
+    "duration_seconds": 8.558,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "2771a68e-442f-4190-9599-0b8c54c3ec82",
+    "start_time": "2026-12-05T17:13:52",
+    "end_time": "2026-12-05T17:14:00",
+    "duration_seconds": 8.101,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "ad8178ff-f841-42c4-b835-c3e203eb66c3",
+    "start_time": "2026-12-05T17:15:53",
+    "end_time": "2026-12-05T17:16:00",
+    "duration_seconds": 7.333,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "26c74e6a-c190-41ab-ab50-5883f5641623",
+    "start_time": "2026-12-05T17:17:55",
+    "end_time": "2026-12-05T17:18:03",
+    "duration_seconds": 7.962,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b6e2eef4-43e0-460a-9a0f-fe0ff96e7830",
+    "start_time": "2026-12-05T17:20:08",
+    "end_time": "2026-12-05T17:20:19",
+    "duration_seconds": 10.254,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "613ec701-4fe1-406f-a0a5-6f63a74c50f7",
+    "start_time": "2026-12-05T17:22:00",
+    "end_time": "2026-12-05T17:22:10",
+    "duration_seconds": 9.482,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "01468402-32f8-4586-be60-e2ffe60953ac",
+    "start_time": "2026-12-05T17:23:53",
+    "end_time": "2026-12-05T17:24:00",
+    "duration_seconds": 7.732,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "1f021633-fdf9-47a4-ba5d-01f5f4280d20",
+    "start_time": "2026-12-05T17:25:56",
+    "end_time": "2026-12-05T17:26:03",
+    "duration_seconds": 7.475,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "f76348f0-eed5-4395-ab45-deddeca542bf",
+    "start_time": "2026-12-05T17:27:52",
+    "end_time": "2026-12-05T17:28:00",
+    "duration_seconds": 7.569,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "70353847-3bc9-4478-9b0f-dd60c6afecf8",
+    "start_time": "2026-12-05T17:29:52",
+    "end_time": "2026-12-05T17:30:00",
+    "duration_seconds": 8.287,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "8f098cea-dcca-4fea-9511-846a9cfc3726",
+    "start_time": "2026-12-05T17:31:56",
+    "end_time": "2026-12-05T17:32:04",
+    "duration_seconds": 7.44,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "3a4142c8-57b5-439e-8d9c-f3a5d1d205b0",
+    "start_time": "2026-12-05T17:33:52",
+    "end_time": "2026-12-05T17:34:00",
+    "duration_seconds": 8.039,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9289814f-9f53-4efa-9f69-82a751934064",
+    "start_time": "2026-12-05T17:35:56",
+    "end_time": "2026-12-05T17:36:04",
+    "duration_seconds": 7.889,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "5d04cf43-5f09-416c-b70f-61b1d5139794",
+    "start_time": "2026-12-05T17:37:57",
+    "end_time": "2026-12-05T17:38:05",
+    "duration_seconds": 7.966,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9769d0fa-56b9-4369-b254-b9e89364a4dc",
+    "start_time": "2026-12-05T17:39:58",
+    "end_time": "2026-12-05T17:40:05",
+    "duration_seconds": 7.694,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "700a3e47-e0e0-45a7-b5b0-2219cab2eb3c",
+    "start_time": "2026-12-05T17:41:53",
+    "end_time": "2026-12-05T17:42:01",
+    "duration_seconds": 7.397,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "33565c94-5888-4b05-a291-2d30c9ec28e2",
+    "start_time": "2026-12-05T17:43:58",
+    "end_time": "2026-12-05T17:44:06",
+    "duration_seconds": 8.224,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b71f4fdf-0d51-4246-b998-4f23e722a3bc",
+    "start_time": "2026-12-05T17:45:52",
+    "end_time": "2026-12-05T17:46:00",
+    "duration_seconds": 8.492,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "6992a6d0-a94b-40ef-9b8f-1f3330a0d56c",
+    "start_time": "2026-12-05T17:47:52",
+    "end_time": "2026-12-05T17:48:00",
+    "duration_seconds": 8.062,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0b08b1b5-2490-479a-98f2-6d9b718f6d94",
+    "start_time": "2026-12-05T17:49:54",
+    "end_time": "2026-12-05T17:50:03",
+    "duration_seconds": 8.451,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "8f898ebd-96ae-4bbb-bc4d-392cba62c99c",
+    "start_time": "2026-12-05T17:51:54",
+    "end_time": "2026-12-05T17:52:03",
+    "duration_seconds": 9.256,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "82ca7c6c-043a-4e16-9cc4-477bab6031ab",
+    "start_time": "2026-12-05T17:53:52",
+    "end_time": "2026-12-05T17:53:59",
+    "duration_seconds": 6.997,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "cfa3bf89-ba47-4e6f-ae46-e230a7f394eb",
+    "start_time": "2026-12-05T17:56:03",
+    "end_time": "2026-12-05T17:56:19",
+    "duration_seconds": 16.195,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "5bb17ebd-33fb-4d05-be16-6483d63795fc",
+    "start_time": "2026-12-05T17:58:01",
+    "end_time": "2026-12-05T17:58:20",
+    "duration_seconds": 19.929,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "98a89017-865d-4443-82de-5df06454cdaf",
+    "start_time": "2026-12-05T17:59:56",
+    "end_time": "2026-12-05T18:00:14",
+    "duration_seconds": 18.425,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "967cd240-dfa1-438b-a307-67ba49e15ed7",
+    "start_time": "2026-12-05T18:02:02",
+    "end_time": "2026-12-05T18:02:21",
+    "duration_seconds": 19.454,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "498b356d-f021-40e3-9fe6-6b218e94e898",
+    "start_time": "2026-12-05T18:03:57",
+    "end_time": "2026-12-05T18:04:14",
+    "duration_seconds": 16.972,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0948ab4e-13ed-4e08-a330-02ff6c41af5b",
+    "start_time": "2026-12-05T18:06:01",
+    "end_time": "2026-12-05T18:06:08",
+    "duration_seconds": 7.026,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "ec77f5d0-b13b-40b6-bb73-40d1545f3332",
+    "start_time": "2026-12-05T18:07:57",
+    "end_time": "2026-12-05T18:08:06",
+    "duration_seconds": 8.987,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "f68b2bd4-0790-46eb-ab0f-5bfc33e27bcc",
+    "start_time": "2026-12-05T18:09:55",
+    "end_time": "2026-12-05T18:10:12",
+    "duration_seconds": 17.203,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "007c5716-bbcb-4bdf-a47b-45785d360a06",
+    "start_time": "2026-12-05T18:11:52",
+    "end_time": "2026-12-05T18:11:59",
+    "duration_seconds": 7.005,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "c812c72f-cf52-4432-87de-485b5fbd1902",
+    "start_time": "2026-12-05T18:13:38",
+    "end_time": "2026-12-05T18:13:49",
+    "duration_seconds": 11.221,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "785e0f35-a3dc-4835-9a1b-3cc757b9c052",
+    "start_time": "2026-12-05T18:13:59",
+    "end_time": "2026-12-05T18:14:11",
+    "duration_seconds": 11.535,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "5399397f-f71b-479d-9bf2-2a1ad037890a",
+    "start_time": "2026-12-05T18:15:55",
+    "end_time": "2026-12-05T18:16:14",
+    "duration_seconds": 18.701,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "44150447-9ba9-4c57-ba11-d03bcd10f8f7",
+    "start_time": "2026-12-05T18:17:53",
+    "end_time": "2026-12-05T18:18:00",
+    "duration_seconds": 7.365,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "e229b5b0-c525-463a-b9b2-0e1115cf7f53",
+    "start_time": "2026-12-05T18:19:58",
+    "end_time": "2026-12-05T18:20:05",
+    "duration_seconds": 7.174,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9fb2b422-e33e-4c23-937b-1f1361438d95",
+    "start_time": "2026-12-05T18:21:52",
+    "end_time": "2026-12-05T18:22:00",
+    "duration_seconds": 7.535,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "fed225ad-f437-4a0b-8ece-d956dd713acf",
+    "start_time": "2026-12-05T18:22:34",
+    "end_time": "2026-12-05T18:22:45",
+    "duration_seconds": 10.905,
+    "status": "FAILED",
+    "records_processed": 0,
+    "error": "Raw dataset not found at: C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\data\\raw\\ai4i2020.csv"
+  },
+  {
+    "run_id": "4b4b2d28-c15e-4bd9-bc17-a0f43e028a02",
+    "start_time": "2026-12-05T18:24:00",
+    "end_time": "2026-12-05T18:24:11",
+    "duration_seconds": 10.633,
+    "status": "FAILED",
+    "records_processed": 0,
+    "error": "Raw dataset not found at: C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\data\\raw\\ai4i2020.csv"
+  },
+  {
+    "run_id": "3a7e9cba-1582-4e8a-bb76-7df7373a08d8",
+    "start_time": "2026-12-05T18:25:55",
+    "end_time": "2026-12-05T18:26:05",
+    "duration_seconds": 10.271,
+    "status": "FAILED",
+    "records_processed": 0,
+    "error": "Raw dataset not found at: C:\\Users\\kak4bmh\\Documents\\GitHub\\Sem-3\\API\\AS-1\\data\\raw\\ai4i2020.csv"
+  },
+  {
+    "run_id": "5716ee4f-0120-4e58-830b-b88316bc8783",
+    "start_time": "2026-12-05T18:27:55",
+    "end_time": "2026-12-05T18:28:03",
+    "duration_seconds": 7.18,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b4d14e45-8356-4b5c-a877-2dc8ab487c5b",
+    "start_time": "2026-12-05T18:29:53",
+    "end_time": "2026-12-05T18:30:00",
+    "duration_seconds": 7.08,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b1d8619d-acf0-4df2-807a-80eef16127ed",
+    "start_time": "2026-12-05T18:32:01",
+    "end_time": "2026-12-05T18:32:13",
+    "duration_seconds": 11.709,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "2375dc3c-da93-4e81-87ac-540a1af337be",
+    "start_time": "2026-12-05T18:33:56",
+    "end_time": "2026-12-05T18:34:07",
+    "duration_seconds": 10.921,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "3db242c0-bb24-4dc8-80cb-b487cacb413d",
+    "start_time": "2026-12-05T18:36:10",
+    "end_time": "2026-12-05T18:36:23",
+    "duration_seconds": 13.529,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "8a010887-6536-4115-aa3f-bba56acc0e7b",
+    "start_time": "2026-12-05T18:37:52",
+    "end_time": "2026-12-05T18:38:01",
+    "duration_seconds": 9.189,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "1d5cca33-6ba2-4d9f-9f6e-0af62f25baea",
+    "start_time": "2026-12-05T18:40:01",
+    "end_time": "2026-12-05T18:40:11",
+    "duration_seconds": 9.793,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "7d71bc4d-7912-4102-ba66-7e2a100a6012",
+    "start_time": "2026-12-05T18:41:58",
+    "end_time": "2026-12-05T18:42:08",
+    "duration_seconds": 10.183,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "ba469956-aa96-4c19-909b-c10ccef97916",
+    "start_time": "2026-12-05T18:43:56",
+    "end_time": "2026-12-05T18:44:07",
+    "duration_seconds": 11.734,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0d6b469f-cb01-4b1c-86a2-66f7e98279f0",
+    "start_time": "2026-12-05T18:46:02",
+    "end_time": "2026-12-05T18:46:15",
+    "duration_seconds": 12.445,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "8dfa928f-19e5-44c6-a05b-e88adf063d9c",
+    "start_time": "2026-12-05T18:47:56",
+    "end_time": "2026-12-05T18:48:06",
+    "duration_seconds": 9.191,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "6db70697-5449-432e-8290-b11b3de650b8",
+    "start_time": "2026-12-05T18:49:53",
+    "end_time": "2026-12-05T18:50:03",
+    "duration_seconds": 10.215,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "45a4b379-0e78-45c9-913b-a32458d5613a",
+    "start_time": "2026-12-05T18:51:54",
+    "end_time": "2026-12-05T18:52:03",
+    "duration_seconds": 9.263,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "8d4daa4b-0d2e-423c-b1ca-fcecb162a740",
+    "start_time": "2026-12-05T18:53:56",
+    "end_time": "2026-12-05T18:54:06",
+    "duration_seconds": 9.662,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "faa2a021-854d-49d0-b485-395489459709",
+    "start_time": "2026-12-05T18:55:54",
+    "end_time": "2026-12-05T18:56:03",
+    "duration_seconds": 9.618,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "7555bd8e-0d2e-4397-bf79-cb02f4a65b81",
+    "start_time": "2026-12-05T18:57:59",
+    "end_time": "2026-12-05T18:58:07",
+    "duration_seconds": 8.826,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "082c5743-334c-4174-b7a3-ef695b8df750",
+    "start_time": "2026-12-05T18:59:57",
+    "end_time": "2026-12-05T19:00:07",
+    "duration_seconds": 9.364,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b6110ae0-3074-4fbd-ae5c-a04144e6ad6e",
+    "start_time": "2026-12-05T19:01:58",
+    "end_time": "2026-12-05T19:02:07",
+    "duration_seconds": 8.275,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "16a7d877-6c5c-40cb-9d21-d85e4df94d86",
+    "start_time": "2026-12-05T19:03:53",
+    "end_time": "2026-12-05T19:04:02",
+    "duration_seconds": 8.557,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "cb37b339-b285-49b1-a148-57843d278377",
+    "start_time": "2026-12-05T19:05:59",
+    "end_time": "2026-12-05T19:06:10",
+    "duration_seconds": 10.792,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "d90b0449-3271-4af4-9487-005463e5c418",
+    "start_time": "2026-12-05T19:07:59",
+    "end_time": "2026-12-05T19:08:09",
+    "duration_seconds": 10.833,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "e1b8d31f-de4f-443a-8c13-135c0530b8e3",
+    "start_time": "2026-12-05T19:09:52",
+    "end_time": "2026-12-05T19:10:03",
+    "duration_seconds": 11.41,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "25777f90-f1d2-4b33-b63b-e733ad56d97d",
+    "start_time": "2026-12-05T19:11:54",
+    "end_time": "2026-12-05T19:12:05",
+    "duration_seconds": 10.828,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "722f0bc7-eb1f-4739-b5d4-2d1d28aefcd2",
+    "start_time": "2026-12-05T19:13:53",
+    "end_time": "2026-12-05T19:14:00",
+    "duration_seconds": 6.967,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "bd7b395a-a6f8-46e6-9983-82661bdea6da",
+    "start_time": "2026-12-09T18:28:31",
+    "end_time": "2026-12-09T18:28:43",
+    "duration_seconds": 11.15,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "7edb3f0b-c264-45b8-8cb5-322bf610dcb1",
+    "start_time": "2026-12-09T18:29:50",
+    "end_time": "2026-12-09T18:30:07",
+    "duration_seconds": 16.797,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "cde5f155-4c39-4f5d-93ae-df533186fd84",
+    "start_time": "2026-12-09T18:30:02",
+    "end_time": "2026-12-09T18:30:22",
+    "duration_seconds": 19.981,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "99dffc2e-a6a1-456c-a693-3bea9596fb61",
+    "start_time": "2026-12-09T18:30:14",
+    "end_time": "2026-12-09T18:30:32",
+    "duration_seconds": 18.518,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0f4ac98f-5233-41c5-bcb9-9a4266a120ac",
+    "start_time": "2026-12-09T18:30:27",
+    "end_time": "2026-12-09T18:30:42",
+    "duration_seconds": 15.288,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b70e94b1-8c32-4760-a80d-fb3bdc3c4274",
+    "start_time": "2026-12-09T18:30:38",
+    "end_time": "2026-12-09T18:30:54",
+    "duration_seconds": 15.945,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "6f7e8ac5-1089-4917-98e3-12746ed7a878",
+    "start_time": "2026-12-09T18:30:50",
+    "end_time": "2026-12-09T18:31:03",
+    "duration_seconds": 12.718,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "35c1e1cb-d012-4b30-b1f8-33bcbbd3bf62",
+    "start_time": "2026-12-09T18:31:01",
+    "end_time": "2026-12-09T18:31:15",
+    "duration_seconds": 14.726,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "587e4f9e-59ca-480c-8231-620d6de6919e",
+    "start_time": "2026-12-09T18:31:11",
+    "end_time": "2026-12-09T18:31:28",
+    "duration_seconds": 16.528,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "5a361ae4-e183-44b0-b1ff-dd4cb0870cb1",
+    "start_time": "2026-12-09T18:31:24",
+    "end_time": "2026-12-09T18:31:41",
+    "duration_seconds": 17.406,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "aec4de31-e8ec-4edd-bd59-53fb61606871",
+    "start_time": "2026-12-09T18:31:37",
+    "end_time": "2026-12-09T18:31:52",
+    "duration_seconds": 15.414,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "14b1dddf-51ca-41ab-ae85-94fed69ff484",
+    "start_time": "2026-12-09T18:31:47",
+    "end_time": "2026-12-09T18:32:04",
+    "duration_seconds": 17.221,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b1aa3db0-4e46-4e2d-8142-38eec51fafd4",
+    "start_time": "2026-12-09T18:31:59",
+    "end_time": "2026-12-09T18:32:15",
+    "duration_seconds": 15.65,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9615dda0-8520-49d2-a25e-eb0bcd71f0e6",
+    "start_time": "2026-12-09T18:32:12",
+    "end_time": "2026-12-09T18:32:26",
+    "duration_seconds": 14.069,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "36943c92-446d-4140-a310-63ff00d2909f",
+    "start_time": "2026-12-09T18:32:22",
+    "end_time": "2026-12-09T18:32:40",
+    "duration_seconds": 17.391,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "861a3d8b-1963-4aa9-ba19-af05561117d0",
+    "start_time": "2026-12-09T18:32:35",
+    "end_time": "2026-12-09T18:32:56",
+    "duration_seconds": 20.897,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "eedcb6d3-0d17-4c5d-a58c-5d2d447b5055",
+    "start_time": "2026-12-09T18:32:48",
+    "end_time": "2026-12-09T18:33:07",
+    "duration_seconds": 18.779,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9f14f1e5-57ba-4e28-b75e-d9475664e589",
+    "start_time": "2026-12-09T18:33:01",
+    "end_time": "2026-12-09T18:33:18",
+    "duration_seconds": 17.007,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "30fec8fe-0429-4687-95be-511da7ef0bb3",
+    "start_time": "2026-12-09T18:33:13",
+    "end_time": "2026-12-09T18:33:28",
+    "duration_seconds": 14.554,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "d279ff79-2358-4ef4-a9e0-c969bafd5771",
+    "start_time": "2026-12-09T18:33:25",
+    "end_time": "2026-12-09T18:33:41",
+    "duration_seconds": 16.324,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b84b72d7-aa53-4b2a-b429-a0c5657608f6",
+    "start_time": "2026-12-09T18:33:37",
+    "end_time": "2026-12-09T18:33:53",
+    "duration_seconds": 15.632,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "7fef8671-4b72-43c3-aab3-9d4c89c05113",
+    "start_time": "2026-12-09T18:33:49",
+    "end_time": "2026-12-09T18:34:09",
+    "duration_seconds": 19.992,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "c63c74d8-e2f8-4b0e-a8f0-6c7f3793dfbc",
+    "start_time": "2026-12-09T18:34:04",
+    "end_time": "2026-12-09T18:34:26",
+    "duration_seconds": 21.735,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "bf6c4920-d1f9-4ca2-b306-98045ae9f86f",
+    "start_time": "2026-12-09T18:34:17",
+    "end_time": "2026-12-09T18:34:42",
+    "duration_seconds": 25.105,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "3c5132a3-b563-478a-932c-94a9f38bf9b8",
+    "start_time": "2026-12-09T18:34:34",
+    "end_time": "2026-12-09T18:34:58",
+    "duration_seconds": 24.309,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "0f564bf3-9efc-451d-8356-561313683cf0",
+    "start_time": "2026-12-09T18:34:49",
+    "end_time": "2026-12-09T18:35:13",
+    "duration_seconds": 24.319,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "87a04326-2909-45f0-957a-64809704cb32",
+    "start_time": "2026-12-09T18:35:05",
+    "end_time": "2026-12-09T18:35:23",
+    "duration_seconds": 18.763,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "7bbcd87b-468b-4622-941c-5de51bea981d",
+    "start_time": "2026-12-09T18:35:18",
+    "end_time": "2026-12-09T18:35:32",
+    "duration_seconds": 13.881,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "00aba992-bdf5-425c-94e0-2869a945576e",
+    "start_time": "2026-12-09T18:35:28",
+    "end_time": "2026-12-09T18:35:44",
+    "duration_seconds": 15.814,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "6c7edd40-ebd0-42a1-8b15-acc6c75d8ce7",
+    "start_time": "2026-12-09T18:35:40",
+    "end_time": "2026-12-09T18:35:59",
+    "duration_seconds": 19.081,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "f6d2f352-d0cb-46b3-92dc-d69019f0f802",
+    "start_time": "2026-12-09T18:35:53",
+    "end_time": "2026-12-09T18:36:15",
+    "duration_seconds": 21.399,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "03dda91d-5514-48d7-bbe0-2afa7f8eed42",
+    "start_time": "2026-12-09T18:36:08",
+    "end_time": "2026-12-09T18:36:25",
+    "duration_seconds": 16.704,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "2a9d35f4-6849-44e5-8aa1-cae831966aad",
+    "start_time": "2026-12-09T18:36:19",
+    "end_time": "2026-12-09T18:36:35",
+    "duration_seconds": 16.366,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "fc075c32-a825-4ebf-9457-6704254e034e",
+    "start_time": "2026-12-09T18:36:30",
+    "end_time": "2026-12-09T18:36:47",
+    "duration_seconds": 17.531,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "179d0a19-ea65-45f2-9b44-e6448174302b",
+    "start_time": "2026-12-09T18:36:40",
+    "end_time": "2026-12-09T18:36:56",
+    "duration_seconds": 16.78,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "abaf096d-8105-4269-b77b-c5459d535051",
+    "start_time": "2026-12-09T18:36:52",
+    "end_time": "2026-12-09T18:37:04",
+    "duration_seconds": 12.613,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "695f7b6e-67f4-43c6-a22e-6198263b2084",
+    "start_time": "2026-12-09T18:37:44",
+    "end_time": "2026-12-09T18:37:57",
+    "duration_seconds": 13.72,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "1ae8f098-ecac-4244-9683-1519d19c86e9",
+    "start_time": "2026-12-09T18:39:43",
+    "end_time": "2026-12-09T18:39:55",
+    "duration_seconds": 12.563,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b5ffa64d-0eb6-445a-a372-1705d36da255",
+    "start_time": "2026-12-09T18:41:41",
+    "end_time": "2026-12-09T18:41:51",
+    "duration_seconds": 10.388,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "9105f703-ef17-46c3-8ba7-d99514c6c34f",
+    "start_time": "2026-12-09T18:43:43",
+    "end_time": "2026-12-09T18:43:53",
+    "duration_seconds": 10.363,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "158b6a52-0b9d-4689-ac38-614bd320fe57",
+    "start_time": "2026-12-09T18:45:43",
+    "end_time": "2026-12-09T18:45:56",
+    "duration_seconds": 12.91,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "42487eef-0894-4d79-b146-2d831b675bf3",
+    "start_time": "2026-12-09T18:47:46",
+    "end_time": "2026-12-09T18:48:01",
+    "duration_seconds": 14.91,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "6d58a79c-7abb-49a2-8e7f-f63ae665a3ad",
+    "start_time": "2026-12-09T18:49:47",
+    "end_time": "2026-12-09T18:50:00",
+    "duration_seconds": 12.752,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "b5d7cf33-1414-4c78-8a0d-8bd7a35b5162",
+    "start_time": "2026-12-09T18:51:45",
+    "end_time": "2026-12-09T18:51:56",
+    "duration_seconds": 10.494,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  },
+  {
+    "run_id": "504615ca-b9b8-471e-a3dd-28ff4875a3a0",
+    "start_time": "2026-12-09T18:53:43",
+    "end_time": "2026-12-09T18:54:00",
+    "duration_seconds": 16.737,
+    "status": "SUCCESS",
+    "records_processed": 10000,
+    "error": null
+  }
+]

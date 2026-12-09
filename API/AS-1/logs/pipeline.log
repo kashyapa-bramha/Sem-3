@@ -26054,3 +26054,493 @@ max     10000.00000        NaN    NaN           304.500000               313.800
 2026-12-09 18:53:59,810 | INFO | src.modeling.train_model | Model evaluation report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\model_evaluation_report.json
 2026-12-09 18:53:59,811 | INFO | src.modeling.train_model | Model training completed successfully | run_id=f9c0cf8a-a207-49ec-947c-ee7fba49b83a | best_model=random_forest
 2026-12-09 18:54:00,177 | INFO | __main__ | === Pipeline run finished | run_id=504615ca-b9b8-471e-a3dd-28ff4875a3a0 | status=SUCCESS | duration=16.737s ===
+2026-12-09 18:55:58,307 | INFO | __main__ | === Pipeline run started | run_id=08b46a50-39af-49fb-bacd-c08de476f4af | start_time=2026-12-09T18:55:58.307847 ===
+2026-12-09 18:55:58,550 | INFO | src.ingestion.ingest_data | Starting data ingestion | run_id=a42f78ed-6061-44cf-aab7-d8352cf63062 | timestamp=2026-12-09T18:55:58
+2026-12-09 18:55:58,563 | INFO | src.ingestion.ingest_data | Row count: 10000
+2026-12-09 18:55:58,563 | INFO | src.ingestion.ingest_data | Column count: 14
+2026-12-09 18:55:58,565 | INFO | src.ingestion.ingest_data | Column names: ['UDI', 'Product ID', 'Type', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:55:58,566 | INFO | src.ingestion.ingest_data | Data types:
+UDI                          int64
+Product ID                     str
+Type                           str
+Air temperature [K]        float64
+Process temperature [K]    float64
+Rotational speed [rpm]       int64
+Torque [Nm]                float64
+Tool wear [min]              int64
+Machine failure              int64
+TWF                          int64
+HDF                          int64
+PWF                          int64
+OSF                          int64
+RNF                          int64
+2026-12-09 18:55:58,569 | INFO | src.ingestion.ingest_data | First five records:
+   UDI Product ID Type  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]  Torque [Nm]  Tool wear [min]  Machine failure  TWF  HDF  PWF  OSF  RNF
+0    1     M14860    M                298.1                    308.6                    1551         42.8                0                0    0    0    0    0    0
+1    2     L47181    L                298.2                    308.7                    1408         46.3                3                0    0    0    0    0    0
+2    3     L47182    L                298.1                    308.5                    1498         49.4                5                0    0    0    0    0    0
+3    4     L47183    L                298.2                    308.6                    1433         39.5                7                0    0    0    0    0    0
+4    5     L47184    L                298.2                    308.7                    1408         40.0                9                0    0    0    0    0    0
+2026-12-09 18:55:58,608 | INFO | src.ingestion.ingest_data | Ingested dataset saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\data\processed\ai4i2020_processed.csv
+2026-12-09 18:55:58,610 | INFO | src.ingestion.ingest_data | Data ingestion completed successfully | run_id=a42f78ed-6061-44cf-aab7-d8352cf63062
+2026-12-09 18:55:58,637 | INFO | src.preprocessing.preprocess | Starting data preprocessing | run_id=2395cd62-9af6-4bdd-ba04-d251024d0d21 | timestamp=2026-12-09T18:55:58
+2026-12-09 18:55:58,666 | INFO | src.preprocessing.preprocess | Descriptive statistics:
+                UDI Product ID   Type  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]   Torque [Nm]  Tool wear [min]  Machine failure           TWF           HDF           PWF           OSF          RNF
+count   10000.00000      10000  10000         10000.000000             10000.000000            10000.000000  10000.000000     10000.000000     10000.000000  10000.000000  10000.000000  10000.000000  10000.000000  10000.00000
+unique          NaN      10000      3                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+top             NaN     M14860      L                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+freq            NaN          1   6000                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+mean     5000.50000        NaN    NaN           300.004930               310.005560             1538.776100     39.986910       107.951000         0.033900      0.004600      0.011500      0.009500      0.009800      0.00190
+std      2886.89568        NaN    NaN             2.000259                 1.483734              179.284096      9.968934        63.654147         0.180981      0.067671      0.106625      0.097009      0.098514      0.04355
+min         1.00000        NaN    NaN           295.300000               305.700000             1168.000000      3.800000         0.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+25%      2500.75000        NaN    NaN           298.300000               308.800000             1423.000000     33.200000        53.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+50%      5000.50000        NaN    NaN           300.100000               310.100000             1503.000000     40.100000       108.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+75%      7500.25000        NaN    NaN           301.500000               311.100000             1612.000000     46.800000       162.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+max     10000.00000        NaN    NaN           304.500000               313.800000             2886.000000     76.600000       253.000000         1.000000      1.000000      1.000000      1.000000      1.000000      1.00000
+2026-12-09 18:55:58,668 | INFO | src.preprocessing.preprocess | Missing value counts: {'UDI': 0, 'Product ID': 0, 'Type': 0, 'Air temperature [K]': 0, 'Process temperature [K]': 0, 'Rotational speed [rpm]': 0, 'Torque [Nm]': 0, 'Tool wear [min]': 0, 'Machine failure': 0, 'TWF': 0, 'HDF': 0, 'PWF': 0, 'OSF': 0, 'RNF': 0}
+2026-12-09 18:55:58,669 | INFO | src.preprocessing.preprocess | Missing value percentages: {'UDI': 0.0, 'Product ID': 0.0, 'Type': 0.0, 'Air temperature [K]': 0.0, 'Process temperature [K]': 0.0, 'Rotational speed [rpm]': 0.0, 'Torque [Nm]': 0.0, 'Tool wear [min]': 0.0, 'Machine failure': 0.0, 'TWF': 0.0, 'HDF': 0.0, 'PWF': 0.0, 'OSF': 0.0, 'RNF': 0.0}
+2026-12-09 18:55:58,670 | INFO | src.preprocessing.preprocess | Numeric columns: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:55:58,671 | INFO | src.preprocessing.preprocess | Categorical columns: ['Product ID', 'Type']
+2026-12-09 18:55:58,672 | INFO | src.preprocessing.preprocess | No missing numeric values detected; skipping imputation.
+2026-12-09 18:55:58,674 | INFO | src.preprocessing.preprocess | No missing categorical values detected; skipping imputation.
+2026-12-09 18:55:58,675 | INFO | src.preprocessing.preprocess | Column data types: {'UDI': 'int64', 'Product ID': 'str', 'Type': 'str', 'Air temperature [K]': 'float64', 'Process temperature [K]': 'float64', 'Rotational speed [rpm]': 'int64', 'Torque [Nm]': 'float64', 'Tool wear [min]': 'int64', 'Machine failure': 'int64', 'TWF': 'int64', 'HDF': 'int64', 'PWF': 'int64', 'OSF': 'int64', 'RNF': 'int64'}
+2026-12-09 18:55:58,681 | INFO | src.preprocessing.preprocess | Duplicate rows detected: 0
+2026-12-09 18:55:58,686 | INFO | src.preprocessing.preprocess | Duplicate rows removed: 0
+2026-12-09 18:55:58,693 | INFO | src.preprocessing.preprocess | Outlier summary (IQR method): {'Air temperature [K]': {'lower_bound': 293.5, 'upper_bound': 306.3, 'outlier_count': 0}, 'Process temperature [K]': {'lower_bound': 305.35, 'upper_bound': 314.55, 'outlier_count': 0}, 'Rotational speed [rpm]': {'lower_bound': 1139.5, 'upper_bound': 1895.5, 'outlier_count': 418}, 'Torque [Nm]': {'lower_bound': 12.8, 'upper_bound': 67.2, 'outlier_count': 69}, 'Tool wear [min]': {'lower_bound': -110.5, 'upper_bound': 325.5, 'outlier_count': 0}}
+2026-12-09 18:55:58,750 | INFO | src.preprocessing.preprocess | Scaled numeric columns with StandardScaler: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+2026-12-09 18:55:58,782 | INFO | src.preprocessing.preprocess | Encoded categorical columns ['Type'] into: ['Type_H', 'Type_L', 'Type_M']
+2026-12-09 18:55:58,879 | INFO | src.preprocessing.preprocess | Preprocessed dataset saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\data\processed\ai4i2020_preprocessed.csv
+2026-12-09 18:55:58,883 | INFO | src.preprocessing.preprocess | Scaler saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\scaler.joblib
+2026-12-09 18:55:58,884 | INFO | src.preprocessing.preprocess | Encoder saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\encoder.joblib
+2026-12-09 18:55:58,899 | INFO | src.preprocessing.preprocess | Preprocessing report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\preprocessing_report.json
+2026-12-09 18:55:58,900 | INFO | src.preprocessing.preprocess | Data preprocessing completed successfully | run_id=2395cd62-9af6-4bdd-ba04-d251024d0d21
+2026-12-09 18:55:58,919 | INFO | src.analysis.eda | Starting exploratory data analysis | run_id=feca4f42-e434-47de-9d11-2f1b8df4d52b | timestamp=2026-12-09T18:55:58
+2026-12-09 18:55:58,949 | INFO | src.analysis.eda | Summary statistics computed for 14 columns
+2026-12-09 18:55:58,951 | INFO | src.analysis.eda | Missing value analysis: {'UDI': {'missing_count': 0, 'missing_percentage': 0.0}, 'Product ID': {'missing_count': 0, 'missing_percentage': 0.0}, 'Type': {'missing_count': 0, 'missing_percentage': 0.0}, 'Air temperature [K]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Process temperature [K]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Rotational speed [rpm]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Torque [Nm]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Tool wear [min]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Machine failure': {'missing_count': 0, 'missing_percentage': 0.0}, 'TWF': {'missing_count': 0, 'missing_percentage': 0.0}, 'HDF': {'missing_count': 0, 'missing_percentage': 0.0}, 'PWF': {'missing_count': 0, 'missing_percentage': 0.0}, 'OSF': {'missing_count': 0, 'missing_percentage': 0.0}, 'RNF': {'missing_count': 0, 'missing_percentage': 0.0}}
+2026-12-09 18:55:58,953 | INFO | src.preprocessing.preprocess | Numeric columns: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:55:58,953 | INFO | src.preprocessing.preprocess | Categorical columns: ['Product ID', 'Type']
+2026-12-09 18:55:58,967 | INFO | src.analysis.eda | Numeric feature analysis completed for: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:55:58,987 | INFO | src.analysis.eda | Categorical feature analysis completed for: ['Product ID', 'Type']
+2026-12-09 18:55:58,991 | INFO | src.analysis.eda | Correlation matrix computed for: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:55:59,004 | INFO | src.analysis.eda | Categorical-numeric relationships computed for: ['Type']
+2026-12-09 18:55:59,008 | INFO | src.analysis.eda | Binning applied to: ['Tool wear [min]', 'Torque [Nm]']
+2026-12-09 18:55:59,011 | INFO | src.analysis.eda | Encoding applied to: ['Type']
+2026-12-09 18:55:59,758 | INFO | src.analysis.eda | Feature importance scores: {'Torque [Nm]': 0.318751914705441, 'Rotational speed [rpm]': 0.22377417694978974, 'Tool wear [min]': 0.16105055295842474, 'Air temperature [K]': 0.13992205177300435, 'Process temperature [K]': 0.13234125956643805, 'Type_encoded': 0.024160044046902127}
+2026-12-09 18:55:59,768 | INFO | src.analysis.eda | Univariate analysis completed for 13 columns
+2026-12-09 18:55:59,787 | INFO | src.analysis.eda | Bivariate analysis summary: {'correlation_with_target': {'Air temperature [K]': 0.0826, 'Process temperature [K]': 0.0359, 'Rotational speed [rpm]': -0.0442, 'Torque [Nm]': 0.1913, 'Tool wear [min]': 0.1054, 'Machine failure': 1.0, 'TWF': 0.3629, 'HDF': 0.5758, 'PWF': 0.5228, 'OSF': 0.5311, 'RNF': 0.0045}, 'torque_vs_rotational_speed_corr': -0.875, 'air_vs_process_temperature_corr': 0.8761, 'tool_wear_mean_by_failure': {0: 106.6937, 1: 143.7817}}
+2026-12-09 18:56:04,289 | INFO | src.analysis.eda | Saved numeric feature histograms to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\numeric_feature_histograms.png
+2026-12-09 18:56:05,328 | INFO | src.analysis.eda | Saved numeric feature boxplots to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\boxplots_numeric_features.png
+2026-12-09 18:56:05,730 | INFO | src.analysis.eda | Saved correlation heatmap to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\correlation_heatmap.png
+2026-12-09 18:56:05,999 | INFO | src.analysis.eda | Saved failure distribution chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_distribution.png
+2026-12-09 18:56:06,131 | INFO | src.analysis.eda | Saved failure distribution by type chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_distribution_by_type.png
+2026-12-09 18:56:06,262 | INFO | src.analysis.eda | Saved failure-by-operational-parameter chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_by_operational_parameter.png
+2026-12-09 18:56:06,760 | INFO | src.analysis.eda | Saved torque vs rotational speed chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\torque_vs_rotational_speed.html
+2026-12-09 18:56:07,172 | INFO | src.analysis.eda | Saved temperature analysis chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\temperature_analysis.png
+2026-12-09 18:56:07,357 | INFO | src.analysis.eda | Saved tool wear vs failure chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\tool_wear_vs_failure.png
+2026-12-09 18:56:07,525 | INFO | src.analysis.eda | Saved feature importance chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\feature_importance.png
+2026-12-09 18:56:07,547 | INFO | src.analysis.eda | EDA report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\eda_report.json
+2026-12-09 18:56:07,550 | INFO | src.analysis.eda | Exploratory data analysis completed successfully | run_id=feca4f42-e434-47de-9d11-2f1b8df4d52b
+2026-12-09 18:56:07,782 | INFO | src.modeling.train_model | Starting model training | run_id=7ec5a053-3aad-410c-9fca-46b8aaab3113 | timestamp=2026-12-09T18:56:07
+2026-12-09 18:56:07,788 | INFO | src.modeling.train_model | Selected 8 features for modeling: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Type_H', 'Type_L', 'Type_M']
+2026-12-09 18:56:07,791 | INFO | src.modeling.train_model | Target class distribution (class imbalance check): {0: 0.9661, 1: 0.0339}
+2026-12-09 18:56:07,800 | INFO | src.modeling.train_model | Train/test split -> train: 8000 rows (3.39% failures), test: 2000 rows (3.40% failures)
+2026-12-09 18:56:07,810 | INFO | src.modeling.train_model | Scaled continuous features (fit on training data only): ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+2026-12-09 18:56:07,829 | INFO | src.modeling.train_model | Logistic Regression model trained.
+2026-12-09 18:56:08,532 | INFO | src.modeling.train_model | Random Forest model trained.
+2026-12-09 18:56:08,547 | INFO | src.modeling.train_model | Evaluation metrics for Logistic Regression: {'accuracy': 0.8245, 'precision': 0.1418, 'recall': 0.8235, 'f1_score': 0.2419, 'confusion_matrix': [[1593, 339], [12, 56]]}
+2026-12-09 18:56:08,629 | INFO | src.modeling.train_model | Evaluation metrics for Random Forest: {'accuracy': 0.9795, 'precision': 0.7213, 'recall': 0.6471, 'f1_score': 0.6822, 'confusion_matrix': [[1915, 17], [24, 44]]}
+2026-12-09 18:56:08,630 | INFO | src.modeling.train_model | Model comparison complete. Best model (by F1 score): random_forest
+2026-12-09 18:56:08,687 | INFO | src.modeling.train_model | Random Forest feature importance: {'Rotational speed [rpm]': 0.30436435885983676, 'Torque [Nm]': 0.2996231164688552, 'Tool wear [min]': 0.2101899882124055, 'Air temperature [K]': 0.09812063975912709, 'Process temperature [K]': 0.06929165887121622, 'Type_L': 0.008714196951840392, 'Type_M': 0.006448933192999213, 'Type_H': 0.0032471076837197405}
+2026-12-09 18:56:08,743 | INFO | src.modeling.train_model | Logistic Regression model saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\logistic_regression_model.joblib
+2026-12-09 18:56:08,745 | INFO | src.modeling.train_model | Random Forest model saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\random_forest_model.joblib
+2026-12-09 18:56:08,855 | INFO | src.modeling.train_model | Saved Random Forest feature importance chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\rf_feature_importance.png
+2026-12-09 18:56:08,968 | INFO | src.modeling.train_model | Saved model comparison chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\model_comparison.png
+2026-12-09 18:56:08,969 | INFO | src.modeling.train_model | Model evaluation report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\model_evaluation_report.json
+2026-12-09 18:56:08,970 | INFO | src.modeling.train_model | Model training completed successfully | run_id=7ec5a053-3aad-410c-9fca-46b8aaab3113 | best_model=random_forest
+2026-12-09 18:56:09,147 | INFO | __main__ | === Pipeline run finished | run_id=08b46a50-39af-49fb-bacd-c08de476f4af | status=SUCCESS | duration=10.823s ===
+2026-12-09 18:57:41,286 | INFO | __main__ | === Pipeline run started | run_id=ade4d80e-6a9c-411c-a94d-01e03920ab88 | start_time=2026-12-09T18:57:41.286073 ===
+2026-12-09 18:57:41,677 | INFO | src.ingestion.ingest_data | Starting data ingestion | run_id=fb8ea47b-cc41-4561-bc77-6e31048f964f | timestamp=2026-12-09T18:57:41
+2026-12-09 18:57:41,691 | INFO | src.ingestion.ingest_data | Row count: 10000
+2026-12-09 18:57:41,692 | INFO | src.ingestion.ingest_data | Column count: 14
+2026-12-09 18:57:41,693 | INFO | src.ingestion.ingest_data | Column names: ['UDI', 'Product ID', 'Type', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:57:41,695 | INFO | src.ingestion.ingest_data | Data types:
+UDI                          int64
+Product ID                     str
+Type                           str
+Air temperature [K]        float64
+Process temperature [K]    float64
+Rotational speed [rpm]       int64
+Torque [Nm]                float64
+Tool wear [min]              int64
+Machine failure              int64
+TWF                          int64
+HDF                          int64
+PWF                          int64
+OSF                          int64
+RNF                          int64
+2026-12-09 18:57:41,703 | INFO | src.ingestion.ingest_data | First five records:
+   UDI Product ID Type  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]  Torque [Nm]  Tool wear [min]  Machine failure  TWF  HDF  PWF  OSF  RNF
+0    1     M14860    M                298.1                    308.6                    1551         42.8                0                0    0    0    0    0    0
+1    2     L47181    L                298.2                    308.7                    1408         46.3                3                0    0    0    0    0    0
+2    3     L47182    L                298.1                    308.5                    1498         49.4                5                0    0    0    0    0    0
+3    4     L47183    L                298.2                    308.6                    1433         39.5                7                0    0    0    0    0    0
+4    5     L47184    L                298.2                    308.7                    1408         40.0                9                0    0    0    0    0    0
+2026-12-09 18:57:41,753 | INFO | src.ingestion.ingest_data | Ingested dataset saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\data\processed\ai4i2020_processed.csv
+2026-12-09 18:57:41,756 | INFO | src.ingestion.ingest_data | Data ingestion completed successfully | run_id=fb8ea47b-cc41-4561-bc77-6e31048f964f
+2026-12-09 18:57:41,807 | INFO | src.preprocessing.preprocess | Starting data preprocessing | run_id=a987cb40-89f1-4454-b166-e10858d423ea | timestamp=2026-12-09T18:57:41
+2026-12-09 18:57:41,843 | INFO | src.preprocessing.preprocess | Descriptive statistics:
+                UDI Product ID   Type  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]   Torque [Nm]  Tool wear [min]  Machine failure           TWF           HDF           PWF           OSF          RNF
+count   10000.00000      10000  10000         10000.000000             10000.000000            10000.000000  10000.000000     10000.000000     10000.000000  10000.000000  10000.000000  10000.000000  10000.000000  10000.00000
+unique          NaN      10000      3                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+top             NaN     M14860      L                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+freq            NaN          1   6000                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+mean     5000.50000        NaN    NaN           300.004930               310.005560             1538.776100     39.986910       107.951000         0.033900      0.004600      0.011500      0.009500      0.009800      0.00190
+std      2886.89568        NaN    NaN             2.000259                 1.483734              179.284096      9.968934        63.654147         0.180981      0.067671      0.106625      0.097009      0.098514      0.04355
+min         1.00000        NaN    NaN           295.300000               305.700000             1168.000000      3.800000         0.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+25%      2500.75000        NaN    NaN           298.300000               308.800000             1423.000000     33.200000        53.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+50%      5000.50000        NaN    NaN           300.100000               310.100000             1503.000000     40.100000       108.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+75%      7500.25000        NaN    NaN           301.500000               311.100000             1612.000000     46.800000       162.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+max     10000.00000        NaN    NaN           304.500000               313.800000             2886.000000     76.600000       253.000000         1.000000      1.000000      1.000000      1.000000      1.000000      1.00000
+2026-12-09 18:57:41,847 | INFO | src.preprocessing.preprocess | Missing value counts: {'UDI': 0, 'Product ID': 0, 'Type': 0, 'Air temperature [K]': 0, 'Process temperature [K]': 0, 'Rotational speed [rpm]': 0, 'Torque [Nm]': 0, 'Tool wear [min]': 0, 'Machine failure': 0, 'TWF': 0, 'HDF': 0, 'PWF': 0, 'OSF': 0, 'RNF': 0}
+2026-12-09 18:57:41,848 | INFO | src.preprocessing.preprocess | Missing value percentages: {'UDI': 0.0, 'Product ID': 0.0, 'Type': 0.0, 'Air temperature [K]': 0.0, 'Process temperature [K]': 0.0, 'Rotational speed [rpm]': 0.0, 'Torque [Nm]': 0.0, 'Tool wear [min]': 0.0, 'Machine failure': 0.0, 'TWF': 0.0, 'HDF': 0.0, 'PWF': 0.0, 'OSF': 0.0, 'RNF': 0.0}
+2026-12-09 18:57:41,851 | INFO | src.preprocessing.preprocess | Numeric columns: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:57:41,852 | INFO | src.preprocessing.preprocess | Categorical columns: ['Product ID', 'Type']
+2026-12-09 18:57:41,854 | INFO | src.preprocessing.preprocess | No missing numeric values detected; skipping imputation.
+2026-12-09 18:57:41,855 | INFO | src.preprocessing.preprocess | No missing categorical values detected; skipping imputation.
+2026-12-09 18:57:41,857 | INFO | src.preprocessing.preprocess | Column data types: {'UDI': 'int64', 'Product ID': 'str', 'Type': 'str', 'Air temperature [K]': 'float64', 'Process temperature [K]': 'float64', 'Rotational speed [rpm]': 'int64', 'Torque [Nm]': 'float64', 'Tool wear [min]': 'int64', 'Machine failure': 'int64', 'TWF': 'int64', 'HDF': 'int64', 'PWF': 'int64', 'OSF': 'int64', 'RNF': 'int64'}
+2026-12-09 18:57:41,863 | INFO | src.preprocessing.preprocess | Duplicate rows detected: 0
+2026-12-09 18:57:41,871 | INFO | src.preprocessing.preprocess | Duplicate rows removed: 0
+2026-12-09 18:57:41,881 | INFO | src.preprocessing.preprocess | Outlier summary (IQR method): {'Air temperature [K]': {'lower_bound': 293.5, 'upper_bound': 306.3, 'outlier_count': 0}, 'Process temperature [K]': {'lower_bound': 305.35, 'upper_bound': 314.55, 'outlier_count': 0}, 'Rotational speed [rpm]': {'lower_bound': 1139.5, 'upper_bound': 1895.5, 'outlier_count': 418}, 'Torque [Nm]': {'lower_bound': 12.8, 'upper_bound': 67.2, 'outlier_count': 69}, 'Tool wear [min]': {'lower_bound': -110.5, 'upper_bound': 325.5, 'outlier_count': 0}}
+2026-12-09 18:57:41,925 | INFO | src.preprocessing.preprocess | Scaled numeric columns with StandardScaler: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+2026-12-09 18:57:41,950 | INFO | src.preprocessing.preprocess | Encoded categorical columns ['Type'] into: ['Type_H', 'Type_L', 'Type_M']
+2026-12-09 18:57:42,048 | INFO | src.preprocessing.preprocess | Preprocessed dataset saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\data\processed\ai4i2020_preprocessed.csv
+2026-12-09 18:57:42,053 | INFO | src.preprocessing.preprocess | Scaler saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\scaler.joblib
+2026-12-09 18:57:42,055 | INFO | src.preprocessing.preprocess | Encoder saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\encoder.joblib
+2026-12-09 18:57:42,059 | INFO | src.preprocessing.preprocess | Preprocessing report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\preprocessing_report.json
+2026-12-09 18:57:42,061 | INFO | src.preprocessing.preprocess | Data preprocessing completed successfully | run_id=a987cb40-89f1-4454-b166-e10858d423ea
+2026-12-09 18:57:42,079 | INFO | src.analysis.eda | Starting exploratory data analysis | run_id=89b6f2ed-b7bf-4bbe-87a2-148b35698d28 | timestamp=2026-12-09T18:57:42
+2026-12-09 18:57:42,176 | INFO | src.analysis.eda | Summary statistics computed for 14 columns
+2026-12-09 18:57:42,183 | INFO | src.analysis.eda | Missing value analysis: {'UDI': {'missing_count': 0, 'missing_percentage': 0.0}, 'Product ID': {'missing_count': 0, 'missing_percentage': 0.0}, 'Type': {'missing_count': 0, 'missing_percentage': 0.0}, 'Air temperature [K]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Process temperature [K]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Rotational speed [rpm]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Torque [Nm]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Tool wear [min]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Machine failure': {'missing_count': 0, 'missing_percentage': 0.0}, 'TWF': {'missing_count': 0, 'missing_percentage': 0.0}, 'HDF': {'missing_count': 0, 'missing_percentage': 0.0}, 'PWF': {'missing_count': 0, 'missing_percentage': 0.0}, 'OSF': {'missing_count': 0, 'missing_percentage': 0.0}, 'RNF': {'missing_count': 0, 'missing_percentage': 0.0}}
+2026-12-09 18:57:42,187 | INFO | src.preprocessing.preprocess | Numeric columns: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:57:42,189 | INFO | src.preprocessing.preprocess | Categorical columns: ['Product ID', 'Type']
+2026-12-09 18:57:42,214 | INFO | src.analysis.eda | Numeric feature analysis completed for: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:57:42,287 | INFO | src.analysis.eda | Categorical feature analysis completed for: ['Product ID', 'Type']
+2026-12-09 18:57:42,300 | INFO | src.analysis.eda | Correlation matrix computed for: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:57:42,344 | INFO | src.analysis.eda | Categorical-numeric relationships computed for: ['Type']
+2026-12-09 18:57:42,356 | INFO | src.analysis.eda | Binning applied to: ['Tool wear [min]', 'Torque [Nm]']
+2026-12-09 18:57:42,364 | INFO | src.analysis.eda | Encoding applied to: ['Type']
+2026-12-09 18:57:43,538 | INFO | src.analysis.eda | Feature importance scores: {'Torque [Nm]': 0.318751914705441, 'Rotational speed [rpm]': 0.22377417694978974, 'Tool wear [min]': 0.16105055295842474, 'Air temperature [K]': 0.13992205177300435, 'Process temperature [K]': 0.13234125956643805, 'Type_encoded': 0.024160044046902127}
+2026-12-09 18:57:43,551 | INFO | src.analysis.eda | Univariate analysis completed for 13 columns
+2026-12-09 18:57:43,571 | INFO | src.analysis.eda | Bivariate analysis summary: {'correlation_with_target': {'Air temperature [K]': 0.0826, 'Process temperature [K]': 0.0359, 'Rotational speed [rpm]': -0.0442, 'Torque [Nm]': 0.1913, 'Tool wear [min]': 0.1054, 'Machine failure': 1.0, 'TWF': 0.3629, 'HDF': 0.5758, 'PWF': 0.5228, 'OSF': 0.5311, 'RNF': 0.0045}, 'torque_vs_rotational_speed_corr': -0.875, 'air_vs_process_temperature_corr': 0.8761, 'tool_wear_mean_by_failure': {0: 106.6937, 1: 143.7817}}
+2026-12-09 18:57:46,445 | INFO | src.analysis.eda | Saved numeric feature histograms to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\numeric_feature_histograms.png
+2026-12-09 18:57:47,561 | INFO | src.analysis.eda | Saved numeric feature boxplots to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\boxplots_numeric_features.png
+2026-12-09 18:57:47,981 | INFO | src.analysis.eda | Saved correlation heatmap to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\correlation_heatmap.png
+2026-12-09 18:57:48,232 | INFO | src.analysis.eda | Saved failure distribution chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_distribution.png
+2026-12-09 18:57:48,390 | INFO | src.analysis.eda | Saved failure distribution by type chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_distribution_by_type.png
+2026-12-09 18:57:48,506 | INFO | src.analysis.eda | Saved failure-by-operational-parameter chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_by_operational_parameter.png
+2026-12-09 18:57:48,974 | INFO | src.analysis.eda | Saved torque vs rotational speed chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\torque_vs_rotational_speed.html
+2026-12-09 18:57:49,401 | INFO | src.analysis.eda | Saved temperature analysis chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\temperature_analysis.png
+2026-12-09 18:57:49,497 | INFO | src.analysis.eda | Saved tool wear vs failure chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\tool_wear_vs_failure.png
+2026-12-09 18:57:49,598 | INFO | src.analysis.eda | Saved feature importance chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\feature_importance.png
+2026-12-09 18:57:49,610 | INFO | src.analysis.eda | EDA report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\eda_report.json
+2026-12-09 18:57:49,611 | INFO | src.analysis.eda | Exploratory data analysis completed successfully | run_id=89b6f2ed-b7bf-4bbe-87a2-148b35698d28
+2026-12-09 18:57:49,800 | INFO | src.modeling.train_model | Starting model training | run_id=a129595c-cc82-449c-a36f-3bbc20c38925 | timestamp=2026-12-09T18:57:49
+2026-12-09 18:57:49,806 | INFO | src.modeling.train_model | Selected 8 features for modeling: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Type_H', 'Type_L', 'Type_M']
+2026-12-09 18:57:49,807 | INFO | src.modeling.train_model | Target class distribution (class imbalance check): {0: 0.9661, 1: 0.0339}
+2026-12-09 18:57:49,813 | INFO | src.modeling.train_model | Train/test split -> train: 8000 rows (3.39% failures), test: 2000 rows (3.40% failures)
+2026-12-09 18:57:49,825 | INFO | src.modeling.train_model | Scaled continuous features (fit on training data only): ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+2026-12-09 18:57:49,846 | INFO | src.modeling.train_model | Logistic Regression model trained.
+2026-12-09 18:57:50,524 | INFO | src.modeling.train_model | Random Forest model trained.
+2026-12-09 18:57:50,543 | INFO | src.modeling.train_model | Evaluation metrics for Logistic Regression: {'accuracy': 0.8245, 'precision': 0.1418, 'recall': 0.8235, 'f1_score': 0.2419, 'confusion_matrix': [[1593, 339], [12, 56]]}
+2026-12-09 18:57:50,633 | INFO | src.modeling.train_model | Evaluation metrics for Random Forest: {'accuracy': 0.9795, 'precision': 0.7213, 'recall': 0.6471, 'f1_score': 0.6822, 'confusion_matrix': [[1915, 17], [24, 44]]}
+2026-12-09 18:57:50,635 | INFO | src.modeling.train_model | Model comparison complete. Best model (by F1 score): random_forest
+2026-12-09 18:57:50,667 | INFO | src.modeling.train_model | Random Forest feature importance: {'Rotational speed [rpm]': 0.30436435885983676, 'Torque [Nm]': 0.2996231164688552, 'Tool wear [min]': 0.2101899882124055, 'Air temperature [K]': 0.09812063975912709, 'Process temperature [K]': 0.06929165887121622, 'Type_L': 0.008714196951840392, 'Type_M': 0.006448933192999213, 'Type_H': 0.0032471076837197405}
+2026-12-09 18:57:50,731 | INFO | src.modeling.train_model | Logistic Regression model saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\logistic_regression_model.joblib
+2026-12-09 18:57:50,733 | INFO | src.modeling.train_model | Random Forest model saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\random_forest_model.joblib
+2026-12-09 18:57:50,851 | INFO | src.modeling.train_model | Saved Random Forest feature importance chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\rf_feature_importance.png
+2026-12-09 18:57:50,967 | INFO | src.modeling.train_model | Saved model comparison chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\model_comparison.png
+2026-12-09 18:57:50,969 | INFO | src.modeling.train_model | Model evaluation report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\model_evaluation_report.json
+2026-12-09 18:57:50,970 | INFO | src.modeling.train_model | Model training completed successfully | run_id=a129595c-cc82-449c-a36f-3bbc20c38925 | best_model=random_forest
+2026-12-09 18:57:51,199 | INFO | __main__ | === Pipeline run finished | run_id=ade4d80e-6a9c-411c-a94d-01e03920ab88 | status=SUCCESS | duration=9.869s ===
+2026-12-09 18:59:41,083 | INFO | __main__ | === Pipeline run started | run_id=9a022f19-2a1e-40a6-9600-10208d80447c | start_time=2026-12-09T18:59:41.083732 ===
+2026-12-09 18:59:41,343 | INFO | src.ingestion.ingest_data | Starting data ingestion | run_id=b3a5ab07-dd88-4dea-a1eb-491620dc1c0c | timestamp=2026-12-09T18:59:41
+2026-12-09 18:59:41,353 | INFO | src.ingestion.ingest_data | Row count: 10000
+2026-12-09 18:59:41,354 | INFO | src.ingestion.ingest_data | Column count: 14
+2026-12-09 18:59:41,355 | INFO | src.ingestion.ingest_data | Column names: ['UDI', 'Product ID', 'Type', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:59:41,359 | INFO | src.ingestion.ingest_data | Data types:
+UDI                          int64
+Product ID                     str
+Type                           str
+Air temperature [K]        float64
+Process temperature [K]    float64
+Rotational speed [rpm]       int64
+Torque [Nm]                float64
+Tool wear [min]              int64
+Machine failure              int64
+TWF                          int64
+HDF                          int64
+PWF                          int64
+OSF                          int64
+RNF                          int64
+2026-12-09 18:59:41,364 | INFO | src.ingestion.ingest_data | First five records:
+   UDI Product ID Type  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]  Torque [Nm]  Tool wear [min]  Machine failure  TWF  HDF  PWF  OSF  RNF
+0    1     M14860    M                298.1                    308.6                    1551         42.8                0                0    0    0    0    0    0
+1    2     L47181    L                298.2                    308.7                    1408         46.3                3                0    0    0    0    0    0
+2    3     L47182    L                298.1                    308.5                    1498         49.4                5                0    0    0    0    0    0
+3    4     L47183    L                298.2                    308.6                    1433         39.5                7                0    0    0    0    0    0
+4    5     L47184    L                298.2                    308.7                    1408         40.0                9                0    0    0    0    0    0
+2026-12-09 18:59:41,407 | INFO | src.ingestion.ingest_data | Ingested dataset saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\data\processed\ai4i2020_processed.csv
+2026-12-09 18:59:41,409 | INFO | src.ingestion.ingest_data | Data ingestion completed successfully | run_id=b3a5ab07-dd88-4dea-a1eb-491620dc1c0c
+2026-12-09 18:59:41,446 | INFO | src.preprocessing.preprocess | Starting data preprocessing | run_id=306bd3c8-825e-4d58-b536-46c363dbd501 | timestamp=2026-12-09T18:59:41
+2026-12-09 18:59:41,475 | INFO | src.preprocessing.preprocess | Descriptive statistics:
+                UDI Product ID   Type  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]   Torque [Nm]  Tool wear [min]  Machine failure           TWF           HDF           PWF           OSF          RNF
+count   10000.00000      10000  10000         10000.000000             10000.000000            10000.000000  10000.000000     10000.000000     10000.000000  10000.000000  10000.000000  10000.000000  10000.000000  10000.00000
+unique          NaN      10000      3                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+top             NaN     M14860      L                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+freq            NaN          1   6000                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+mean     5000.50000        NaN    NaN           300.004930               310.005560             1538.776100     39.986910       107.951000         0.033900      0.004600      0.011500      0.009500      0.009800      0.00190
+std      2886.89568        NaN    NaN             2.000259                 1.483734              179.284096      9.968934        63.654147         0.180981      0.067671      0.106625      0.097009      0.098514      0.04355
+min         1.00000        NaN    NaN           295.300000               305.700000             1168.000000      3.800000         0.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+25%      2500.75000        NaN    NaN           298.300000               308.800000             1423.000000     33.200000        53.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+50%      5000.50000        NaN    NaN           300.100000               310.100000             1503.000000     40.100000       108.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+75%      7500.25000        NaN    NaN           301.500000               311.100000             1612.000000     46.800000       162.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+max     10000.00000        NaN    NaN           304.500000               313.800000             2886.000000     76.600000       253.000000         1.000000      1.000000      1.000000      1.000000      1.000000      1.00000
+2026-12-09 18:59:41,478 | INFO | src.preprocessing.preprocess | Missing value counts: {'UDI': 0, 'Product ID': 0, 'Type': 0, 'Air temperature [K]': 0, 'Process temperature [K]': 0, 'Rotational speed [rpm]': 0, 'Torque [Nm]': 0, 'Tool wear [min]': 0, 'Machine failure': 0, 'TWF': 0, 'HDF': 0, 'PWF': 0, 'OSF': 0, 'RNF': 0}
+2026-12-09 18:59:41,479 | INFO | src.preprocessing.preprocess | Missing value percentages: {'UDI': 0.0, 'Product ID': 0.0, 'Type': 0.0, 'Air temperature [K]': 0.0, 'Process temperature [K]': 0.0, 'Rotational speed [rpm]': 0.0, 'Torque [Nm]': 0.0, 'Tool wear [min]': 0.0, 'Machine failure': 0.0, 'TWF': 0.0, 'HDF': 0.0, 'PWF': 0.0, 'OSF': 0.0, 'RNF': 0.0}
+2026-12-09 18:59:41,480 | INFO | src.preprocessing.preprocess | Numeric columns: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:59:41,482 | INFO | src.preprocessing.preprocess | Categorical columns: ['Product ID', 'Type']
+2026-12-09 18:59:41,484 | INFO | src.preprocessing.preprocess | No missing numeric values detected; skipping imputation.
+2026-12-09 18:59:41,485 | INFO | src.preprocessing.preprocess | No missing categorical values detected; skipping imputation.
+2026-12-09 18:59:41,486 | INFO | src.preprocessing.preprocess | Column data types: {'UDI': 'int64', 'Product ID': 'str', 'Type': 'str', 'Air temperature [K]': 'float64', 'Process temperature [K]': 'float64', 'Rotational speed [rpm]': 'int64', 'Torque [Nm]': 'float64', 'Tool wear [min]': 'int64', 'Machine failure': 'int64', 'TWF': 'int64', 'HDF': 'int64', 'PWF': 'int64', 'OSF': 'int64', 'RNF': 'int64'}
+2026-12-09 18:59:41,492 | INFO | src.preprocessing.preprocess | Duplicate rows detected: 0
+2026-12-09 18:59:41,498 | INFO | src.preprocessing.preprocess | Duplicate rows removed: 0
+2026-12-09 18:59:41,506 | INFO | src.preprocessing.preprocess | Outlier summary (IQR method): {'Air temperature [K]': {'lower_bound': 293.5, 'upper_bound': 306.3, 'outlier_count': 0}, 'Process temperature [K]': {'lower_bound': 305.35, 'upper_bound': 314.55, 'outlier_count': 0}, 'Rotational speed [rpm]': {'lower_bound': 1139.5, 'upper_bound': 1895.5, 'outlier_count': 418}, 'Torque [Nm]': {'lower_bound': 12.8, 'upper_bound': 67.2, 'outlier_count': 69}, 'Tool wear [min]': {'lower_bound': -110.5, 'upper_bound': 325.5, 'outlier_count': 0}}
+2026-12-09 18:59:41,556 | INFO | src.preprocessing.preprocess | Scaled numeric columns with StandardScaler: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+2026-12-09 18:59:41,588 | INFO | src.preprocessing.preprocess | Encoded categorical columns ['Type'] into: ['Type_H', 'Type_L', 'Type_M']
+2026-12-09 18:59:41,705 | INFO | src.preprocessing.preprocess | Preprocessed dataset saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\data\processed\ai4i2020_preprocessed.csv
+2026-12-09 18:59:41,710 | INFO | src.preprocessing.preprocess | Scaler saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\scaler.joblib
+2026-12-09 18:59:41,711 | INFO | src.preprocessing.preprocess | Encoder saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\encoder.joblib
+2026-12-09 18:59:41,716 | INFO | src.preprocessing.preprocess | Preprocessing report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\preprocessing_report.json
+2026-12-09 18:59:41,717 | INFO | src.preprocessing.preprocess | Data preprocessing completed successfully | run_id=306bd3c8-825e-4d58-b536-46c363dbd501
+2026-12-09 18:59:41,739 | INFO | src.analysis.eda | Starting exploratory data analysis | run_id=c8a57ff6-6993-4aab-b008-fa0f3aa1e5b5 | timestamp=2026-12-09T18:59:41
+2026-12-09 18:59:41,787 | INFO | src.analysis.eda | Summary statistics computed for 14 columns
+2026-12-09 18:59:41,790 | INFO | src.analysis.eda | Missing value analysis: {'UDI': {'missing_count': 0, 'missing_percentage': 0.0}, 'Product ID': {'missing_count': 0, 'missing_percentage': 0.0}, 'Type': {'missing_count': 0, 'missing_percentage': 0.0}, 'Air temperature [K]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Process temperature [K]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Rotational speed [rpm]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Torque [Nm]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Tool wear [min]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Machine failure': {'missing_count': 0, 'missing_percentage': 0.0}, 'TWF': {'missing_count': 0, 'missing_percentage': 0.0}, 'HDF': {'missing_count': 0, 'missing_percentage': 0.0}, 'PWF': {'missing_count': 0, 'missing_percentage': 0.0}, 'OSF': {'missing_count': 0, 'missing_percentage': 0.0}, 'RNF': {'missing_count': 0, 'missing_percentage': 0.0}}
+2026-12-09 18:59:41,793 | INFO | src.preprocessing.preprocess | Numeric columns: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:59:41,796 | INFO | src.preprocessing.preprocess | Categorical columns: ['Product ID', 'Type']
+2026-12-09 18:59:41,807 | INFO | src.analysis.eda | Numeric feature analysis completed for: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:59:41,845 | INFO | src.analysis.eda | Categorical feature analysis completed for: ['Product ID', 'Type']
+2026-12-09 18:59:41,850 | INFO | src.analysis.eda | Correlation matrix computed for: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 18:59:41,867 | INFO | src.analysis.eda | Categorical-numeric relationships computed for: ['Type']
+2026-12-09 18:59:41,873 | INFO | src.analysis.eda | Binning applied to: ['Tool wear [min]', 'Torque [Nm]']
+2026-12-09 18:59:41,877 | INFO | src.analysis.eda | Encoding applied to: ['Type']
+2026-12-09 18:59:42,976 | INFO | src.analysis.eda | Feature importance scores: {'Torque [Nm]': 0.318751914705441, 'Rotational speed [rpm]': 0.22377417694978974, 'Tool wear [min]': 0.16105055295842474, 'Air temperature [K]': 0.13992205177300435, 'Process temperature [K]': 0.13234125956643805, 'Type_encoded': 0.024160044046902127}
+2026-12-09 18:59:42,989 | INFO | src.analysis.eda | Univariate analysis completed for 13 columns
+2026-12-09 18:59:42,999 | INFO | src.analysis.eda | Bivariate analysis summary: {'correlation_with_target': {'Air temperature [K]': 0.0826, 'Process temperature [K]': 0.0359, 'Rotational speed [rpm]': -0.0442, 'Torque [Nm]': 0.1913, 'Tool wear [min]': 0.1054, 'Machine failure': 1.0, 'TWF': 0.3629, 'HDF': 0.5758, 'PWF': 0.5228, 'OSF': 0.5311, 'RNF': 0.0045}, 'torque_vs_rotational_speed_corr': -0.875, 'air_vs_process_temperature_corr': 0.8761, 'tool_wear_mean_by_failure': {0: 106.6937, 1: 143.7817}}
+2026-12-09 18:59:45,991 | INFO | src.analysis.eda | Saved numeric feature histograms to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\numeric_feature_histograms.png
+2026-12-09 18:59:47,002 | INFO | src.analysis.eda | Saved numeric feature boxplots to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\boxplots_numeric_features.png
+2026-12-09 18:59:47,457 | INFO | src.analysis.eda | Saved correlation heatmap to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\correlation_heatmap.png
+2026-12-09 18:59:47,730 | INFO | src.analysis.eda | Saved failure distribution chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_distribution.png
+2026-12-09 18:59:47,901 | INFO | src.analysis.eda | Saved failure distribution by type chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_distribution_by_type.png
+2026-12-09 18:59:48,029 | INFO | src.analysis.eda | Saved failure-by-operational-parameter chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_by_operational_parameter.png
+2026-12-09 18:59:48,409 | INFO | src.analysis.eda | Saved torque vs rotational speed chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\torque_vs_rotational_speed.html
+2026-12-09 18:59:48,841 | INFO | src.analysis.eda | Saved temperature analysis chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\temperature_analysis.png
+2026-12-09 18:59:48,985 | INFO | src.analysis.eda | Saved tool wear vs failure chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\tool_wear_vs_failure.png
+2026-12-09 18:59:49,107 | INFO | src.analysis.eda | Saved feature importance chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\feature_importance.png
+2026-12-09 18:59:49,119 | INFO | src.analysis.eda | EDA report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\eda_report.json
+2026-12-09 18:59:49,120 | INFO | src.analysis.eda | Exploratory data analysis completed successfully | run_id=c8a57ff6-6993-4aab-b008-fa0f3aa1e5b5
+2026-12-09 18:59:49,304 | INFO | src.modeling.train_model | Starting model training | run_id=2169a5be-78a7-42d9-925e-90325c588177 | timestamp=2026-12-09T18:59:49
+2026-12-09 18:59:49,310 | INFO | src.modeling.train_model | Selected 8 features for modeling: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Type_H', 'Type_L', 'Type_M']
+2026-12-09 18:59:49,312 | INFO | src.modeling.train_model | Target class distribution (class imbalance check): {0: 0.9661, 1: 0.0339}
+2026-12-09 18:59:49,322 | INFO | src.modeling.train_model | Train/test split -> train: 8000 rows (3.39% failures), test: 2000 rows (3.40% failures)
+2026-12-09 18:59:49,332 | INFO | src.modeling.train_model | Scaled continuous features (fit on training data only): ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+2026-12-09 18:59:49,346 | INFO | src.modeling.train_model | Logistic Regression model trained.
+2026-12-09 18:59:50,022 | INFO | src.modeling.train_model | Random Forest model trained.
+2026-12-09 18:59:50,042 | INFO | src.modeling.train_model | Evaluation metrics for Logistic Regression: {'accuracy': 0.8245, 'precision': 0.1418, 'recall': 0.8235, 'f1_score': 0.2419, 'confusion_matrix': [[1593, 339], [12, 56]]}
+2026-12-09 18:59:50,135 | INFO | src.modeling.train_model | Evaluation metrics for Random Forest: {'accuracy': 0.9795, 'precision': 0.7213, 'recall': 0.6471, 'f1_score': 0.6822, 'confusion_matrix': [[1915, 17], [24, 44]]}
+2026-12-09 18:59:50,136 | INFO | src.modeling.train_model | Model comparison complete. Best model (by F1 score): random_forest
+2026-12-09 18:59:50,173 | INFO | src.modeling.train_model | Random Forest feature importance: {'Rotational speed [rpm]': 0.30436435885983676, 'Torque [Nm]': 0.2996231164688552, 'Tool wear [min]': 0.2101899882124055, 'Air temperature [K]': 0.09812063975912709, 'Process temperature [K]': 0.06929165887121622, 'Type_L': 0.008714196951840392, 'Type_M': 0.006448933192999213, 'Type_H': 0.0032471076837197405}
+2026-12-09 18:59:50,232 | INFO | src.modeling.train_model | Logistic Regression model saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\logistic_regression_model.joblib
+2026-12-09 18:59:50,233 | INFO | src.modeling.train_model | Random Forest model saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\random_forest_model.joblib
+2026-12-09 18:59:50,357 | INFO | src.modeling.train_model | Saved Random Forest feature importance chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\rf_feature_importance.png
+2026-12-09 18:59:50,459 | INFO | src.modeling.train_model | Saved model comparison chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\model_comparison.png
+2026-12-09 18:59:50,462 | INFO | src.modeling.train_model | Model evaluation report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\model_evaluation_report.json
+2026-12-09 18:59:50,462 | INFO | src.modeling.train_model | Model training completed successfully | run_id=2169a5be-78a7-42d9-925e-90325c588177 | best_model=random_forest
+2026-12-09 18:59:50,680 | INFO | __main__ | === Pipeline run finished | run_id=9a022f19-2a1e-40a6-9600-10208d80447c | status=SUCCESS | duration=9.548s ===
+2026-12-09 19:01:43,282 | INFO | __main__ | === Pipeline run started | run_id=fc4c3a7e-0bf5-402d-8919-bc7a2c4fcb35 | start_time=2026-12-09T19:01:43.282151 ===
+2026-12-09 19:01:43,576 | INFO | src.ingestion.ingest_data | Starting data ingestion | run_id=15838d77-4c2a-4b47-84c5-4ee7e8debb1e | timestamp=2026-12-09T19:01:43
+2026-12-09 19:01:43,586 | INFO | src.ingestion.ingest_data | Row count: 10000
+2026-12-09 19:01:43,587 | INFO | src.ingestion.ingest_data | Column count: 14
+2026-12-09 19:01:43,587 | INFO | src.ingestion.ingest_data | Column names: ['UDI', 'Product ID', 'Type', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 19:01:43,590 | INFO | src.ingestion.ingest_data | Data types:
+UDI                          int64
+Product ID                     str
+Type                           str
+Air temperature [K]        float64
+Process temperature [K]    float64
+Rotational speed [rpm]       int64
+Torque [Nm]                float64
+Tool wear [min]              int64
+Machine failure              int64
+TWF                          int64
+HDF                          int64
+PWF                          int64
+OSF                          int64
+RNF                          int64
+2026-12-09 19:01:43,596 | INFO | src.ingestion.ingest_data | First five records:
+   UDI Product ID Type  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]  Torque [Nm]  Tool wear [min]  Machine failure  TWF  HDF  PWF  OSF  RNF
+0    1     M14860    M                298.1                    308.6                    1551         42.8                0                0    0    0    0    0    0
+1    2     L47181    L                298.2                    308.7                    1408         46.3                3                0    0    0    0    0    0
+2    3     L47182    L                298.1                    308.5                    1498         49.4                5                0    0    0    0    0    0
+3    4     L47183    L                298.2                    308.6                    1433         39.5                7                0    0    0    0    0    0
+4    5     L47184    L                298.2                    308.7                    1408         40.0                9                0    0    0    0    0    0
+2026-12-09 19:01:43,640 | INFO | src.ingestion.ingest_data | Ingested dataset saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\data\processed\ai4i2020_processed.csv
+2026-12-09 19:01:43,641 | INFO | src.ingestion.ingest_data | Data ingestion completed successfully | run_id=15838d77-4c2a-4b47-84c5-4ee7e8debb1e
+2026-12-09 19:01:43,682 | INFO | src.preprocessing.preprocess | Starting data preprocessing | run_id=236edc25-237f-47c5-813e-a27d8a177b5f | timestamp=2026-12-09T19:01:43
+2026-12-09 19:01:43,708 | INFO | src.preprocessing.preprocess | Descriptive statistics:
+                UDI Product ID   Type  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]   Torque [Nm]  Tool wear [min]  Machine failure           TWF           HDF           PWF           OSF          RNF
+count   10000.00000      10000  10000         10000.000000             10000.000000            10000.000000  10000.000000     10000.000000     10000.000000  10000.000000  10000.000000  10000.000000  10000.000000  10000.00000
+unique          NaN      10000      3                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+top             NaN     M14860      L                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+freq            NaN          1   6000                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+mean     5000.50000        NaN    NaN           300.004930               310.005560             1538.776100     39.986910       107.951000         0.033900      0.004600      0.011500      0.009500      0.009800      0.00190
+std      2886.89568        NaN    NaN             2.000259                 1.483734              179.284096      9.968934        63.654147         0.180981      0.067671      0.106625      0.097009      0.098514      0.04355
+min         1.00000        NaN    NaN           295.300000               305.700000             1168.000000      3.800000         0.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+25%      2500.75000        NaN    NaN           298.300000               308.800000             1423.000000     33.200000        53.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+50%      5000.50000        NaN    NaN           300.100000               310.100000             1503.000000     40.100000       108.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+75%      7500.25000        NaN    NaN           301.500000               311.100000             1612.000000     46.800000       162.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+max     10000.00000        NaN    NaN           304.500000               313.800000             2886.000000     76.600000       253.000000         1.000000      1.000000      1.000000      1.000000      1.000000      1.00000
+2026-12-09 19:01:43,710 | INFO | src.preprocessing.preprocess | Missing value counts: {'UDI': 0, 'Product ID': 0, 'Type': 0, 'Air temperature [K]': 0, 'Process temperature [K]': 0, 'Rotational speed [rpm]': 0, 'Torque [Nm]': 0, 'Tool wear [min]': 0, 'Machine failure': 0, 'TWF': 0, 'HDF': 0, 'PWF': 0, 'OSF': 0, 'RNF': 0}
+2026-12-09 19:01:43,711 | INFO | src.preprocessing.preprocess | Missing value percentages: {'UDI': 0.0, 'Product ID': 0.0, 'Type': 0.0, 'Air temperature [K]': 0.0, 'Process temperature [K]': 0.0, 'Rotational speed [rpm]': 0.0, 'Torque [Nm]': 0.0, 'Tool wear [min]': 0.0, 'Machine failure': 0.0, 'TWF': 0.0, 'HDF': 0.0, 'PWF': 0.0, 'OSF': 0.0, 'RNF': 0.0}
+2026-12-09 19:01:43,713 | INFO | src.preprocessing.preprocess | Numeric columns: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 19:01:43,714 | INFO | src.preprocessing.preprocess | Categorical columns: ['Product ID', 'Type']
+2026-12-09 19:01:43,717 | INFO | src.preprocessing.preprocess | No missing numeric values detected; skipping imputation.
+2026-12-09 19:01:43,720 | INFO | src.preprocessing.preprocess | No missing categorical values detected; skipping imputation.
+2026-12-09 19:01:43,721 | INFO | src.preprocessing.preprocess | Column data types: {'UDI': 'int64', 'Product ID': 'str', 'Type': 'str', 'Air temperature [K]': 'float64', 'Process temperature [K]': 'float64', 'Rotational speed [rpm]': 'int64', 'Torque [Nm]': 'float64', 'Tool wear [min]': 'int64', 'Machine failure': 'int64', 'TWF': 'int64', 'HDF': 'int64', 'PWF': 'int64', 'OSF': 'int64', 'RNF': 'int64'}
+2026-12-09 19:01:43,726 | INFO | src.preprocessing.preprocess | Duplicate rows detected: 0
+2026-12-09 19:01:43,737 | INFO | src.preprocessing.preprocess | Duplicate rows removed: 0
+2026-12-09 19:01:43,743 | INFO | src.preprocessing.preprocess | Outlier summary (IQR method): {'Air temperature [K]': {'lower_bound': 293.5, 'upper_bound': 306.3, 'outlier_count': 0}, 'Process temperature [K]': {'lower_bound': 305.35, 'upper_bound': 314.55, 'outlier_count': 0}, 'Rotational speed [rpm]': {'lower_bound': 1139.5, 'upper_bound': 1895.5, 'outlier_count': 418}, 'Torque [Nm]': {'lower_bound': 12.8, 'upper_bound': 67.2, 'outlier_count': 69}, 'Tool wear [min]': {'lower_bound': -110.5, 'upper_bound': 325.5, 'outlier_count': 0}}
+2026-12-09 19:01:43,816 | INFO | src.preprocessing.preprocess | Scaled numeric columns with StandardScaler: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+2026-12-09 19:01:43,839 | INFO | src.preprocessing.preprocess | Encoded categorical columns ['Type'] into: ['Type_H', 'Type_L', 'Type_M']
+2026-12-09 19:01:43,955 | INFO | src.preprocessing.preprocess | Preprocessed dataset saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\data\processed\ai4i2020_preprocessed.csv
+2026-12-09 19:01:43,960 | INFO | src.preprocessing.preprocess | Scaler saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\scaler.joblib
+2026-12-09 19:01:43,962 | INFO | src.preprocessing.preprocess | Encoder saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\encoder.joblib
+2026-12-09 19:01:43,968 | INFO | src.preprocessing.preprocess | Preprocessing report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\preprocessing_report.json
+2026-12-09 19:01:43,970 | INFO | src.preprocessing.preprocess | Data preprocessing completed successfully | run_id=236edc25-237f-47c5-813e-a27d8a177b5f
+2026-12-09 19:01:43,995 | INFO | src.analysis.eda | Starting exploratory data analysis | run_id=67b1b0cb-e219-4386-97e5-941bb6743c4b | timestamp=2026-12-09T19:01:43
+2026-12-09 19:01:44,057 | INFO | src.analysis.eda | Summary statistics computed for 14 columns
+2026-12-09 19:01:44,062 | INFO | src.analysis.eda | Missing value analysis: {'UDI': {'missing_count': 0, 'missing_percentage': 0.0}, 'Product ID': {'missing_count': 0, 'missing_percentage': 0.0}, 'Type': {'missing_count': 0, 'missing_percentage': 0.0}, 'Air temperature [K]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Process temperature [K]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Rotational speed [rpm]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Torque [Nm]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Tool wear [min]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Machine failure': {'missing_count': 0, 'missing_percentage': 0.0}, 'TWF': {'missing_count': 0, 'missing_percentage': 0.0}, 'HDF': {'missing_count': 0, 'missing_percentage': 0.0}, 'PWF': {'missing_count': 0, 'missing_percentage': 0.0}, 'OSF': {'missing_count': 0, 'missing_percentage': 0.0}, 'RNF': {'missing_count': 0, 'missing_percentage': 0.0}}
+2026-12-09 19:01:44,066 | INFO | src.preprocessing.preprocess | Numeric columns: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 19:01:44,068 | INFO | src.preprocessing.preprocess | Categorical columns: ['Product ID', 'Type']
+2026-12-09 19:01:44,088 | INFO | src.analysis.eda | Numeric feature analysis completed for: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 19:01:44,144 | INFO | src.analysis.eda | Categorical feature analysis completed for: ['Product ID', 'Type']
+2026-12-09 19:01:44,154 | INFO | src.analysis.eda | Correlation matrix computed for: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 19:01:44,181 | INFO | src.analysis.eda | Categorical-numeric relationships computed for: ['Type']
+2026-12-09 19:01:44,189 | INFO | src.analysis.eda | Binning applied to: ['Tool wear [min]', 'Torque [Nm]']
+2026-12-09 19:01:44,195 | INFO | src.analysis.eda | Encoding applied to: ['Type']
+2026-12-09 19:01:45,315 | INFO | src.analysis.eda | Feature importance scores: {'Torque [Nm]': 0.318751914705441, 'Rotational speed [rpm]': 0.22377417694978974, 'Tool wear [min]': 0.16105055295842474, 'Air temperature [K]': 0.13992205177300435, 'Process temperature [K]': 0.13234125956643805, 'Type_encoded': 0.024160044046902127}
+2026-12-09 19:01:45,342 | INFO | src.analysis.eda | Univariate analysis completed for 13 columns
+2026-12-09 19:01:45,396 | INFO | src.analysis.eda | Bivariate analysis summary: {'correlation_with_target': {'Air temperature [K]': 0.0826, 'Process temperature [K]': 0.0359, 'Rotational speed [rpm]': -0.0442, 'Torque [Nm]': 0.1913, 'Tool wear [min]': 0.1054, 'Machine failure': 1.0, 'TWF': 0.3629, 'HDF': 0.5758, 'PWF': 0.5228, 'OSF': 0.5311, 'RNF': 0.0045}, 'torque_vs_rotational_speed_corr': -0.875, 'air_vs_process_temperature_corr': 0.8761, 'tool_wear_mean_by_failure': {0: 106.6937, 1: 143.7817}}
+2026-12-09 19:01:49,585 | INFO | src.analysis.eda | Saved numeric feature histograms to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\numeric_feature_histograms.png
+2026-12-09 19:01:50,913 | INFO | src.analysis.eda | Saved numeric feature boxplots to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\boxplots_numeric_features.png
+2026-12-09 19:01:51,639 | INFO | src.analysis.eda | Saved correlation heatmap to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\correlation_heatmap.png
+2026-12-09 19:01:52,069 | INFO | src.analysis.eda | Saved failure distribution chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_distribution.png
+2026-12-09 19:01:52,254 | INFO | src.analysis.eda | Saved failure distribution by type chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_distribution_by_type.png
+2026-12-09 19:01:52,469 | INFO | src.analysis.eda | Saved failure-by-operational-parameter chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\failure_by_operational_parameter.png
+2026-12-09 19:01:53,147 | INFO | src.analysis.eda | Saved torque vs rotational speed chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\torque_vs_rotational_speed.html
+2026-12-09 19:01:53,831 | INFO | src.analysis.eda | Saved temperature analysis chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\temperature_analysis.png
+2026-12-09 19:01:54,023 | INFO | src.analysis.eda | Saved tool wear vs failure chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\tool_wear_vs_failure.png
+2026-12-09 19:01:54,175 | INFO | src.analysis.eda | Saved feature importance chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\feature_importance.png
+2026-12-09 19:01:54,196 | INFO | src.analysis.eda | EDA report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\eda_report.json
+2026-12-09 19:01:54,197 | INFO | src.analysis.eda | Exploratory data analysis completed successfully | run_id=67b1b0cb-e219-4386-97e5-941bb6743c4b
+2026-12-09 19:01:54,564 | INFO | src.modeling.train_model | Starting model training | run_id=b029226f-3ccb-442d-ac0e-01da28c055ec | timestamp=2026-12-09T19:01:54
+2026-12-09 19:01:54,572 | INFO | src.modeling.train_model | Selected 8 features for modeling: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Type_H', 'Type_L', 'Type_M']
+2026-12-09 19:01:54,574 | INFO | src.modeling.train_model | Target class distribution (class imbalance check): {0: 0.9661, 1: 0.0339}
+2026-12-09 19:01:54,589 | INFO | src.modeling.train_model | Train/test split -> train: 8000 rows (3.39% failures), test: 2000 rows (3.40% failures)
+2026-12-09 19:01:54,605 | INFO | src.modeling.train_model | Scaled continuous features (fit on training data only): ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+2026-12-09 19:01:54,638 | INFO | src.modeling.train_model | Logistic Regression model trained.
+2026-12-09 19:01:55,588 | INFO | src.modeling.train_model | Random Forest model trained.
+2026-12-09 19:01:55,617 | INFO | src.modeling.train_model | Evaluation metrics for Logistic Regression: {'accuracy': 0.8245, 'precision': 0.1418, 'recall': 0.8235, 'f1_score': 0.2419, 'confusion_matrix': [[1593, 339], [12, 56]]}
+2026-12-09 19:01:55,756 | INFO | src.modeling.train_model | Evaluation metrics for Random Forest: {'accuracy': 0.9795, 'precision': 0.7213, 'recall': 0.6471, 'f1_score': 0.6822, 'confusion_matrix': [[1915, 17], [24, 44]]}
+2026-12-09 19:01:55,759 | INFO | src.modeling.train_model | Model comparison complete. Best model (by F1 score): random_forest
+2026-12-09 19:01:55,842 | INFO | src.modeling.train_model | Random Forest feature importance: {'Rotational speed [rpm]': 0.30436435885983676, 'Torque [Nm]': 0.2996231164688552, 'Tool wear [min]': 0.2101899882124055, 'Air temperature [K]': 0.09812063975912709, 'Process temperature [K]': 0.06929165887121622, 'Type_L': 0.008714196951840392, 'Type_M': 0.006448933192999213, 'Type_H': 0.0032471076837197405}
+2026-12-09 19:01:55,927 | INFO | src.modeling.train_model | Logistic Regression model saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\logistic_regression_model.joblib
+2026-12-09 19:01:55,929 | INFO | src.modeling.train_model | Random Forest model saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\random_forest_model.joblib
+2026-12-09 19:01:56,070 | INFO | src.modeling.train_model | Saved Random Forest feature importance chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\rf_feature_importance.png
+2026-12-09 19:01:56,228 | INFO | src.modeling.train_model | Saved model comparison chart to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\charts\model_comparison.png
+2026-12-09 19:01:56,230 | INFO | src.modeling.train_model | Model evaluation report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\model_evaluation_report.json
+2026-12-09 19:01:56,231 | INFO | src.modeling.train_model | Model training completed successfully | run_id=b029226f-3ccb-442d-ac0e-01da28c055ec | best_model=random_forest
+2026-12-09 19:01:56,475 | INFO | __main__ | === Pipeline run finished | run_id=fc4c3a7e-0bf5-402d-8919-bc7a2c4fcb35 | status=SUCCESS | duration=13.178s ===
+2026-12-09 19:03:50,110 | INFO | __main__ | === Pipeline run started | run_id=19020253-bffd-4f79-8bca-57cbe9e84c7c | start_time=2026-12-09T19:03:50.110190 ===
+2026-12-09 19:03:50,400 | INFO | src.ingestion.ingest_data | Starting data ingestion | run_id=8e9a1a1f-9b00-449c-818e-8a0a30b7a72b | timestamp=2026-12-09T19:03:50
+2026-12-09 19:03:50,415 | INFO | src.ingestion.ingest_data | Row count: 10000
+2026-12-09 19:03:50,415 | INFO | src.ingestion.ingest_data | Column count: 14
+2026-12-09 19:03:50,416 | INFO | src.ingestion.ingest_data | Column names: ['UDI', 'Product ID', 'Type', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 19:03:50,419 | INFO | src.ingestion.ingest_data | Data types:
+UDI                          int64
+Product ID                     str
+Type                           str
+Air temperature [K]        float64
+Process temperature [K]    float64
+Rotational speed [rpm]       int64
+Torque [Nm]                float64
+Tool wear [min]              int64
+Machine failure              int64
+TWF                          int64
+HDF                          int64
+PWF                          int64
+OSF                          int64
+RNF                          int64
+2026-12-09 19:03:50,425 | INFO | src.ingestion.ingest_data | First five records:
+   UDI Product ID Type  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]  Torque [Nm]  Tool wear [min]  Machine failure  TWF  HDF  PWF  OSF  RNF
+0    1     M14860    M                298.1                    308.6                    1551         42.8                0                0    0    0    0    0    0
+1    2     L47181    L                298.2                    308.7                    1408         46.3                3                0    0    0    0    0    0
+2    3     L47182    L                298.1                    308.5                    1498         49.4                5                0    0    0    0    0    0
+3    4     L47183    L                298.2                    308.6                    1433         39.5                7                0    0    0    0    0    0
+4    5     L47184    L                298.2                    308.7                    1408         40.0                9                0    0    0    0    0    0
+2026-12-09 19:03:50,473 | INFO | src.ingestion.ingest_data | Ingested dataset saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\data\processed\ai4i2020_processed.csv
+2026-12-09 19:03:50,474 | INFO | src.ingestion.ingest_data | Data ingestion completed successfully | run_id=8e9a1a1f-9b00-449c-818e-8a0a30b7a72b
+2026-12-09 19:03:50,517 | INFO | src.preprocessing.preprocess | Starting data preprocessing | run_id=86ed15ad-67ae-48fb-a0f6-1e32038a1654 | timestamp=2026-12-09T19:03:50
+2026-12-09 19:03:50,584 | INFO | src.preprocessing.preprocess | Descriptive statistics:
+                UDI Product ID   Type  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]   Torque [Nm]  Tool wear [min]  Machine failure           TWF           HDF           PWF           OSF          RNF
+count   10000.00000      10000  10000         10000.000000             10000.000000            10000.000000  10000.000000     10000.000000     10000.000000  10000.000000  10000.000000  10000.000000  10000.000000  10000.00000
+unique          NaN      10000      3                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+top             NaN     M14860      L                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+freq            NaN          1   6000                  NaN                      NaN                     NaN           NaN              NaN              NaN           NaN           NaN           NaN           NaN          NaN
+mean     5000.50000        NaN    NaN           300.004930               310.005560             1538.776100     39.986910       107.951000         0.033900      0.004600      0.011500      0.009500      0.009800      0.00190
+std      2886.89568        NaN    NaN             2.000259                 1.483734              179.284096      9.968934        63.654147         0.180981      0.067671      0.106625      0.097009      0.098514      0.04355
+min         1.00000        NaN    NaN           295.300000               305.700000             1168.000000      3.800000         0.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+25%      2500.75000        NaN    NaN           298.300000               308.800000             1423.000000     33.200000        53.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+50%      5000.50000        NaN    NaN           300.100000               310.100000             1503.000000     40.100000       108.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+75%      7500.25000        NaN    NaN           301.500000               311.100000             1612.000000     46.800000       162.000000         0.000000      0.000000      0.000000      0.000000      0.000000      0.00000
+max     10000.00000        NaN    NaN           304.500000               313.800000             2886.000000     76.600000       253.000000         1.000000      1.000000      1.000000      1.000000      1.000000      1.00000
+2026-12-09 19:03:50,587 | INFO | src.preprocessing.preprocess | Missing value counts: {'UDI': 0, 'Product ID': 0, 'Type': 0, 'Air temperature [K]': 0, 'Process temperature [K]': 0, 'Rotational speed [rpm]': 0, 'Torque [Nm]': 0, 'Tool wear [min]': 0, 'Machine failure': 0, 'TWF': 0, 'HDF': 0, 'PWF': 0, 'OSF': 0, 'RNF': 0}
+2026-12-09 19:03:50,591 | INFO | src.preprocessing.preprocess | Missing value percentages: {'UDI': 0.0, 'Product ID': 0.0, 'Type': 0.0, 'Air temperature [K]': 0.0, 'Process temperature [K]': 0.0, 'Rotational speed [rpm]': 0.0, 'Torque [Nm]': 0.0, 'Tool wear [min]': 0.0, 'Machine failure': 0.0, 'TWF': 0.0, 'HDF': 0.0, 'PWF': 0.0, 'OSF': 0.0, 'RNF': 0.0}
+2026-12-09 19:03:50,595 | INFO | src.preprocessing.preprocess | Numeric columns: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 19:03:50,597 | INFO | src.preprocessing.preprocess | Categorical columns: ['Product ID', 'Type']
+2026-12-09 19:03:50,601 | INFO | src.preprocessing.preprocess | No missing numeric values detected; skipping imputation.
+2026-12-09 19:03:50,603 | INFO | src.preprocessing.preprocess | No missing categorical values detected; skipping imputation.
+2026-12-09 19:03:50,605 | INFO | src.preprocessing.preprocess | Column data types: {'UDI': 'int64', 'Product ID': 'str', 'Type': 'str', 'Air temperature [K]': 'float64', 'Process temperature [K]': 'float64', 'Rotational speed [rpm]': 'int64', 'Torque [Nm]': 'float64', 'Tool wear [min]': 'int64', 'Machine failure': 'int64', 'TWF': 'int64', 'HDF': 'int64', 'PWF': 'int64', 'OSF': 'int64', 'RNF': 'int64'}
+2026-12-09 19:03:50,624 | INFO | src.preprocessing.preprocess | Duplicate rows detected: 0
+2026-12-09 19:03:50,640 | INFO | src.preprocessing.preprocess | Duplicate rows removed: 0
+2026-12-09 19:03:50,664 | INFO | src.preprocessing.preprocess | Outlier summary (IQR method): {'Air temperature [K]': {'lower_bound': 293.5, 'upper_bound': 306.3, 'outlier_count': 0}, 'Process temperature [K]': {'lower_bound': 305.35, 'upper_bound': 314.55, 'outlier_count': 0}, 'Rotational speed [rpm]': {'lower_bound': 1139.5, 'upper_bound': 1895.5, 'outlier_count': 418}, 'Torque [Nm]': {'lower_bound': 12.8, 'upper_bound': 67.2, 'outlier_count': 69}, 'Tool wear [min]': {'lower_bound': -110.5, 'upper_bound': 325.5, 'outlier_count': 0}}
+2026-12-09 19:03:50,761 | INFO | src.preprocessing.preprocess | Scaled numeric columns with StandardScaler: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]']
+2026-12-09 19:03:50,827 | INFO | src.preprocessing.preprocess | Encoded categorical columns ['Type'] into: ['Type_H', 'Type_L', 'Type_M']
+2026-12-09 19:03:50,946 | INFO | src.preprocessing.preprocess | Preprocessed dataset saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\data\processed\ai4i2020_preprocessed.csv
+2026-12-09 19:03:50,953 | INFO | src.preprocessing.preprocess | Scaler saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\scaler.joblib
+2026-12-09 19:03:50,954 | INFO | src.preprocessing.preprocess | Encoder saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\models\encoder.joblib
+2026-12-09 19:03:50,965 | INFO | src.preprocessing.preprocess | Preprocessing report saved to: C:\Users\kak4bmh\Documents\GitHub\Sem-3\API\AS-1\artifacts\reports\preprocessing_report.json
+2026-12-09 19:03:50,966 | INFO | src.preprocessing.preprocess | Data preprocessing completed successfully | run_id=86ed15ad-67ae-48fb-a0f6-1e32038a1654
+2026-12-09 19:03:50,998 | INFO | src.analysis.eda | Starting exploratory data analysis | run_id=5e44c52e-99f0-4ec3-b001-74603055fe4a | timestamp=2026-12-09T19:03:50
+2026-12-09 19:03:51,037 | INFO | src.analysis.eda | Summary statistics computed for 14 columns
+2026-12-09 19:03:51,040 | INFO | src.analysis.eda | Missing value analysis: {'UDI': {'missing_count': 0, 'missing_percentage': 0.0}, 'Product ID': {'missing_count': 0, 'missing_percentage': 0.0}, 'Type': {'missing_count': 0, 'missing_percentage': 0.0}, 'Air temperature [K]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Process temperature [K]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Rotational speed [rpm]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Torque [Nm]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Tool wear [min]': {'missing_count': 0, 'missing_percentage': 0.0}, 'Machine failure': {'missing_count': 0, 'missing_percentage': 0.0}, 'TWF': {'missing_count': 0, 'missing_percentage': 0.0}, 'HDF': {'missing_count': 0, 'missing_percentage': 0.0}, 'PWF': {'missing_count': 0, 'missing_percentage': 0.0}, 'OSF': {'missing_count': 0, 'missing_percentage': 0.0}, 'RNF': {'missing_count': 0, 'missing_percentage': 0.0}}
+2026-12-09 19:03:51,042 | INFO | src.preprocessing.preprocess | Numeric columns: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 19:03:51,043 | INFO | src.preprocessing.preprocess | Categorical columns: ['Product ID', 'Type']
+2026-12-09 19:03:51,057 | INFO | src.analysis.eda | Numeric feature analysis completed for: ['UDI', 'Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 19:03:51,091 | INFO | src.analysis.eda | Categorical feature analysis completed for: ['Product ID', 'Type']
+2026-12-09 19:03:51,096 | INFO | src.analysis.eda | Correlation matrix computed for: ['Air temperature [K]', 'Process temperature [K]', 'Rotational speed [rpm]', 'Torque [Nm]', 'Tool wear [min]', 'Machine failure', 'TWF', 'HDF', 'PWF', 'OSF', 'RNF']
+2026-12-09 19:03:51,112 | INFO | src.analysis.eda | Categorical-numeric relationships computed for: ['Type']
+2026-12-09 19:03:51,117 | INFO | src.analysis.eda | Binning applied to: ['Tool wear [min]', 'Torque [Nm]']
+2026-12-09 19:03:51,122 | INFO | src.analysis.eda | Encoding applied to: ['Type']
+2026-12-09 19:03:51,986 | INFO | src.analysis.eda | Feature importance scores: {'Torque [Nm]': 0.318751914705441, 'Rotational speed [rpm]': 0.22377417694978974, 'Tool wear [min]': 0.16105055295842474, 'Air temperature [K]': 0.13992205177300435, 'Process temperature [K]': 0.13234125956643805, 'Type_encoded': 0.024160044046902127}
+2026-12-09 19:03:52,002 | INFO | src.analysis.eda | Univariate analysis completed for 13 columns
+2026-12-09 19:03:52,012 | INFO | src.analysis.eda | Bivariate analysis summary: {'correlation_with_target': {'Air temperature [K]': 0.0826, 'Process temperature [K]': 0.0359, 'Rotational speed [rpm]': -0.0442, 'Torque [Nm]': 0.1913, 'Tool wear [min]': 0.1054, 'Machine failure': 1.0, 'TWF': 0.3629, 'HDF': 0.5758, 'PWF': 0.5228, 'OSF': 0.5311, 'RNF': 0.0045}, 'torque_vs_rotational_speed_corr': -0.875, 'air_vs_process_temperature_corr': 0.8761, 'tool_wear_mean_by_failure': {0: 106.6937, 1: 143.7817}}

@@ -1,4 +1,0 @@
-2026-12-06 19:04:13,810 INFO film_assistant.dialogue session=demo1 turn=1 intent=SET_PRODUCTION statuses=[] awaiting=None 10.6ms
-2026-12-06 19:04:13,882 INFO film_assistant.dialogue session=demo1 turn=2 intent=CHECK_PERMITS statuses=[] awaiting=None 9.0ms
-2026-12-06 19:04:14,243 WARNING film_assistant.tools permit registry unavailable during evaluation
-2026-12-06 19:04:14,250 INFO film_assistant.dialogue session=demo1 turn=3 intent=BOOK statuses=['FAILED'] awaiting=None 10.3ms

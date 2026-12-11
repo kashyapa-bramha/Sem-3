@@ -1,0 +1,6 @@
+location_id,location_name,city,location_type,restrictions
+L001,Palace Grounds,Bangalore,Outdoor,Noise restrictions after 10 PM
+L002,Heritage Villa,Mysore,Indoor,No structural modifications
+L003,Riverside Park,Bangalore,Outdoor,Environmental clearance required
+L004,Old Fort,Mysore,Historical,No heavy equipment
+L005,City Studio,Bangalore,Studio,Maximum 50 people

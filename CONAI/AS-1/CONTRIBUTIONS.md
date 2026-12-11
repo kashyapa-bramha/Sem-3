@@ -2,11 +2,13 @@
 
 Project: Film-Production Location and Permit Coordination Assistant
 
-| Member | Registration number | Actual owned module/files/functions | Commit evidence | Technical challenge and resolution | Demo timestamp |
-|---|---|---|---|---|---|
-| Karthik S Kashyap | 2025AA05388 | To be completed by member | Pending | Pending | Pending |
-| Rahul L Shinde | 2025AB05058 | To be completed by member | Pending | Pending | Pending |
-| Viswanatha Reddy M | 2025AA05375 | To be completed by member | Pending | Pending | Pending |
-| Ashay Viju Gund | 2024AD05480 | To be completed by member | Pending | Pending | Pending |
+| Member                                   | Registration no. | Technical Contributions                                                                                                                                                  | Video TimeStamp | Demonstrated Component                                                                                                                                         | Repository Evidence                      |
+| ---------------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| Karthik S Kashyap<br />(kashyapa-brahma) | 2025AA05388      | Streamlit user interface and chatbot integration (`app.py`), including navigation, user inputs, sample questions and display of responses.                             | 0:00 - 4:45     | **Streamlit application:** demonstrates navigation, location discovery, chatbot interaction and display of results.                                      | 33936ffa7fcec172ebb8872d9279a1abe1793487 |
+| Rahul L Shinde<br />(rahullshinde)       | 2025AB05058      | NLP and intent recognition (`nlp_engine.py`), including user-query processing, intent detection, entity extraction and date identification.                            | 4:45 - 10:50    | **NLP chatbot processing:** demonstrates location, permit, availability and booking queries being interpreted correctly.                                 | 52795d5984550a7223a7d6b6087c575dbd61c828 |
+| Viswanatha Reddy M<br />(VRM09MMM)       | 2025AA05375      | Database and backend operations (`database.py`, `backend.py`), including location and permit records, availability validation, booking creation and booking history. | 10:50 - 17:15   | **Backend and database:** demonstrates permit validation, availability checking, booking confirmation, duplicate-booking prevention and booking history. | b57f9a312e1390350592ef107d0a32b171198952 |
+| Akshay Viju Gund                         | 2024AD05480      | NA                                                                                                                                                                       | NA              | NA                                                                                                                                                             | NA                                       |
 
-Do not assign work retrospectively unless the member actually performed and can demonstrate it. Add relevant Git commit IDs and file/function ownership. The assignment requires each member to explain and execute their own contribution in the 12–20 minute screen-and-voice demonstration.
+Further commit evidence is shown in the below screenshot
+
+![1796984617464](image/CONTRIBUTIONS/1796984617464.png)

@@ -1,0 +1,53 @@
+GROUP 72 — STREAMLIT CONVERSATION EVIDENCE
+Date of evidence capture: 8 December 2026 (based on screenshot timestamps)
+
+Scenario 1 — Location discovery and permit follow-up
+User: Show me locations in Bangalore
+Observed: L001 Palace Grounds, L003 Riverside Park and L005 City Studio were displayed.
+User: Which of these locations have approved permits?
+Observed: The assistant reported all three as Approved and displayed their records.
+Evidence: 04_multiturn_permit_memory.png
+
+Scenario 2 — Restrictions follow-up
+User: What are the restrictions for these locations?
+Observed: The assistant reused the previously selected locations and returned:
+- L001 Palace Grounds — Noise restrictions after 10 PM
+- L003 Riverside Park — Environmental clearance required
+- L005 City Studio — Maximum 50 people
+Evidence: 05_multiturn_restrictions_memory.png
+
+Scenario 3 — Multi-location availability
+User: Are these locations available on 25 January 2027?
+Observed: L001, L003 and L005 were each reported available for 2027-01-25.
+Evidence: 06_multilocation_availability.png
+
+Scenario 4 — Booking confirmation
+User: Book L001 on 20 January 2027
+Observed: The assistant reported availability and permit validity, then requested confirmation.
+User: Yes
+Observed: Booking created successfully. Booking ID: B1D90AC39.
+Evidence: 01_booking_confirmed.png
+
+Scenario 5 — Booking cancellation and duplicate prevention
+User: Book L001 on 21 January 2027
+Observed: The assistant requested confirmation.
+User: No
+Observed: Booking request cancelled. No booking was created.
+Evidence: 03_booking_cancelled.png
+Additional observed check: A repeat request for L001 on 20 January 2027 was rejected because it was already booked.
+Evidence: 02_duplicate_booking_rejected.png
+
+Negative test 1 — Invalid permit location
+User: Check permit status for location L999
+Observed: No matching permit records found.
+Evidence: 07_invalid_permit_location.png
+
+Negative test 2 — Invalid availability location
+User: Is location L999 available on 25 January 2027?
+Observed: Location ID not found; success=false.
+Evidence: 08_invalid_availability_location.png
+
+Notes:
+- These are manually demonstrated Streamlit interactions, not a substitute for automated integration tests.
+- The project uses rule-based NLP, not an LLM.
+- The sample location/permit records are synthetic demonstration data.

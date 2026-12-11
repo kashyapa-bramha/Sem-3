@@ -2,10 +2,10 @@
 
 A conversational application for exploring filming locations, checking permit information and location restrictions, checking date availability, and managing filming bookings.
 
-**Programme:** BITS Pilani Work Integrated Learning Programme (WILP)  
-**Group:** 72  
-**GitHub repository:** https://github.com/rahullshinde/Group_72_Conversational_AI  
-**Deployed Streamlit application:** https://group72conversationalai-f6vfqd2vln8b8qceaa374b.streamlit.app/
+**Programme:** BITS Pilani Work Integrated Learning Programme (WILP)
+**Group:** 72
+**GitHub repository:** [https://](https://github.com/kashyapa-bramha/Sem-3/tree/2ad170b6d5533116f2db634d82342dfe9fc43b36/CONAI/AS-1)[github.com/kashyapa-bramha/Sem-3/tree/2ad170b6d5533116f2db634d82342dfe9fc43b36/CONAI/AS-1](https://github.com/kashyapa-bramha/Sem-3/tree/2ad170b6d5533116f2db634d82342dfe9fc43b36/CONAI/AS-1)
+**Deployed Streamlit application:** [grp72-krv.streamlit.app](https://grp72-krv.streamlit.app/) 
 
 > **Implementation note:** The chatbot currently uses rule-based intent detection and entity extraction. It is not connected to a large language model (LLM), external AI API, government permit portal, or live production scheduling system. Location and permit records are synthetic demonstration data.
 
@@ -14,6 +14,7 @@ A conversational application for exploring filming locations, checking permit in
 Film production planning requires teams to identify suitable filming locations, understand location-specific restrictions, verify permit information, check date availability, and avoid conflicting reservations. This project brings these demonstration workflows together in one Streamlit application with a conversational interface.
 
 The assistant supports users in:
+
 1. Discovering sample filming locations by city.
 2. Checking permit status for one or more locations.
 3. Reviewing location-specific restrictions.
@@ -29,17 +30,17 @@ The assistant supports users in:
 
 ## 2. Main features
 
-| Feature | Description |
-|---|---|
-| Location discovery | Displays sample locations, city, type, and restrictions. |
-| Permit checking | Retrieves recorded permit status for selected locations. |
-| Restriction lookup | Displays restrictions associated with a location. |
-| Availability checking | Checks the local booking database for an existing booking on the requested date. |
-| Booking validation | Validates location existence, date, permit status/validity, and availability before booking. |
-| Conversational confirmation | Requests `Yes` or `No` before completing or cancelling a pending chatbot booking. |
-| Booking history | Displays booking records stored in SQLite. |
-| Conversation memory | Retains relevant context during the active Streamlit session. |
-| Testing and administration | Provides the testing/administration interface available in the application. |
+| Feature                     | Description                                                                                  |
+| --------------------------- | -------------------------------------------------------------------------------------------- |
+| Location discovery          | Displays sample locations, city, type, and restrictions.                                     |
+| Permit checking             | Retrieves recorded permit status for selected locations.                                     |
+| Restriction lookup          | Displays restrictions associated with a location.                                            |
+| Availability checking       | Checks the local booking database for an existing booking on the requested date.             |
+| Booking validation          | Validates location existence, date, permit status/validity, and availability before booking. |
+| Conversational confirmation | Requests `Yes` or `No` before completing or cancelling a pending chatbot booking.        |
+| Booking history             | Displays booking records stored in SQLite.                                                   |
+| Conversation memory         | Retains relevant context during the active Streamlit session.                                |
+| Testing and administration  | Provides the testing/administration interface available in the application.                  |
 
 ## 3. System architecture
 
@@ -108,35 +109,35 @@ Conversation memory retains relevant context for follow-up questions. The backen
 
 ### 3.2 Component responsibilities
 
-| Component | File | Responsibility |
-|---|---|---|
-| User interface | `src/app.py` | Streamlit pages, navigation, chatbot interface, forms, tables, and result display. |
-| NLP and dialogue manager | `src/nlp_engine.py` | Rule-based intent detection, entity extraction, and request interpretation. |
-| Conversation memory | `src/memory.py` | Maintains session context such as selected locations, dates, and pending booking details. |
-| Business logic | `src/backend.py` | Applies location, date, permit, availability, restriction, and booking rules. |
-| Database access | `src/database.py` | Creates SQLite tables, initializes sample records, and performs database operations. |
-| Sample data | `src/data/sample_locations.csv` | Supplies demonstration filming-location records. |
+| Component                | File                              | Responsibility                                                                            |
+| ------------------------ | --------------------------------- | ----------------------------------------------------------------------------------------- |
+| User interface           | `src/app.py`                    | Streamlit pages, navigation, chatbot interface, forms, tables, and result display.        |
+| NLP and dialogue manager | `src/nlp_engine.py`             | Rule-based intent detection, entity extraction, and request interpretation.               |
+| Conversation memory      | `src/memory.py`                 | Maintains session context such as selected locations, dates, and pending booking details. |
+| Business logic           | `src/backend.py`                | Applies location, date, permit, availability, restriction, and booking rules.             |
+| Database access          | `src/database.py`               | Creates SQLite tables, initializes sample records, and performs database operations.      |
+| Sample data              | `src/data/sample_locations.csv` | Supplies demonstration filming-location records.                                          |
 
 ### 3.3 Data model
 
-| Table | Purpose | Example information |
-|---|---|---|
-| `locations` | Stores filming-location details. | Location ID, name, city, type, restrictions. |
-| `permits` | Stores permit information associated with locations. | Permit ID, location ID, status, validity dates. |
-| `bookings` | Stores filming booking records. | Booking ID, location ID, shoot date, booking status. |
+| Table         | Purpose                                              | Example information                                  |
+| ------------- | ---------------------------------------------------- | ---------------------------------------------------- |
+| `locations` | Stores filming-location details.                     | Location ID, name, city, type, restrictions.         |
+| `permits`   | Stores permit information associated with locations. | Permit ID, location ID, status, validity dates.      |
+| `bookings`  | Stores filming booking records.                      | Booking ID, location ID, shoot date, booking status. |
 
 The booking logic prevents a second booking for the same location and shoot date.
 
 ## 4. Technology stack
 
-| Technology | Usage |
-|---|---|
-| Python | Application, NLP rules, and business logic. |
-| Streamlit | Web-based user interface and chatbot interaction. |
-| SQLite | Local relational data storage. |
-| Pandas | Tabular data handling and display. |
+| Technology              | Usage                                                                                         |
+| ----------------------- | --------------------------------------------------------------------------------------------- |
+| Python                  | Application, NLP rules, and business logic.                                                   |
+| Streamlit               | Web-based user interface and chatbot interaction.                                             |
+| SQLite                  | Local relational data storage.                                                                |
+| Pandas                  | Tabular data handling and display.                                                            |
 | Python standard library | Date handling, regular expressions, CSV processing, UUID generation, and SQLite connectivity. |
-| `unittest` | Automated unit testing. |
+| `unittest`            | Automated unit testing.                                                                       |
 
 A separate database server is not required.
 
@@ -174,7 +175,6 @@ Group_72_Conversational_AI/
 └── STREAM_LINK.txt
 ```
 
-
 ## 6. Prerequisites
 
 - Python 3.9 or newer (Python 3.11 or 3.12 is recommended where available).
@@ -186,11 +186,13 @@ Group_72_Conversational_AI/
 Check the installed Python version:
 
 **Linux**
+
 ```bash
 python3 --version
 ```
 
 **Windows**
+
 ```powershell
 python --version
 ```
@@ -211,12 +213,14 @@ Alternatively, download and extract the GitHub ZIP. Open the terminal in the pro
 ### 7.2 Create and activate a virtual environment (recommended)
 
 **Linux**
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
 
 **Windows PowerShell**
+
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -261,7 +265,7 @@ http://localhost:8501
 
 Open the displayed address in a browser. In a remote lab, use the browser preview or port-forwarding mechanism provided by that environment.
 
-**Deployed Streamlit application:**  
+**Deployed Streamlit application:**
 https://group72conversationalai-f6vfqd2vln8b8qceaa374b.streamlit.app/
 
 The deployed link is provided for demonstration. The commands above explain how to run the source project locally.
@@ -276,34 +280,35 @@ The chatbot accepts natural-language requests supported by the rules and pattern
 
 ### 9.1 Sample location records
 
-| Location ID | Location name | City | Type | Restriction |
-|---|---|---|---|---|
-| L001 | Palace Grounds | Bangalore | Outdoor | Noise restrictions after 10 PM |
-| L002 | Heritage Villa | Mysore | Indoor | No structural modifications |
-| L003 | Riverside Park | Bangalore | Outdoor | Environmental clearance required |
-| L004 | Old Fort | Mysore | Historical | No heavy equipment |
-| L005 | City Studio | Bangalore | Studio | Maximum 50 people |
+| Location ID | Location name  | City      | Type       | Restriction                      |
+| ----------- | -------------- | --------- | ---------- | -------------------------------- |
+| L001        | Palace Grounds | Bangalore | Outdoor    | Noise restrictions after 10 PM   |
+| L002        | Heritage Villa | Mysore    | Indoor     | No structural modifications      |
+| L003        | Riverside Park | Bangalore | Outdoor    | Environmental clearance required |
+| L004        | Old Fort       | Mysore    | Historical | No heavy equipment               |
+| L005        | City Studio    | Bangalore | Studio     | Maximum 50 people                |
 
 These are synthetic records for academic demonstration, not verified real-world venues.
 
 ### 9.2 Example chatbot inputs and expected behaviour
 
-| Example input | Expected behaviour |
-|---|---|
-| `Show me locations in Bangalore` | Displays matching Bangalore locations, such as L001, L003, and L005. |
-| `Check permit status for location L001` | Displays the permit record/status for L001. |
-| `What are the restrictions for location L001?` | Displays the restriction recorded for Palace Grounds. |
+| Example input                                      | Expected behaviour                                                                                         |
+| -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `Show me locations in Bangalore`                 | Displays matching Bangalore locations, such as L001, L003, and L005.                                       |
+| `Check permit status for location L001`          | Displays the permit record/status for L001.                                                                |
+| `What are the restrictions for location L001?`   | Displays the restriction recorded for Palace Grounds.                                                      |
 | `Is location L001 available on 25 January 2027?` | Checks the booking records for L001 on the requested date and reports availability or an existing booking. |
-| `Book location L003 on 26 January 2027` | Validates location, date, permit, and availability; if valid, asks for confirmation. |
-| `Yes` | Confirms a pending chatbot booking when confirmation was requested. |
-| `No` | Cancels the pending chatbot booking; no booking is created. |
-| `Show booking history` | Displays booking records stored in SQLite. |
+| `Book location L003 on 26 January 2027`          | Validates location, date, permit, and availability; if valid, asks for confirmation.                       |
+| `Yes`                                            | Confirms a pending chatbot booking when confirmation was requested.                                        |
+| `No`                                             | Cancels the pending chatbot booking; no booking is created.                                                |
+| `Show booking history`                           | Displays booking records stored in SQLite.                                                                 |
 
 Actual outputs depend on the current database contents. A location already booked for a date will be reported as unavailable for that date.
 
 ### 9.3 Booking validation
 
 Before creating a chatbot booking, the backend checks:
+
 1. Whether the requested date is valid and can be interpreted.
 2. Whether the location ID exists.
 3. Whether the location is already booked for that date.
@@ -322,11 +327,13 @@ Automated unit tests and manual Streamlit scenarios are separate forms of verifi
 Run from the project root:
 
 **Linux**
+
 ```bash
 python3 -m unittest discover -s tests -v
 ```
 
 **Windows**
+
 ```powershell
 python -m unittest discover -s tests -v
 ```
@@ -334,6 +341,7 @@ python -m unittest discover -s tests -v
 **Observed result:** The team ran the test command in the Prayogshala Linux environment. The terminal output showed **11 tests run and all 11 passed (`OK`)**.
 
 The executed tests covered:
+
 - Intent detection for availability, booking, booking history, permit, and restrictions.
 - Location ID extraction, including an invalid location ID.
 - Unknown-intent handling.
@@ -344,6 +352,7 @@ Re-run the tests against the exact final commit before submission. If the test c
 ### 10.2 Manual application tests
 
 Manual scenarios were executed through the Streamlit chatbot. They included:
+
 - Location discovery by city.
 - Permit status lookup.
 - Location restriction lookup.
@@ -373,30 +382,31 @@ The detailed test cases, expected results, observed results, and evidence are ma
 
 The project is developed by the following Group 72 members:
 
-| Team member | Registration number |
-|---|---|
-| Karthik S Kashyap | 2025AA05388 |
-| Rahul L Shinde | 2025AB05058 |
-| Viswanatha Reddy M | 2025AA05375 |
-| Ashay Viju Gund | 2024AD05480 |
+| Team member        | Registration number |
+| ------------------ | ------------------- |
+| Karthik S Kashyap  | 2025AA05388         |
+| Rahul L Shinde     | 2025AB05058         |
+| Viswanatha Reddy M | 2025AA05375         |
+| Ashay Viju Gund    | 2024AD05480         |
 
 **Module ownership and individual contributions:** The detailed allocation of modules, work performed, testing responsibilities, and demonstration responsibilities is maintained in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md).
 
 ## 13. Project documentation and evidence
 
-| File or folder | Purpose |
-|---|---|
-| `report/` | Final Phase I report in DOCX & PDF format. |
-| `docs/ARCHITECTURE.md` | Detailed architecture description. |
-| `docs/architecture.png` | Architecture flow diagram. |
-| `docs/TEST_MATRIX.md` | Manual test cases and observed results. |
-| `evidence/` | Streamlit screenshots and conversation transcripts. |
-| `CONTRIBUTIONS.md` | Team ownership and individual contribution record. |
-| `STREAM_LINK.txt` | Demonstration video link. |
+| File or folder            | Purpose                                             |
+| ------------------------- | --------------------------------------------------- |
+| `report/`               | Final Phase I report in DOCX & PDF format.          |
+| `docs/ARCHITECTURE.md`  | Detailed architecture description.                  |
+| `docs/architecture.png` | Architecture flow diagram.                          |
+| `docs/TEST_MATRIX.md`   | Manual test cases and observed results.             |
+| `evidence/`             | Streamlit screenshots and conversation transcripts. |
+| `CONTRIBUTIONS.md`      | Team ownership and individual contribution record.  |
+| `STREAM_LINK.txt`       | Demonstration video link.                           |
 
 ## 14. Future enhancements
 
 Possible extensions beyond the current prototype include:
+
 - Integrating an LLM for more flexible natural-language understanding.
 - Connecting to verified permit-authority data sources where access is available.
 - Integrating real venue calendars and booking services.
@@ -409,6 +419,6 @@ These are proposed enhancements, not functionality currently implemented.
 
 ---
 
-**Project:** Film-Production Location and Permit Coordination Assistant  
-**Group:** 72  
+**Project:** Film-Production Location and Permit Coordination Assistant
+**Group:** 72
 **Programme:** BITS Pilani WILP

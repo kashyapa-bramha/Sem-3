@@ -11,4 +11,4 @@ Project: Film-Production Location and Permit Coordination Assistant
 
 Further commit evidence is shown in the below screenshot
 
-![1796985113370](image/CONTRIBUTIONS/1796985113370.png)
+![1796985113370](evidence/screenshots/1796985113370.png)

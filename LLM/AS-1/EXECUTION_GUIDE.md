@@ -1,6 +1,6 @@
 # Execution Guide: running Assignment 1B from the beginning
 
-This guide takes you from an empty kernel to a fully executed notebook and a validated set of deliverables. Follow the steps in order. Every step says **what to run**, **what you should see** and **what to do if you do not**.
+This guide covers both a full execution from a fresh kernel and the specific recovery path for restarting the kernel and resuming at Part C.3. Follow the relevant path in order. Every step says **what to run**, **what you should see** and **what to do if you do not**.
 
 Values marked *(recorded run)* are what the author's run produced on an NVIDIA RTX 3500 Ada Laptop GPU (12 GB). Counts, parameter numbers and file sizes should match exactly; losses should match to about two decimals; **timings and tokens-per-second will differ** because laptop GPUs change their clock speed (the same measurement varied by factors of 1.1 to 4.7 between repeats in our runs).
 
@@ -8,7 +8,7 @@ Values marked *(recorded run)* are what the author's run produced on an NVIDIA R
 >
 > - Complete and executed: Part A (A.1, A.2), B.1, B.2, C.1, C.2.
 > - **B.3** (baseline vs fine-tuned): the generation and descriptive cells and `src/evaluation.py` exist, but the comparison table, the qualitative review and the conclusion are **not written**, and the generation cells have **not completed end to end yet** (the first attempt was interrupted). Expect to run them for the first time.
-> - **C.3** (4-bit quantization and cost): the cells and `src/quantization.py` exist, but the benchmark run was stopped before it saved anything, so there are **no results, no cost table and no recommendation yet**.
+> - **C.3** (4-bit quantization and cost): the C.3 cells and `src/quantization.py` exist. A previous run has produced saved benchmark artifacts, but the current attempt stopped in the isolated phase with `AssertionError: another model is still on the GPU`. The recovery procedure in Section 3.1 explains how to restart the kernel and rerun C.3 without repeating Parts A, B, C.1 or C.2. Re-check the saved files and observations after the new run; do not assume old metrics describe the latest run.
 > - **Optional extension**: not implemented.
 
 ---
@@ -119,9 +119,141 @@ Run the cells **top to bottom, one section at a time**: read the cell, run it, c
 
 Rules that save time:
 
-- Later sections reuse names created by earlier cells (`config`, `pd`, `display`, `modeling`, `json`). If you **restart the kernel** in the middle, first re-run the **0. Setup** cell, the first code cell of A.1 (it imports pandas), and the first code cell of B.1 (it imports `modeling`, `json`, `asdict`), then continue with your section.
-- The heavy sections free their models at the end. If a cell fails after loading a model, **restart the kernel** before retrying, so the GPU memory is released.
+- Later sections reuse names created by earlier cells (`config`, `pd`, `display`, `modeling`, `json`). A kernel restart clears all notebook variables and imported modules. For a **full run**, follow the section order in this guide. For the **C.3 recovery run**, use the exact restart sequence in Section 3.1; do not rerun Parts A, B, C.1 or C.2.
+- The heavy sections should release their models when finished. If a cell fails after loading a model, **restart the kernel** before retrying, so model references and CUDA allocations are cleared.
 - Do not edit `Assignment_1B.ipynb` from outside VS Code (a script, another editor) while it is open. VS Code can overwrite the file with its own copy and silently discard stored outputs.
+
+
+### 3.1 Recovery procedure: restart the kernel and resume at C.3
+
+Use this procedure when the C.3 isolated-phase cell fails with:
+
+```text
+AssertionError: another model is still on the GPU
+```
+
+A kernel restart clears Python model references and CUDA allocations owned by the notebook. You do **not** need to rerun the earlier experiments because their required outputs are saved on disk. You must, however, re-register the embedded modules and reinitialize the project environment because the restart clears imports and variables.
+
+**Before restarting**
+1. Save the notebook (`Ctrl+S`).
+2. Do not delete the existing C.3 output files. The fresh run may replace them when `FORCE_RERUN_C3 = True`.
+3. In VS Code, choose **Restart Kernel** from the notebook toolbar and confirm.
+
+#### Recovery run — exact cells to execute
+
+Run only the following cells, in this order. Cell numbers refer to the current merged notebook version; identify each cell by its comment as well, because cell numbers can change if the notebook is edited.
+
+**Stage 1 — Register the notebook package and embedded modules**
+
+Run cell 1, then the following embedded-module cells in ascending order:
+
+| Cell | Identify by the exact comment / first line |
+|---:|---|
+| 1 | `Register the notebook's components as a package for imports and reloads.` |
+| 3 | `%%embedded_module __init__` |
+| 5 | `%%embedded_module config` |
+| 7 | `%%embedded_module hf_runtime` |
+| 9 | `%%embedded_module data_collection` |
+| 11 | `%%embedded_module data_cleaning` |
+| 13 | `%%embedded_module hardware` |
+| 15 | `%%embedded_module model_selection` |
+| 17 | `%%embedded_module modeling` |
+| 19 | `%%embedded_module prompts` |
+| 21 | `%%embedded_module dataset_creation` |
+| 23 | `%%embedded_module fine_tuning` |
+| 25 | `%%embedded_module evaluation` |
+| 27 | `%%embedded_module benchmarking` |
+| 29 | `%%embedded_module speculative` |
+| 31 | `%%embedded_module quantization` |
+
+Execute the cells in this table even if you are resuming only C.3. They register the Python modules used by the C.3 cells. Do not run the Markdown cells between them.
+
+**Stage 2 — Run Part 0 / Setup**
+
+Execute the three code cells under `## 0. Setup`, in order:
+
+| Cell | Identify by the code/comment |
+|---:|---|
+| 36 | `# Works whether the working directory is AS-1 or AS-1/notebooks.` |
+| 37 | `import importlib.util` and the Python/dependency checks |
+| 38 | `# Hugging Face Online / Offline Execution Initialization` |
+
+Check the output from cell 38. It should report the selected Hugging Face execution mode and whether the required local model cache is available. Do not silently switch modes or ignore a missing model. For an offline run, both the target and draft models must be present in the local cache.
+
+**Stage 3 — Prepare the fixed C.3 prompts**
+
+Execute cell 89, identified by:
+
+```python
+# The fixed benchmark prompts: generated from the cleaned corpus (seed 42) and stored in a file.
+```
+
+This cell prepares or loads the ten fixed domain prompts and performs the prompt-file checks. Confirm that ten prompts are available before continuing.
+
+**Stage 4 — Verify GPU memory**
+
+Execute cell 90, identified by:
+
+```python
+# GPU memory verification cell
+```
+
+Confirm that CUDA is available and BF16 is supported. Immediately before the isolated benchmark, allocated GPU memory must be below **0.05 GiB** (approximately 51 MiB). If it is higher, do not continue: check `nvidia-smi` for another Python process or application using the GPU. Close that process and restart the notebook kernel again if necessary.
+
+**Stage 5 — Run the isolated phase**
+
+Execute cell 91, identified by:
+
+```python
+# Isolated phase: each configuration alone on the GPU -> load time, weight memory, peak VRAM, outputs.
+```
+
+Set/keep `FORCE_RERUN_C3 = True` in the C.3 execution-control cell used by this notebook. This requests a fresh benchmark rather than reusing saved C.3 results. The isolated phase tests:
+- BF16 baseline;
+- 4-bit NF4;
+- 4-bit NF4 + speculative decoding.
+
+Each configuration is measured separately for model load time, weight memory, peak VRAM and generated outputs. Allow the cell to finish; do not interrupt it or start another GPU workload.
+
+**Stage 6 — Complete the remaining C.3 cells**
+
+After cell 91 completes successfully, execute the remaining cells in order:
+
+| Cell | Identify by the exact comment / heading | Purpose |
+|---:|---|---|
+| 92 | `# Timing phase: all models resident, configurations interleaved and rotated for every prompt, 3 repeats.` | Interleaved throughput and latency measurements. |
+| 93 | `# The comparison table, per-prompt throughput and run-to-run spread.` | Comparison table and per-prompt metrics. |
+| 94 | `# Output quality: compare the answers of the three configurations on the same prompts.` | Quality comparison using the same prompts. |
+| 95 | `### C.3 Observations and Recommendation` | Markdown section; read and update the observations to match the latest results. |
+| 96 | `# C.3 - Final benchmark observations and deployment recommendation` | Cost calculation and deployment recommendation. |
+| 97 | `## Final Validation & Reproducibility Checks` | Markdown heading. |
+| 98 | `# FINAL VALIDATION: C.3 Benchmark Results and Submission Artifacts` | Final C.3 artifact and reproducibility checks. |
+
+Cells 95 and 97 are Markdown cells; they do not need to be executed. Review them and execute the code cells around them. If your notebook version numbers differ, use the comments/headings in the second column to identify the correct cells.
+
+**Do not rerun these sections after the restart:**
+- Part A.1 — Domain data collection and cleaning;
+- Part A.2 — Baseline model output;
+- Part B.1 — Instruction dataset;
+- Part B.2 — QLoRA fine-tuning;
+- Part B.3 — Baseline vs fine-tuned evaluation;
+- Part C.1 — Decoding strategies;
+- Part C.2 — Speculative decoding.
+
+Their generated files and results are persisted on disk. Rerun them only if their source data, configuration, code or outputs have changed or are missing.
+
+#### Expected C.3 output files
+
+After a successful run, verify the files under `outputs/quantization/`, including:
+
+- `quantization_benchmark.json`
+- `comparison_table.csv`
+- `comparison_table.md`
+- `per_prompt_results.csv`
+
+The JSON should contain the model/draft identifiers, quantization configuration, strategy, prompt-file reference and hash, GPU information, isolated measurements and timing records. The timing phase in this notebook stores one record per prompt/configuration with three repeat measurements inside each record; for ten prompts and three configurations, expect **30 records**, each with three latency samples (90 individual timed samples).
+
+If the new run fails, do not set `FORCE_RERUN_C3 = False` merely to bypass the failed run. Fix the error, restart the kernel, repeat this recovery sequence and complete the benchmark before relying on its tables or recommendation.
 
 ### A.1 Domain data collection and cleaning (8 code cells)
 
@@ -297,7 +429,7 @@ Search the notebook for the words `Pending` and `Not implemented`; they should a
 
 ## 5. Export
 
-After a complete, error-free run:
+After a complete, error-free run (including the refreshed C.3 isolated phase, timing phase, comparison and final validation):
 
 ```powershell
 python -m jupyter nbconvert --to html notebooks\Assignment_1B.ipynb --output-dir outputs\reports

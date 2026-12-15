@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-09T08:38:58+00:00",
+  "created_utc": "2026-12-15T16:46:43+00:00",
   "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
   "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
   "adapter": "models\\adapters\\software_design_qlora",
@@ -40,7 +40,7 @@
         "input_tokens": 27,
         "output_tokens": 300,
         "finish_reason": "length",
-        "generation_time_s": 37.56,
+        "generation_time_s": 32.49,
         "peak_allocated_gib": 4.853
       },
       {
@@ -51,7 +51,7 @@
         "input_tokens": 27,
         "output_tokens": 300,
         "finish_reason": "length",
-        "generation_time_s": 41.12,
+        "generation_time_s": 32.23,
         "peak_allocated_gib": 4.853
       },
       {
@@ -62,7 +62,7 @@
         "input_tokens": 38,
         "output_tokens": 300,
         "finish_reason": "length",
-        "generation_time_s": 33.77,
+        "generation_time_s": 41.82,
         "peak_allocated_gib": 4.853
       }
     ],
@@ -75,7 +75,7 @@
         "input_tokens": 27,
         "output_tokens": 649,
         "finish_reason": "eos",
-        "generation_time_s": 115.71,
+        "generation_time_s": 80.16,
         "peak_allocated_gib": 4.868
       },
       {
@@ -86,7 +86,7 @@
         "input_tokens": 27,
         "output_tokens": 488,
         "finish_reason": "eos",
-        "generation_time_s": 142.02,
+        "generation_time_s": 47.07,
         "peak_allocated_gib": 4.861
       },
       {
@@ -97,7 +97,7 @@
         "input_tokens": 38,
         "output_tokens": 469,
         "finish_reason": "eos",
-        "generation_time_s": 107.05,
+        "generation_time_s": 50.47,
         "peak_allocated_gib": 4.861
       }
     ]

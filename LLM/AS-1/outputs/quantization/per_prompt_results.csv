@@ -5,26 +5,26 @@ Q01,bf16,"In software engineering, the terms ""rigidity,"" ""fragility,"" and ""
    - **Definition**: Rigidity refers to the tendency of a software design to resist changes or modifications. It means that the design is inflexible and does not easily adapt to new requirements or changes in the environment.
    - **Symptoms**: 
      - **Inability to scale**: The software may struggle to handle increased load or additional features.
-     - **Difficulty in updating**: Changes to the software are difficult or impossible to implement without significant",27,150,length,10.523730900000373,10.413663799998176,11.751199699996505,"[10.5237, 10.4137, 11.7512]",True
+     - **Difficulty in updating**: Changes to the software are difficult or impossible to implement without significant",27,150,length,10.610657500001253,9.291107199998805,10.691163299998152,"[10.6912, 10.6107, 9.2911]",True
 Q01,nf4,"In software engineering, the terms ""rigidity,"" ""fragility,"" and ""immobility"" are often used to describe the symptoms of a degraded software design. These terms help identify issues that can lead to poor user experience, performance problems, and maintenance challenges. Let's break down each term:
 
 1. **Rigidity**:
    - **Definition**: Rigidity refers to the inability of a system to change or adapt to new requirements or conditions. It is a symptom of a design that is too rigid, meaning it is not flexible enough to accommodate changes or new features.
    - **Symptoms**: 
-     - **User Experience**: The system may not be able to respond quickly to user input or changes, leading to a frustrating or",27,150,length,13.527186800005438,13.203930300005595,16.800146199995652,"[13.2039, 16.8001, 13.5272]",True
+     - **User Experience**: The system may not be able to respond quickly to user input or changes, leading to a frustrating or",27,150,length,12.858318400001735,12.112458200004767,12.986703700007638,"[12.1125, 12.9867, 12.8583]",True
 Q01,nf4_spec,"In software engineering, the terms ""rigidity,"" ""fragility,"" and ""immobility"" are often used to describe the symptoms of a degraded software design. These terms help identify issues that can lead to poor user experience, performance problems, and maintenance challenges. Let's break down each term:
 
 1. **Rigidity**:
    - **Definition**: Rigidity refers to the inability of a system to change or adapt to new requirements or conditions. It is a symptom of a design that is too rigid, meaning it is not flexible enough to accommodate changes or new features.
    - **Symptoms**: 
-     - **User Experience**: The system may not be able to respond quickly to user input or changes, leading to a frustrating or",27,150,length,14.71241220000229,13.473912599998584,14.977352699999756,"[14.7124, 14.9774, 13.4739]",True
+     - **User Experience**: The system may not be able to respond quickly to user input or changes, leading to a frustrating or",27,150,length,14.15846259999671,12.571069500001613,14.317508899999666,"[14.3175, 12.5711, 14.1585]",True
 Q02,bf16,"The Liskov Substitution Principle (LSP) is a principle in object-oriented programming that requires that objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the program. This means that if a subclass is used in place of its superclass, the program should behave the same way as if the superclass had been used.
 
 Here are the key points about the Liskov Substitution Principle:
 
 1. **Subclass Must Be Substitutable**: The subclass must be able to replace the superclass in the program without causing any runtime errors. This means that the behavior of the program should not change when a subclass is used instead of its superclass.
 
-2. **No Runtime Errors**: The program should not throw any exceptions or",23,150,length,11.338259600001038,10.945960999997624,12.278167099997518,"[10.946, 11.3383, 12.2782]",True
+2. **No Runtime Errors**: The program should not throw any exceptions or",23,150,length,9.669324699993012,9.552202500010026,9.936253599997144,"[9.5522, 9.9363, 9.6693]",True
 Q02,nf4,"The Liskov Substitution Principle (LSP) is a software design principle that states that objects of a superclass should be replaceable with objects of its subclasses without altering the correctness of the system. This principle is closely related to the Dependency Inversion Principle (DIP) and is often used in object-oriented programming to ensure that objects can be replaced by their subclasses without changing the rest of the system.
 
 When inheritance is used, the Liskov Substitution Principle requires that:
@@ -35,17 +35,17 @@ When inheritance is used, the Liskov Substitution Principle requires that:
 
 3. Subclasses must not introduce new behavior that the superclass does not have.
 
-4. Subclasses must",23,150,length,13.952748700001393,13.695685499995307,19.248215899999195,"[13.9527, 13.6957, 19.2482]",True
+4. Subclasses must",23,150,length,12.160555399997975,11.63354260000051,12.32007769998745,"[12.1606, 11.6335, 12.3201]",True
 Q02,nf4_spec,"The Liskov Substitution Principle (LSP) is a software design principle that states that objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the system. This principle is closely related to the Dependency Inversion Principle (DIP) and is part of the SOLID principles in object-oriented design.
 
 When inheritance is used, the Liskov Substitution Principle requires that:
 
 1. **Subclasses must be able to replace their superclass in any context.** This means that a subclass should be able to perform the same operations as the superclass.
 
-2. **Subclasses should be able to replace their superclass in any context.** This means that a subclass should be able to replace a superclass in any part of",23,150,length,13.429408399999375,12.749780900005135,18.45309819999966,"[18.4531, 12.7498, 13.4294]",True
+2. **Subclasses should be able to replace their superclass in any context.** This means that a subclass should be able to replace a superclass in any part of",23,150,length,12.163424600003054,11.252095200004987,15.040884799993364,"[12.1634, 11.2521, 15.0409]",True
 Q03,bf16,"The Pipes and Filters pattern and the Blackboard pattern are both design patterns that are used to handle data flow in software systems. However, they are used in different contexts and have different strengths and weaknesses.
 
-The Pipes and Filters pattern is used to handle data flow in a pipeline-like manner. It is often used in situations where data needs to be processed in a series of steps, and each step in the pipeline can modify the data in some way. The pattern is particularly useful when the data needs to be processed in a specific order, and each step in the pipeline can be executed independently of the others. The Pipes and Filters pattern is often used in situations where the data needs to be processed in a specific order, and each step in the pipeline can be",28,150,length,10.383474599999317,9.996895300006145,13.051508299999114,"[13.0515, 10.3835, 9.9969]",True
+The Pipes and Filters pattern is used to handle data flow in a pipeline-like manner. It is often used in situations where data needs to be processed in a series of steps, and each step in the pipeline can modify the data in some way. The pattern is particularly useful when the data needs to be processed in a specific order, and each step in the pipeline can be executed independently of the others. The Pipes and Filters pattern is often used in situations where the data needs to be processed in a specific order, and each step in the pipeline can be",28,150,length,9.542785899990122,9.414587099992787,10.774940200004494,"[9.4146, 10.7749, 9.5428]",True
 Q03,nf4,"The Pipes and Filters pattern and the Blackboard pattern are both design patterns that are used to handle asynchronous and event-driven systems. However, they serve different purposes and are suited to different types of problems.
 
 ### Pipes and Filters Pattern
@@ -55,7 +55,7 @@ The Pipes and Filters pattern is used to handle asynchronous and event-driven sy
 
 **Suitable Problems:**
 - **Asynchronous Processing:** When you need to process data in a sequence where each step depends on the output of the previous step.
-- **Event-Driven Systems:** When you need to handle events",28,150,length,14.751287300001422,14.06220729999768,17.931230800000776,"[17.9312, 14.7513, 14.0622]",True
+- **Event-Driven Systems:** When you need to handle events",28,150,length,11.379490799998166,11.313251100000343,12.879046100002597,"[11.3795, 11.3133, 12.879]",True
 Q03,nf4_spec,"The Pipes and Filters pattern and the Blackboard pattern are both design patterns that are used to handle asynchronous and event-driven systems. However, they serve different purposes and are suited to different types of problems.
 
 ### Pipes and Filters Pattern
@@ -64,12 +64,12 @@ Q03,nf4_spec,"The Pipes and Filters pattern and the Blackboard pattern are both 
 The Pipes and Filters pattern is used to handle asynchronous and event-driven systems. It is particularly useful when dealing with a large number of asynchronous events or when you need to process events in a specific order or sequence.
 
 **Problem Suitability:**
-1. **Event Processing:** When you need to process a large number of asynchronous events in a specific order or sequence. For example, in a web application where you need to process user actions in a specific order (e.g., login, then logout, then",28,150,length,15.418263699997624,14.309053999997559,17.816409699997166,"[17.8164, 15.4183, 14.3091]",True
+1. **Event Processing:** When you need to process a large number of asynchronous events in a specific order or sequence. For example, in a web application where you need to process user actions in a specific order (e.g., login, then logout, then",28,150,length,12.131123099999968,11.775145300009171,12.214962800004287,"[12.1311, 12.215, 11.7751]",True
 Q04,bf16,"The Proxy pattern is a design pattern that provides a surrogate or placeholder for another object to control access to it. It is used to control access to a real object, such as a resource or a system, by providing a way to intercept and modify the behavior of the real object. The proxy pattern can be used to add functionality to the real object, such as logging, caching, or security checks.
 
 The proxy pattern works by creating a new object that acts as a wrapper for the real object. The proxy object can intercept and modify the behavior of the real object, such as by adding or removing methods, or by caching the results of method calls. The proxy object can also provide additional functionality, such as logging or security checks.
 
-One of the main",23,150,length,10.49006830000144,9.863283999999112,11.068339400000696,"[11.0683, 10.4901, 9.8633]",True
+One of the main",23,150,length,9.083207000003313,8.992739199995412,9.617262799991295,"[9.6173, 9.0832, 8.9927]",True
 Q04,nf4,"The Proxy pattern is a design pattern that provides a surrogate or placeholder for another object. It allows you to control the behavior of the surrogate object, such as adding additional functionality or modifying the behavior of the original object. The surrogate object is called a proxy, and it acts as a mediator between the client and the original object.
 
 The Proxy pattern can provide several extra functionalities, such as:
@@ -78,7 +78,7 @@ The Proxy pattern can provide several extra functionalities, such as:
 
 2. Logging: The proxy can log all the interactions between the client and the original object, providing a record of all the actions that were performed.
 
-3.",23,150,length,13.123969799999031,12.744416199995612,15.885452499998792,"[15.8855, 12.7444, 13.124]",True
+3.",23,150,length,12.151633100002073,11.752061499995762,12.499060400004964,"[11.7521, 12.1516, 12.4991]",True
 Q04,nf4_spec,"The Proxy pattern is a design pattern that provides a surrogate or placeholder for another object. It allows you to control the behavior of the surrogate object, such as adding additional functionality or modifying the behavior of the original object. The surrogate object is called a proxy, and it acts as a mediator between the client and the original object.
 
 The Proxy pattern can provide several extra functionalities, such as:
@@ -87,27 +87,27 @@ The Proxy pattern can provide several extra functionalities, such as:
 
 2. Logging: The proxy can log all the interactions between the client and the original object, providing a record of all the actions that were performed.
 
-3. Caching: The proxy can cache the results of",23,150,length,15.20725179999863,14.960247100003471,17.610722699995677,"[15.2073, 14.9602, 17.6107]",True
+3. Caching: The proxy can cache the results of",23,150,length,13.019938500001444,12.119690099993022,15.375534099992365,"[13.0199, 15.3755, 12.1197]",True
 Q05,bf16,"The scope of a layered pattern is crucial for determining whether it delivers its maintainability benefit. A layered pattern is a design pattern that organizes a system into layers, each with a specific responsibility and scope. The scope of a layer refers to the part of the system that it is responsible for managing. A well-defined scope ensures that each layer is responsible for a specific part of the system, which helps to maintain the integrity and consistency of the system.
 
-When a layer has a well-defined scope, it becomes easier to understand and maintain. Each layer is responsible for a specific part of the system, and changes to one layer do not affect the other layers. This makes it easier to identify and fix bugs, as changes to one layer do not require changes",26,150,length,11.81209300000046,9.939115000001038,12.666467900002317,"[9.9391, 11.8121, 12.6665]",True
-Q05,nf4,"The scope of a layered pattern is crucial because it determines how deeply and broadly the pattern can be applied. A well-defined scope ensures that the benefits of the pattern are maximized and that the pattern can be applied consistently across different parts of the system. This consistency and broad applicability are essential for delivering the maintainability benefit of the pattern. Without a clear scope, the benefits of the pattern might be limited to a specific part of the system, leading to inefficiencies and potential inconsistencies. Therefore, a well-defined scope helps in creating a more robust and maintainable system.",26,115,eos,10.02849040000001,9.637299499998335,10.220197200003895,"[10.2202, 9.6373, 10.0285]",True
-Q05,nf4_spec,"The scope of a layered pattern is crucial because it determines how deeply and broadly the pattern can be applied. A well-defined scope ensures that the benefits of the pattern are maximized and that the pattern can be applied consistently across different parts of the system. This consistency and broad applicability are essential for delivering the maintainability benefit of the pattern. Without a clear scope, the benefits of the pattern might be limited to a specific part of the system, leading to inefficiencies and potential inconsistencies. Therefore, a well-defined scope helps in creating a more robust and maintainable system.",26,115,eos,14.054477999998198,10.726716499993927,15.008023900001717,"[10.7267, 14.0545, 15.008]",True
+When a layer has a well-defined scope, it becomes easier to understand and maintain. Each layer is responsible for a specific part of the system, and changes to one layer do not affect the other layers. This makes it easier to identify and fix bugs, as changes to one layer do not require changes",26,150,length,9.326902999993763,9.125219499997911,9.892794400002458,"[9.1252, 9.3269, 9.8928]",True
+Q05,nf4,"The scope of a layered pattern is crucial because it determines how deeply and broadly the pattern can be applied. A well-defined scope ensures that the benefits of the pattern are maximized and that the pattern can be applied consistently across different parts of the system. This consistency and broad applicability are essential for delivering the maintainability benefit of the pattern. Without a clear scope, the benefits of the pattern might be limited to a specific part of the system, leading to inefficiencies and potential inconsistencies. Therefore, a well-defined scope helps in creating a more robust and maintainable system.",26,115,eos,9.31399509999028,8.49572469999839,9.415683700004593,"[9.4157, 8.4957, 9.314]",True
+Q05,nf4_spec,"The scope of a layered pattern is crucial because it determines how deeply and broadly the pattern can be applied. A well-defined scope ensures that the benefits of the pattern are maximized and that the pattern can be applied consistently across different parts of the system. This consistency and broad applicability are essential for delivering the maintainability benefit of the pattern. Without a clear scope, the benefits of the pattern might be limited to a specific part of the system, leading to inefficiencies and potential inconsistencies. Therefore, a well-defined scope helps in creating a more robust and maintainable system.",26,115,eos,10.127063899999484,9.848469700009446,11.076687199994922,"[11.0767, 10.1271, 9.8485]",True
 Q06,bf16,"An architectural tactic is a specific approach or strategy used in the design and implementation of an architectural pattern or framework. It is a particular way of applying a pattern or framework to a specific problem or scenario. Tactics are often used to address specific challenges or requirements that arise during the design and implementation of a system.
 
 Tactics are closely related to patterns and frameworks, as they are often used to implement and apply patterns and frameworks. Patterns are reusable solutions to common problems, while frameworks provide a set of tools and infrastructure to build software systems. Tactics are specific ways of applying these patterns and frameworks to a particular problem or scenario.
 
-For example, the Singleton pattern is a common architectural pattern that ensures a class has only one instance and provides a global point of access to",20,150,length,10.505345099998522,10.426133499997377,17.568694100002176,"[10.4261, 10.5053, 17.5687]",True
+For example, the Singleton pattern is a common architectural pattern that ensures a class has only one instance and provides a global point of access to",20,150,length,9.030428900005063,8.780527900002198,9.778589000008651,"[9.7786, 9.0304, 8.7805]",True
 Q06,nf4,"In the field of software architecture, an architectural tactic is a specific approach or strategy used to address a particular design challenge or problem. It is a more specific and targeted solution compared to architectural patterns, which are more general and reusable solutions. Tactics are often used to implement patterns or frameworks, but they can also be used independently to solve specific problems.
 
 Architectural patterns are well-defined solutions that can be applied to a wide range of problems. They are designed to be flexible and reusable, and they can be used as a starting point for designing a system. However, they may not always be the best solution for a specific problem, and in such cases, tactics can be used to adapt the pattern to the specific problem.
 
-Frameworks are collections of best practices",20,150,length,13.00461820000055,12.608654199997545,14.53044169999339,"[13.0046, 12.6087, 14.5304]",True
+Frameworks are collections of best practices",20,150,length,11.781178999997792,10.962706399994204,12.954287800006568,"[12.9543, 11.7812, 10.9627]",True
 Q06,nf4_spec,"In the field of software architecture, an architectural tactic is a specific approach or strategy used to address a particular design challenge or problem. It is a more specific and targeted solution compared to architectural patterns, which are more general and reusable solutions. Tactics are often used to implement patterns or frameworks, but they can also be used independently to solve specific problems.
 
 Architectural patterns are well-defined solutions that can be reused across different projects and domains. They provide a blueprint for designing and implementing certain architectural components or features. For example, the Singleton pattern is a well-known architectural pattern that ensures a class has only one instance and provides a global point of access to it.
 
-Frameworks, on the other hand, are collections of libraries, tools, and best practices that can",20,150,length,14.646832899998117,14.546720500002266,14.665190899999288,"[14.6652, 14.5467, 14.6468]",True
+Frameworks, on the other hand, are collections of libraries, tools, and best practices that can",20,150,length,12.377122399993823,11.249714199992013,12.387533200002508,"[12.3771, 12.3875, 11.2497]",True
 Q07,bf16,"When describing quality requirements, the following scenarios are usually distinguished:
 
 1. **Functional Requirements**: These are the specific features and capabilities that a product or service must have to meet the needs of its intended users. They are typically defined in terms of what the product or service should do.
@@ -116,7 +116,7 @@ Q07,bf16,"When describing quality requirements, the following scenarios are usua
 
 3. **Operational Requirements**: These are the requirements that relate to how the product or service is to be used and operated. They include aspects such as ease of use, training requirements, and support services.
 
-4. **Environmental",20,150,length,11.470264200004749,11.122630799996841,12.054647400000249,"[12.0546, 11.1226, 11.4703]",True
+4. **Environmental",20,150,length,8.965769600006752,8.95580370000971,9.202955000000657,"[9.203, 8.9658, 8.9558]",True
 Q07,nf4,"When describing quality requirements, the following types of scenarios are usually distinguished:
 
 1. **Product Quality**: This refers to the characteristics and attributes of a product that meet the specified requirements. It includes features such as functionality, reliability, safety, and performance.
@@ -125,7 +125,7 @@ Q07,nf4,"When describing quality requirements, the following types of scenarios 
 
 3. **Service Quality**: This pertains to the quality of the services provided by an organization. It includes aspects such as customer satisfaction, responsiveness, and adaptability.
 
-4. **Environmental Quality**: This refers to the quality of the environment in which the product or service is produced or delivered. It includes aspects such",20,150,length,13.961675200000172,13.405948100000387,14.109016900001734,"[13.4059, 14.109, 13.9617]",True
+4. **Environmental Quality**: This refers to the quality of the environment in which the product or service is produced or delivered. It includes aspects such",20,150,length,11.660369800010812,11.39067090000026,12.929944299990893,"[11.6604, 12.9299, 11.3907]",True
 Q07,nf4_spec,"When describing quality requirements, the following types of scenarios are usually distinguished:
 
 1. **Product Quality**: This refers to the characteristics and attributes of a product that meet the specified requirements. It includes features such as functionality, reliability, safety, and performance.
@@ -134,28 +134,28 @@ Q07,nf4_spec,"When describing quality requirements, the following types of scena
 
 3. **Service Quality**: This refers to the quality of the services provided by an organization. It includes aspects such as customer satisfaction, responsiveness, and adaptability.
 
-4. **Environmental Quality**: This involves the quality of the environment in which the product or service is produced or delivered. It includes aspects such as sustainability",20,150,length,13.255788700000267,11.89324520000082,13.681591499997012,"[11.8932, 13.2558, 13.6816]",True
+4. **Environmental Quality**: This involves the quality of the environment in which the product or service is produced or delivered. It includes aspects such as sustainability",20,150,length,9.567373800004134,9.15606839999964,11.088269100000616,"[9.1561, 9.5674, 11.0883]",True
 Q08,bf16,"Testing a system that uses service-oriented architecture (SOA) can be more complex for several reasons:
 
 1. **Service Interoperability**: SOA relies on services that communicate with each other over a network. Testing these services requires ensuring that they can communicate correctly with each other, which can be challenging due to differences in protocols, data formats, and network configurations.
 
 2. **Service Dependencies**: Services in SOA are often dependent on other services. Testing these dependencies can be complex because you need to ensure that the services are available, functioning correctly, and that they are interacting as expected.
 
-3. **Service Fault Tolerance**: SOA systems are designed to handle failures gracefully. Testing for fault tolerance involves simulating failures in the system and ensuring that",21,150,length,12.043305999999575,11.19884699999966,12.32775959999708,"[11.1988, 12.3278, 12.0433]",True
+3. **Service Fault Tolerance**: SOA systems are designed to handle failures gracefully. Testing for fault tolerance involves simulating failures in the system and ensuring that",21,150,length,9.432611000011093,8.996075799994287,9.86125990000437,"[8.9961, 9.4326, 9.8613]",True
 Q08,nf4,"Testing a system that uses service-oriented architecture (SOA) can be more complex for several reasons:
 
 1. **Decoupling**: In SOA, services are designed to be loosely coupled, meaning they are independent and can be replaced or modified without affecting the rest of the system. This decoupling can make it difficult to test individual components in isolation.
 
 2. **Dependency Injection**: Services often depend on other services, and testing these dependencies can be challenging. For example, if a service depends on a database, testing the service without the database can be difficult.
 
-3. **Mocking and Stubbing**: Services are often mocked or stubbed during testing to simulate different scenarios. This can be complex because services are designed to work with real services",21,150,length,15.214823299997079,13.672679400006018,16.454260200000135,"[15.2148, 16.4543, 13.6727]",True
+3. **Mocking and Stubbing**: Services are often mocked or stubbed during testing to simulate different scenarios. This can be complex because services are designed to work with real services",21,150,length,12.568611499998951,11.993307099997764,12.81456650000473,"[12.5686, 11.9933, 12.8146]",True
 Q08,nf4_spec,"Testing a system that uses service-oriented architecture (SOA) can be more complex for several reasons:
 
 1. **Decoupling**: In SOA, services are designed to be loosely coupled, meaning they are independent and can be replaced or modified without affecting the rest of the system. This decoupling can make it difficult to test individual components in isolation.
 
 2. **Dependency Injection**: Services in SOA often rely on other services, which can lead to complex dependencies. Testing these dependencies can be challenging because you need to ensure that the correct services are being used and that they are functioning as expected.
 
-3. **Service Composition**: Services are often composed of other services, and testing these compositions can be complex. You need to ensure that the services",21,150,length,15.095523900003172,14.928229799996188,15.174031099995773,"[15.174, 14.9282, 15.0955]",True
+3. **Service Composition**: Services are often composed of other services, and testing these compositions can be complex. You need to ensure that the services",21,150,length,12.846057299990207,12.636357900002622,13.667916999998852,"[12.6364, 12.8461, 13.6679]",True
 Q09,bf16,"Essential complexity and accidental complexity are two distinct concepts in the field of software engineering and systems design. Understanding the difference between these two types of complexity is crucial for architects to design systems that are both efficient and maintainable.
 
 ### Essential Complexity
@@ -164,39 +164,39 @@ Essential complexity refers to the inherent complexity of a system that is neces
 
 ### Accidental Complexity
 
-Accidental complexity, on the other",24,150,length,12.24840380000387,12.1088591000007,15.488727600000857,"[12.1089, 15.4887, 12.2484]",True
+Accidental complexity, on the other",24,150,length,12.015239100001054,9.246297099991352,16.005654599997797,"[9.2463, 16.0057, 12.0152]",True
 Q09,nf4,"Essential complexity and accidental complexity are two distinct concepts in software engineering and architecture that architects must consider when designing systems.
 
 1. Essential Complexity:
 Essential complexity refers to the inherent complexity of a system that is necessary for its functionality. This complexity is intrinsic to the system and cannot be reduced without sacrificing some of its essential features or capabilities. It is a fundamental aspect of the system's design and is often considered a necessary evil. Architects should aim to minimize essential complexity by carefully designing the system to leverage existing technologies and best practices, rather than introducing unnecessary features or functionality.
 
 2. Accidental Complexity:
-Accidental complexity, on the other hand, refers to the complexity that is introduced as a result of design choices or implementation decisions that do not directly contribute to",24,150,length,16.317501999998058,13.707547300000442,20.982772600000317,"[13.7075, 20.9828, 16.3175]",True
+Accidental complexity, on the other hand, refers to the complexity that is introduced as a result of design choices or implementation decisions that do not directly contribute to",24,150,length,13.791596199997002,12.769825299998047,16.377040299994405,"[13.7916, 16.377, 12.7698]",True
 Q09,nf4_spec,"Essential complexity and accidental complexity are two distinct concepts in software engineering and architecture that architects must consider when designing systems.
 
 1. Essential Complexity:
 Essential complexity refers to the inherent complexity of a system that is necessary for its operation. This complexity is intrinsic to the system and cannot be reduced without fundamentally changing the system's design or functionality. It is the core complexity that is required for the system to perform its intended purpose. For example, a car engine is essential complexity because it is necessary for the car to function as a vehicle.
 
 2. Accidental Complexity:
-Accidental complexity, on the other hand, is the complexity that is introduced as a result of design choices or implementation decisions. This complexity is often unnecessary and can be reduced by making better design",24,150,length,20.512050700002874,18.361816600001475,22.77000229999976,"[20.5121, 22.77, 18.3618]",True
+Accidental complexity, on the other hand, is the complexity that is introduced as a result of design choices or implementation decisions. This complexity is often unnecessary and can be reduced by making better design",24,150,length,16.38849040000059,13.140608300003805,19.282104900004924,"[16.3885, 19.2821, 13.1406]",True
 Q10,bf16,"Designers should aim for low coupling between building blocks for several reasons:
 
 1. **Easier Maintenance and Updates**: Low coupling means that changes to one component do not affect others. This makes it easier to update or modify individual components without disrupting the entire system. This is crucial for maintaining and updating software or hardware systems over time.
 
 2. **Improved Resilience**: Components that are loosely coupled can better handle failures or changes. If one component fails, it can be isolated from the rest of the system, reducing the impact on the overall system.
 
-3. **Enhanced Flexibility**: Loose coupling allows for more flexibility in the design. Components can be replaced or modified without affecting the rest of the system. This is particularly important in dynamic environments where",19,150,length,11.842695300001651,11.517958100004762,12.844630199993844,"[11.518, 11.8427, 12.8446]",True
+3. **Enhanced Flexibility**: Loose coupling allows for more flexibility in the design. Components can be replaced or modified without affecting the rest of the system. This is particularly important in dynamic environments where",19,150,length,13.807341699997778,11.885767200001283,19.534655499999644,"[11.8858, 13.8073, 19.5347]",True
 Q10,nf4,"Designers should aim for low coupling between building blocks for several reasons:
 
 1. **Easier Maintenance and Updates**: Low coupling means that changes to one component do not affect the others. This makes it easier to update or maintain individual components without disrupting the entire system. This is crucial for maintaining a system's stability and performance over time.
 
 2. **Flexibility and Scalability**: Components that are loosely coupled can be easily replaced or modified without affecting the rest of the system. This flexibility is essential for scaling systems to meet changing needs or for integrating new features.
 
-3. **Reusability**: Loose coupling allows components to be reused in different contexts or with different systems. This is particularly useful in software development where components are often reused across different applications or",19,150,length,15.0528747999997,14.686307700001635,18.968964000006963,"[18.969, 14.6863, 15.0529]",True
+3. **Reusability**: Loose coupling allows components to be reused in different contexts or with different systems. This is particularly useful in software development where components are often reused across different applications or",19,150,length,18.810246399996686,13.38664680000511,19.732546700004605,"[13.3866, 18.8102, 19.7325]",True
 Q10,nf4_spec,"Designers should aim for low coupling between building blocks for several reasons:
 
 1. **Easier Maintenance and Updates**: Low coupling means that changes to one component do not affect the others. This makes it easier to update or maintain individual components without disrupting the entire system. This is crucial for maintaining a system's stability and performance over time.
 
 2. **Flexibility and Scalability**: Components that are loosely coupled can be easily replaced or modified without affecting the rest of the system. This flexibility is essential for scaling systems to meet changing needs or for adding new features.
 
-3. **Reusability**: Loose coupling allows components to be reused in different contexts or with different systems. This is particularly useful in software development where components are often reused across different applications or",19,150,length,16.271373499999754,15.589342100000067,20.388868800000637,"[20.3889, 16.2714, 15.5893]",True
+3. **Reusability**: Loose coupling allows components to be reused in different contexts or with different systems. This is particularly useful in software development where components are often reused across different applications or",19,150,length,20.786848999996437,13.797846300003584,23.891031699997257,"[13.7978, 20.7868, 23.891]",True

@@ -1,6 +1,6 @@
 {
   "stage": "Part C Step 2 - speculative decoding",
-  "created_utc": "2026-12-08T09:52:32+00:00",
+  "created_utc": "2026-12-16T05:42:23+00:00",
   "target": {
     "id": "Qwen/Qwen2.5-1.5B-Instruct",
     "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
@@ -52,20 +52,20 @@
   ],
   "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
   "gpu_state_before": {
-    "clocks.sm": "210",
+    "clocks.sm": "285",
     "clocks.max.sm": "3105",
-    "temperature.gpu": "54",
-    "power.draw": "6.91",
-    "utilization.gpu": "20",
-    "pstate": "P8"
+    "temperature.gpu": "58",
+    "power.draw": "16.21",
+    "utilization.gpu": "15",
+    "pstate": "P5"
   },
   "gpu_state_after": {
-    "clocks.sm": "1050",
+    "clocks.sm": "705",
     "clocks.max.sm": "3105",
-    "temperature.gpu": "59",
-    "power.draw": "19.41",
-    "utilization.gpu": "38",
-    "pstate": "P5"
+    "temperature.gpu": "58",
+    "power.draw": "21.84",
+    "utilization.gpu": "3",
+    "pstate": "P4"
   },
   "timing_protocol": {
     "warmup_rounds": 2,
@@ -107,8 +107,8 @@
     "draft_to_target_parameter_ratio": 0.32
   },
   "load_seconds": {
-    "target": 5.24,
-    "draft": 2.72
+    "target": 4.61,
+    "draft": 2.1
   },
   "weights_gib": {
     "target_only": 6.636,
@@ -121,18 +121,18 @@
   },
   "single_model_speed_tokens_per_s": {
     "target": [
-      13.627919552855207,
-      12.501887003576652,
-      14.39035400180139,
-      13.795038321326642,
-      12.228801019942194
+      16.56025452488656,
+      16.638257275678775,
+      9.918103430500476,
+      17.244729768106584,
+      17.757087318332637
     ],
     "draft": [
-      12.21320414918377,
-      16.29109084023855,
-      16.468250409728896,
-      16.703964357084672,
-      11.374575910488415
+      11.931934799955956,
+      13.329469175745734,
+      17.22400774779173,
+      17.08325792674706,
+      23.343059486492454
     ]
   },
   "library_versions": {
@@ -150,23 +150,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 12.833104400000593,
-      "tokens_per_second": 11.688520199367588,
-      "latency_min_s": 10.477391699998407,
-      "latency_max_s": 28.871206600000733,
+      "latency_s": 11.026629700005287,
+      "tokens_per_second": 13.60343133676903,
+      "latency_min_s": 9.471624700003304,
+      "latency_max_s": 13.026805299989064,
       "latency_runs_s": [
-        11.2984,
-        12.8331,
-        10.4774,
-        28.8712,
-        14.9535
+        13.0268,
+        9.4716,
+        10.0126,
+        13.0216,
+        11.0266
       ],
       "tokens_per_second_runs": [
-        13.28,
-        11.69,
-        14.32,
-        5.2,
-        10.03
+        11.51,
+        15.84,
+        14.98,
+        11.52,
+        13.6
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -182,23 +182,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 22.40311379999912,
-      "tokens_per_second": 6.695497837448199,
-      "latency_min_s": 20.19598229999974,
-      "latency_max_s": 33.67293340000106,
+      "latency_s": 21.14794460000121,
+      "tokens_per_second": 7.09288788282486,
+      "latency_min_s": 19.972045900009107,
+      "latency_max_s": 22.650456000003032,
       "latency_runs_s": [
-        20.7855,
-        20.196,
-        22.4031,
-        33.6729,
-        22.9797
+        20.3204,
+        19.972,
+        22.6505,
+        22.3321,
+        21.1479
       ],
       "tokens_per_second_runs": [
-        7.22,
-        7.43,
-        6.7,
-        4.45,
-        6.53
+        7.38,
+        7.51,
+        6.62,
+        6.72,
+        7.09
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -214,23 +214,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 13.330180400000245,
-      "tokens_per_second": 11.252660916726771,
-      "latency_min_s": 11.07111789999908,
-      "latency_max_s": 21.804911899998842,
+      "latency_s": 13.276267799999914,
+      "tokens_per_second": 11.298356003334082,
+      "latency_min_s": 12.612395899996045,
+      "latency_max_s": 13.598228300004848,
       "latency_runs_s": [
-        13.3302,
-        11.0711,
-        15.3388,
-        21.8049,
-        11.7288
+        12.8238,
+        13.2763,
+        12.6124,
+        13.5265,
+        13.5982
       ],
       "tokens_per_second_runs": [
-        11.25,
-        13.55,
-        9.78,
-        6.88,
-        12.79
+        11.7,
+        11.3,
+        11.89,
+        11.09,
+        11.03
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -246,23 +246,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 18.37865360000069,
-      "tokens_per_second": 8.161642482885382,
-      "latency_min_s": 15.335198100001435,
-      "latency_max_s": 20.814110999999684,
+      "latency_s": 15.73312380000425,
+      "tokens_per_second": 9.53402527729169,
+      "latency_min_s": 14.248423299999558,
+      "latency_max_s": 18.90029510000022,
       "latency_runs_s": [
-        17.2083,
-        15.3352,
-        18.3787,
-        20.8141,
-        20.2007
+        14.2484,
+        18.8921,
+        15.7331,
+        18.9003,
+        14.7936
       ],
       "tokens_per_second_runs": [
-        8.72,
-        9.78,
-        8.16,
-        7.21,
-        7.43
+        10.53,
+        7.94,
+        9.53,
+        7.94,
+        10.14
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -278,23 +278,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 28.51084830000036,
-      "tokens_per_second": 5.261155277515825,
-      "latency_min_s": 21.879269199998816,
-      "latency_max_s": 31.84789929999897,
+      "latency_s": 25.379652899995563,
+      "tokens_per_second": 5.910246313889747,
+      "latency_min_s": 22.22197659999074,
+      "latency_max_s": 26.72314690001076,
       "latency_runs_s": [
-        25.7398,
-        21.8793,
-        28.5108,
-        31.8479,
-        31.684
+        25.3797,
+        26.5443,
+        22.222,
+        26.7231,
+        23.9552
       ],
       "tokens_per_second_runs": [
-        5.83,
-        6.86,
-        5.26,
-        4.71,
-        4.73
+        5.91,
+        5.65,
+        6.75,
+        5.61,
+        6.26
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -310,23 +310,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 49.30755870000212,
-      "tokens_per_second": 3.042129928042727,
-      "latency_min_s": 44.67361589999928,
-      "latency_max_s": 67.04796859999988,
+      "latency_s": 44.82077220000792,
+      "tokens_per_second": 3.346662554822594,
+      "latency_min_s": 42.80403270000534,
+      "latency_max_s": 45.51448030000029,
       "latency_runs_s": [
-        47.6536,
-        44.6736,
-        49.3076,
-        65.6762,
-        67.048
+        43.3456,
+        44.8208,
+        42.804,
+        45.4368,
+        45.5145
       ],
       "tokens_per_second_runs": [
-        3.15,
-        3.36,
-        3.04,
-        2.28,
-        2.24
+        3.46,
+        3.35,
+        3.5,
+        3.3,
+        3.3
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -342,23 +342,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 12.479326100001344,
-      "tokens_per_second": 12.019879823477314,
-      "latency_min_s": 11.145535100000416,
-      "latency_max_s": 15.50154079999993,
+      "latency_s": 11.740953800006537,
+      "tokens_per_second": 12.77579339422292,
+      "latency_min_s": 9.919632299992372,
+      "latency_max_s": 13.149791799995,
       "latency_runs_s": [
-        14.4585,
-        12.1356,
-        15.5015,
-        11.1455,
-        12.4793
+        9.9196,
+        13.1498,
+        11.9548,
+        11.741,
+        10.552
       ],
       "tokens_per_second_runs": [
-        10.37,
-        12.36,
-        9.68,
-        13.46,
-        12.02
+        15.12,
+        11.41,
+        12.55,
+        12.78,
+        14.22
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -374,23 +374,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 19.2352178000001,
-      "tokens_per_second": 7.798196077613388,
-      "latency_min_s": 18.134122999999818,
-      "latency_max_s": 25.226642699999502,
+      "latency_s": 20.657494099999894,
+      "tokens_per_second": 7.261287321389131,
+      "latency_min_s": 19.310281099998974,
+      "latency_max_s": 23.880434199993033,
       "latency_runs_s": [
-        25.2266,
-        18.1341,
-        21.4262,
-        18.5219,
-        19.2352
+        20.3374,
+        23.8804,
+        22.4008,
+        19.3103,
+        20.6575
       ],
       "tokens_per_second_runs": [
-        5.95,
-        8.27,
-        7.0,
-        8.1,
-        7.8
+        7.38,
+        6.28,
+        6.7,
+        7.77,
+        7.26
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -406,23 +406,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 11.7620093000005,
-      "tokens_per_second": 12.752923091124714,
-      "latency_min_s": 11.029417099998682,
-      "latency_max_s": 13.620963199999096,
+      "latency_s": 12.12897220000741,
+      "tokens_per_second": 12.367082513381336,
+      "latency_min_s": 11.75825270000496,
+      "latency_max_s": 16.904781900011585,
       "latency_runs_s": [
-        11.9345,
-        11.0294,
-        13.621,
-        11.762,
-        11.2903
+        16.9048,
+        14.358,
+        12.0201,
+        12.129,
+        11.7583
       ],
       "tokens_per_second_runs": [
-        12.57,
-        13.6,
-        11.01,
-        12.75,
-        13.29
+        8.87,
+        10.45,
+        12.48,
+        12.37,
+        12.76
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -438,23 +438,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 14.563868400000501,
-      "tokens_per_second": 10.299461371128212,
-      "latency_min_s": 13.527143100000103,
-      "latency_max_s": 17.609762000000046,
+      "latency_s": 16.3984366000077,
+      "tokens_per_second": 9.147213460576454,
+      "latency_min_s": 15.41417449999426,
+      "latency_max_s": 24.473307599997497,
       "latency_runs_s": [
-        17.6098,
-        13.5271,
-        14.2753,
-        15.0815,
-        14.5639
+        24.4733,
+        15.8135,
+        16.3984,
+        15.4142,
+        16.5073
       ],
       "tokens_per_second_runs": [
-        8.52,
-        11.09,
-        10.51,
-        9.95,
-        10.3
+        6.13,
+        9.49,
+        9.15,
+        9.73,
+        9.09
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -470,23 +470,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 21.483653400002368,
-      "tokens_per_second": 6.982052689417502,
-      "latency_min_s": 21.010718100002123,
-      "latency_max_s": 30.23509770000237,
+      "latency_s": 26.12962609999522,
+      "tokens_per_second": 5.740610272262083,
+      "latency_min_s": 23.024874499998987,
+      "latency_max_s": 28.98379179999756,
       "latency_runs_s": [
-        21.0107,
-        21.4837,
-        21.0511,
-        30.2351,
-        22.0726
+        28.9838,
+        27.221,
+        23.0249,
+        26.1296,
+        25.9164
       ],
       "tokens_per_second_runs": [
-        7.14,
-        6.98,
-        7.13,
-        4.96,
-        6.8
+        5.18,
+        5.51,
+        6.51,
+        5.74,
+        5.79
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -502,23 +502,23 @@
       "input_tokens": 27,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 45.89740449999954,
-      "tokens_per_second": 3.268158660257172,
-      "latency_min_s": 41.07609129999764,
-      "latency_max_s": 53.112075000000914,
+      "latency_s": 48.81147559999954,
+      "tokens_per_second": 3.073047846969851,
+      "latency_min_s": 45.76840369999991,
+      "latency_max_s": 57.19326539999747,
       "latency_runs_s": [
-        41.0761,
-        45.8974,
-        53.1121,
-        45.528,
-        52.3906
+        57.1933,
+        51.0294,
+        47.768,
+        45.7684,
+        48.8115
       ],
       "tokens_per_second_runs": [
-        3.65,
-        3.27,
-        2.82,
-        3.29,
-        2.86
+        2.62,
+        2.94,
+        3.14,
+        3.28,
+        3.07
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -534,23 +534,23 @@
       "input_tokens": 38,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 12.41028169999845,
-      "tokens_per_second": 12.086752229002082,
-      "latency_min_s": 8.702495800000179,
-      "latency_max_s": 15.055579799998668,
+      "latency_s": 9.116698900004849,
+      "tokens_per_second": 16.45332391090817,
+      "latency_min_s": 8.330460700002732,
+      "latency_max_s": 12.355652199999895,
       "latency_runs_s": [
-        10.3184,
-        12.4103,
-        8.7025,
-        14.8505,
-        15.0556
+        12.3557,
+        9.1167,
+        9.1297,
+        8.8106,
+        8.3305
       ],
       "tokens_per_second_runs": [
-        14.54,
-        12.09,
-        17.24,
-        10.1,
-        9.96
+        12.14,
+        16.45,
+        16.43,
+        17.02,
+        18.01
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -566,23 +566,23 @@
       "input_tokens": 38,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 13.46408270000029,
-      "tokens_per_second": 11.140751534450748,
-      "latency_min_s": 12.935379899998225,
-      "latency_max_s": 15.681241499998578,
+      "latency_s": 10.551389699990978,
+      "tokens_per_second": 14.216136856373362,
+      "latency_min_s": 9.846583399994415,
+      "latency_max_s": 15.80795269999362,
       "latency_runs_s": [
-        13.4641,
-        12.9354,
-        13.8522,
-        13.0835,
-        15.6812
+        15.808,
+        12.5216,
+        10.5514,
+        9.8466,
+        10.079
       ],
       "tokens_per_second_runs": [
-        11.14,
-        11.6,
-        10.83,
-        11.46,
-        9.57
+        9.49,
+        11.98,
+        14.22,
+        15.23,
+        14.88
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -598,23 +598,23 @@
       "input_tokens": 38,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 13.534774699997797,
-      "tokens_per_second": 11.082563494760235,
-      "latency_min_s": 12.62650510000094,
-      "latency_max_s": 15.160508600001776,
+      "latency_s": 11.708780900007696,
+      "tokens_per_second": 12.810898186667872,
+      "latency_min_s": 10.35727069999848,
+      "latency_max_s": 21.858691399989766,
       "latency_runs_s": [
-        13.9247,
-        15.1605,
-        13.5348,
-        12.6265,
-        13.206
+        21.8587,
+        16.0235,
+        11.7088,
+        10.3573,
+        10.8728
       ],
       "tokens_per_second_runs": [
-        10.77,
-        9.89,
-        11.08,
-        11.88,
-        11.36
+        6.86,
+        9.36,
+        12.81,
+        14.48,
+        13.8
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -630,23 +630,23 @@
       "input_tokens": 38,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 13.642043999996531,
-      "tokens_per_second": 10.99541974795259,
-      "latency_min_s": 12.593818500001362,
-      "latency_max_s": 14.238754999998491,
+      "latency_s": 12.178629399990314,
+      "tokens_per_second": 12.316656913800111,
+      "latency_min_s": 11.39408879999246,
+      "latency_max_s": 20.88413849999779,
       "latency_runs_s": [
-        14.2388,
-        13.7389,
-        13.5234,
-        12.5938,
-        13.642
+        19.9124,
+        20.8841,
+        12.0722,
+        12.1786,
+        11.3941
       ],
       "tokens_per_second_runs": [
-        10.53,
-        10.92,
-        11.09,
-        11.91,
-        11.0
+        7.53,
+        7.18,
+        12.43,
+        12.32,
+        13.16
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -662,23 +662,23 @@
       "input_tokens": 38,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 18.11534169999868,
-      "tokens_per_second": 8.280274393058285,
-      "latency_min_s": 14.8568626999986,
-      "latency_max_s": 24.662279000000126,
+      "latency_s": 15.799229899988859,
+      "tokens_per_second": 9.494133634963168,
+      "latency_min_s": 12.883515200010152,
+      "latency_max_s": 19.710681499986094,
       "latency_runs_s": [
-        18.1153,
-        16.3016,
-        20.0005,
-        24.6623,
-        14.8569
+        19.7107,
+        17.7977,
+        12.8835,
+        13.8627,
+        15.7992
       ],
       "tokens_per_second_runs": [
-        8.28,
-        9.2,
-        7.5,
-        6.08,
-        10.1
+        7.61,
+        8.43,
+        11.64,
+        10.82,
+        9.49
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,
@@ -694,23 +694,23 @@
       "input_tokens": 38,
       "output_tokens": 150,
       "finish_reason": "length",
-      "latency_s": 37.82488700000249,
-      "tokens_per_second": 3.965643043427734,
-      "latency_min_s": 31.678665399998863,
-      "latency_max_s": 47.87920839999788,
+      "latency_s": 25.68821750000643,
+      "tokens_per_second": 5.839252957117886,
+      "latency_min_s": 25.0588005999889,
+      "latency_max_s": 37.18247060000431,
       "latency_runs_s": [
-        36.0176,
-        31.6787,
-        37.8249,
-        42.7761,
-        47.8792
+        37.1825,
+        36.924,
+        25.0588,
+        25.6555,
+        25.6882
       ],
       "tokens_per_second_runs": [
-        4.16,
-        4.74,
-        3.97,
-        3.51,
-        3.13
+        4.03,
+        4.06,
+        5.99,
+        5.85,
+        5.84
       ],
       "repeats": 5,
       "identical_text_across_repeats": true,

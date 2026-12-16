@@ -2,38 +2,38 @@
 
 | prompt | target_time_s | speculative_time_s | target_output_tokens | speculative_output_tokens | target_tokens_per_s | speculative_tokens_per_s | throughput_improvement_pct | latency_change_pct | target_peak_vram_gib | speculative_peak_vram_gib |
 |---|---|---|---|---|---|---|---|---|---|---|
-| P1 | 12.833 | 22.403 | 150 | 150 | 11.689 | 6.695 | -42.717 | 74.573 | 7.569 | 7.62 |
-| P2 | 12.479 | 19.235 | 150 | 150 | 12.02 | 7.798 | -35.123 | 54.137 | 7.569 | 7.64 |
-| P3 | 12.41 | 13.464 | 150 | 150 | 12.087 | 11.141 | -7.827 | 8.491 | 7.569 | 7.601 |
+| P1 | 11.027 | 21.148 | 150 | 150 | 13.603 | 7.093 | -47.86 | 91.79 | 7.569 | 7.62 |
+| P2 | 11.741 | 20.657 | 150 | 150 | 12.776 | 7.261 | -43.164 | 75.944 | 7.569 | 7.64 |
+| P3 | 9.117 | 10.551 | 150 | 150 | 16.453 | 14.216 | -13.597 | 15.737 | 7.569 | 7.601 |
 
 ### Draft setting: fixed 2
 
 | prompt | target_time_s | speculative_time_s | target_output_tokens | speculative_output_tokens | target_tokens_per_s | speculative_tokens_per_s | throughput_improvement_pct | latency_change_pct | target_peak_vram_gib | speculative_peak_vram_gib |
 |---|---|---|---|---|---|---|---|---|---|---|
-| P1 | 12.833 | 13.33 | 150 | 150 | 11.689 | 11.253 | -3.729 | 3.873 | 7.569 | 7.575 |
-| P2 | 12.479 | 11.762 | 150 | 150 | 12.02 | 12.753 | 6.099 | -5.748 | 7.569 | 7.575 |
-| P3 | 12.41 | 13.535 | 150 | 150 | 12.087 | 11.083 | -8.308 | 9.061 | 7.569 | 7.575 |
+| P1 | 11.027 | 13.276 | 150 | 150 | 13.603 | 11.298 | -16.945 | 20.402 | 7.569 | 7.575 |
+| P2 | 11.741 | 12.129 | 150 | 150 | 12.776 | 12.367 | -3.199 | 3.305 | 7.569 | 7.575 |
+| P3 | 9.117 | 11.709 | 150 | 150 | 16.453 | 12.811 | -22.138 | 28.432 | 7.569 | 7.575 |
 
 ### Draft setting: fixed 4
 
 | prompt | target_time_s | speculative_time_s | target_output_tokens | speculative_output_tokens | target_tokens_per_s | speculative_tokens_per_s | throughput_improvement_pct | latency_change_pct | target_peak_vram_gib | speculative_peak_vram_gib |
 |---|---|---|---|---|---|---|---|---|---|---|
-| P1 | 12.833 | 18.379 | 150 | 150 | 11.689 | 8.162 | -30.174 | 43.213 | 7.569 | 7.582 |
-| P2 | 12.479 | 14.564 | 150 | 150 | 12.02 | 10.299 | -14.313 | 16.704 | 7.569 | 7.582 |
-| P3 | 12.41 | 13.642 | 150 | 150 | 12.087 | 10.995 | -9.029 | 9.925 | 7.569 | 7.583 |
+| P1 | 11.027 | 15.733 | 150 | 150 | 13.603 | 9.534 | -29.915 | 42.683 | 7.569 | 7.582 |
+| P2 | 11.741 | 16.398 | 150 | 150 | 12.776 | 9.147 | -28.402 | 39.669 | 7.569 | 7.582 |
+| P3 | 9.117 | 12.179 | 150 | 150 | 16.453 | 12.317 | -25.142 | 33.586 | 7.569 | 7.583 |
 
 ### Draft setting: fixed 8
 
 | prompt | target_time_s | speculative_time_s | target_output_tokens | speculative_output_tokens | target_tokens_per_s | speculative_tokens_per_s | throughput_improvement_pct | latency_change_pct | target_peak_vram_gib | speculative_peak_vram_gib |
 |---|---|---|---|---|---|---|---|---|---|---|
-| P1 | 12.833 | 28.511 | 150 | 150 | 11.689 | 5.261 | -54.989 | 122.166 | 7.569 | 7.593 |
-| P2 | 12.479 | 21.484 | 150 | 150 | 12.02 | 6.982 | -41.912 | 72.154 | 7.569 | 7.593 |
-| P3 | 12.41 | 18.115 | 150 | 150 | 12.087 | 8.28 | -31.493 | 45.97 | 7.569 | 7.594 |
+| P1 | 11.027 | 25.38 | 150 | 150 | 13.603 | 5.91 | -56.553 | 130.167 | 7.569 | 7.593 |
+| P2 | 11.741 | 26.13 | 150 | 150 | 12.776 | 5.741 | -55.067 | 122.551 | 7.569 | 7.593 |
+| P3 | 9.117 | 15.799 | 150 | 150 | 16.453 | 9.494 | -42.297 | 73.3 | 7.569 | 7.594 |
 
 ### Draft setting: fixed 20
 
 | prompt | target_time_s | speculative_time_s | target_output_tokens | speculative_output_tokens | target_tokens_per_s | speculative_tokens_per_s | throughput_improvement_pct | latency_change_pct | target_peak_vram_gib | speculative_peak_vram_gib |
 |---|---|---|---|---|---|---|---|---|---|---|
-| P1 | 12.833 | 49.308 | 150 | 150 | 11.689 | 3.042 | -73.973 | 284.222 | 7.569 | 7.63 |
-| P2 | 12.479 | 45.897 | 150 | 150 | 12.02 | 3.268 | -72.81 | 267.788 | 7.569 | 7.63 |
-| P3 | 12.41 | 37.825 | 150 | 150 | 12.087 | 3.966 | -67.19 | 204.787 | 7.569 | 7.63 |
+| P1 | 11.027 | 44.821 | 150 | 150 | 13.603 | 3.347 | -75.398 | 306.478 | 7.569 | 7.63 |
+| P2 | 11.741 | 48.811 | 150 | 150 | 12.776 | 3.073 | -75.946 | 315.737 | 7.569 | 7.63 |
+| P3 | 9.117 | 25.688 | 150 | 150 | 16.453 | 5.839 | -64.51 | 181.771 | 7.569 | 7.63 |

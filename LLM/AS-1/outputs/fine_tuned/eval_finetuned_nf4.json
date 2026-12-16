@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-15T16:46:43+00:00",
+  "created_utc": "2026-12-16T04:25:46+00:00",
   "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
   "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
   "adapter": "models\\adapters\\software_design_qlora",
@@ -40,7 +40,7 @@
         "input_tokens": 27,
         "output_tokens": 79,
         "finish_reason": "eos",
-        "generation_time_s": 11.19,
+        "generation_time_s": 19.5,
         "peak_allocated_gib": 4.85
       },
       {
@@ -51,19 +51,19 @@
         "input_tokens": 27,
         "output_tokens": 300,
         "finish_reason": "length",
-        "generation_time_s": 64.91,
+        "generation_time_s": 65.87,
         "peak_allocated_gib": 4.861
       },
       {
         "prompt_id": "P3",
         "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
         "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The design problem is that the high-level business logic class is tightly coupled to the low-level implementation classes. This makes the code harder to maintain and test. A better design would be to decouple the high-level business logic class from the low-level implementation classes. This can be achieved by creating a separate interface or abstract class that the high-level business logic class depends on, and then implementing this interface or abstract class in the low-level implementation classes.",
+        "response": "The design problem is that the high-level business logic class is tightly coupled to the low-level implementation classes. This makes the code harder to maintain and test. A better design would be to decouple the high-level business logic class from the low-level implementation classes. This can be achieved by creating a separate interface or abstract class that the high-level business logic class depends on, and then implementing this interface or abstract class in the low-level implementation classes. This way, the high-level business logic class can be tested independently of the low-level implementation classes.",
         "input_tokens": 38,
-        "output_tokens": 90,
+        "output_tokens": 110,
         "finish_reason": "eos",
-        "generation_time_s": 18.64,
-        "peak_allocated_gib": 4.851
+        "generation_time_s": 18.09,
+        "peak_allocated_gib": 4.852
       }
     ],
     "limit_1024": [
@@ -75,7 +75,7 @@
         "input_tokens": 27,
         "output_tokens": 79,
         "finish_reason": "eos",
-        "generation_time_s": 16.14,
+        "generation_time_s": 11.52,
         "peak_allocated_gib": 4.85
       },
       {
@@ -86,19 +86,19 @@
         "input_tokens": 27,
         "output_tokens": 1024,
         "finish_reason": "length",
-        "generation_time_s": 163.34,
+        "generation_time_s": 148.57,
         "peak_allocated_gib": 4.894
       },
       {
         "prompt_id": "P3",
         "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
         "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The design problem is that the high-level business logic class is tightly coupled to the low-level implementation classes. This makes the code harder to maintain and test. A better design would be to decouple the high-level business logic class from the low-level implementation classes. This can be achieved by creating a separate interface or abstract class that the high-level business logic class depends on, and then implementing this interface or abstract class in the low-level implementation classes.",
+        "response": "The design problem is that the high-level business logic class is tightly coupled to the low-level implementation classes. This makes the code harder to maintain and test. A better design would be to decouple the high-level business logic class from the low-level implementation classes. This can be achieved by creating a separate interface or abstract class that the high-level business logic class depends on, and then implementing this interface or abstract class in the low-level implementation classes. This way, the high-level business logic class can be tested independently of the low-level implementation classes.",
         "input_tokens": 38,
-        "output_tokens": 90,
+        "output_tokens": 110,
         "finish_reason": "eos",
-        "generation_time_s": 13.91,
-        "peak_allocated_gib": 4.851
+        "generation_time_s": 15.93,
+        "peak_allocated_gib": 4.852
       }
     ]
   }

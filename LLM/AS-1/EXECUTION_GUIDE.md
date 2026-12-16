@@ -19,7 +19,7 @@ Values marked *(recorded run)* are what the author's run produced on an NVIDIA R
 | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Operating system              | Windows with PowerShell (commands below are PowerShell)                                                                                                                                                                             |
 | GPU                           | NVIDIA GPU with bfloat16 support (compute capability 8.0 or higher), recent driver. The recorded run used 12 GB; the largest section (C.3) keeps about 5 GB of model weights on the GPU at once (BF16 target, NF4 target and draft) |
-| Python                        | **3.12 or newer**; the recorded run used 3.12.10 in `LLM\.venv`. Newer environments require compatible libraries and CUDA validation. |
+| Python                        | **3.12 or newer**; the recorded run used 3.12.10 in `LLM\.venv`. Newer environments require compatible libraries and CUDA validation.                                                                                       |
 | Disk                          | About 3.1 GB in the Hugging Face cache for the target model plus about 1 GB for the draft model, **outside** the project folder                                                                                               |
 | Network                       | Needed for the first model download and for the Hub metadata check in section A.2                                                                                                                                                   |
 | Inputs already in the project | `data/raw_pdfs/` (6 PDFs), `data/datasets/specifications/` (5 JSON files, the authored inputs of the instruction dataset), `instructions/`                                                                                    |
@@ -82,7 +82,7 @@ then reload VS Code and select **LLM AS-1 (.venv)**.
 
 ### Step 1.6. Confirm the environment from inside the notebook
 
-Run the two cells under **0. Setup**. Expected output includes:
+Run the first two code cells under **Part 0 - Setup**. Expected output includes:
 
 - `Project root : AS-1`
 - `HF cache outside project: True`
@@ -123,7 +123,6 @@ Rules that save time:
 - The heavy sections should release their models when finished. If a cell fails after loading a model, **restart the kernel** before retrying, so model references and CUDA allocations are cleared.
 - Do not edit `Assignment_1B.ipynb` from outside VS Code (a script, another editor) while it is open. VS Code can overwrite the file with its own copy and silently discard stored outputs.
 
-
 ### 3.1 Recovery procedure: restart the kernel and resume at C.3
 
 Use this procedure when the C.3 isolated-phase cell fails with:
@@ -135,80 +134,82 @@ AssertionError: another model is still on the GPU
 A kernel restart clears Python model references and CUDA allocations owned by the notebook. You do **not** need to rerun the earlier experiments because their required outputs are saved on disk. You must, however, re-register the embedded modules and reinitialize the project environment because the restart clears imports and variables.
 
 **Before restarting**
+
 1. Save the notebook (`Ctrl+S`).
 2. Do not delete the existing C.3 output files. The fresh run may replace them when `FORCE_RERUN_C3 = True`.
 3. In VS Code, choose **Restart Kernel** from the notebook toolbar and confirm.
 
 #### Recovery run — exact cells to execute
 
-Run only the following cells, in this order. Cell numbers refer to the current merged notebook version; identify each cell by its comment as well, because cell numbers can change if the notebook is edited.
+Run only the following code cells, in this order, in `notebooks/Assignment_1B.ipynb`. Cell numbers start at 1 and include Markdown cells; identify cells by section name and first line as well, because numbers can change when the notebook is edited.
 
-**Stage 1 — Register the notebook package and embedded modules**
+**Stage 1 — Support Functions**
 
-Run cell 1, then the following embedded-module cells in ascending order:
+Under **Support Functions**, run the code cell for each section in order:
 
-| Cell | Identify by the exact comment / first line |
-|---:|---|
-| 1 | `Register the notebook's components as a package for imports and reloads.` |
-| 3 | `%%embedded_module __init__` |
-| 5 | `%%embedded_module config` |
-| 7 | `%%embedded_module hf_runtime` |
-| 9 | `%%embedded_module data_collection` |
-| 11 | `%%embedded_module data_cleaning` |
-| 13 | `%%embedded_module hardware` |
-| 15 | `%%embedded_module model_selection` |
-| 17 | `%%embedded_module modeling` |
-| 19 | `%%embedded_module prompts` |
-| 21 | `%%embedded_module dataset_creation` |
-| 23 | `%%embedded_module fine_tuning` |
-| 25 | `%%embedded_module evaluation` |
-| 27 | `%%embedded_module benchmarking` |
-| 29 | `%%embedded_module speculative` |
-| 31 | `%%embedded_module quantization` |
+| Cell | Section                          | Identify by the first line             |
+| ---: | -------------------------------- | -------------------------------------- |
+|    3 | Module registration              | `import importlib.abc`               |
+|    5 | Package initialization           | `%%embedded_module __init__`         |
+|    7 | Project configuration            | `%%embedded_module config`           |
+|    9 | Model access and runtime         | `%%embedded_module hf_runtime`       |
+|   11 | Domain document collection       | `%%embedded_module data_collection`  |
+|   13 | Corpus cleaning and validation   | `%%embedded_module data_cleaning`    |
+|   15 | Hardware inspection              | `%%embedded_module hardware`         |
+|   17 | Model selection                  | `%%embedded_module model_selection`  |
+|   19 | Model loading and generation     | `%%embedded_module modeling`         |
+|   21 | Evaluation prompts               | `%%embedded_module prompts`          |
+|   23 | Instruction dataset preparation  | `%%embedded_module dataset_creation` |
+|   25 | QLoRA fine-tuning                | `%%embedded_module fine_tuning`      |
+|   27 | Baseline and adapter evaluation  | `%%embedded_module evaluation`       |
+|   29 | Decoding benchmarks              | `%%embedded_module benchmarking`     |
+|   31 | Speculative decoding             | `%%embedded_module speculative`      |
+|   33 | Quantization and production cost | `%%embedded_module quantization`     |
 
 Execute the cells in this table even if you are resuming only C.3. They register the Python modules used by the C.3 cells. Do not run the Markdown cells between them.
 
-**Stage 2 — Run Part 0 / Setup**
+**Stage 2 — Assignment Workflow: Part 0 - Setup**
 
-Execute the three code cells under `## 0. Setup`, in order:
+Execute the three code cells under **Part 0 - Setup**, in order:
 
-| Cell | Identify by the code/comment |
-|---:|---|
-| 36 | `# Works whether the working directory is AS-1 or AS-1/notebooks.` |
-| 37 | `import importlib.util` and the Python/dependency checks |
-| 38 | `# Hugging Face Online / Offline Execution Initialization` |
+| Cell | Identify by the code/comment                                         |
+| ---: | -------------------------------------------------------------------- |
+|   38 | `# Works whether the working directory is AS-1 or AS-1/notebooks.` |
+|   39 | `import importlib.util` and the Python/dependency checks           |
+|   40 | `# Hugging Face Online / Offline Execution Initialization`         |
 
-Check the output from cell 38. It should report the selected Hugging Face execution mode and whether the required local model cache is available. Do not silently switch modes or ignore a missing model. For an offline run, both the target and draft models must be present in the local cache.
+Check cell 40 for the Hugging Face execution mode. It checks Hub access, not whether model files are cached. For an offline run, both the target and draft models must already be present in the local cache.
 
-**Stage 3 — Prepare the fixed C.3 prompts**
+**Stage 3 — Part C Step 3: prepare the fixed prompts**
 
-Execute cell 89, identified by:
+Under **PART C – Step 3 – 4-bit Quantization and Production Cost**, execute cell 91, identified by:
 
 ```python
 # The fixed benchmark prompts: generated from the cleaned corpus (seed 42) and stored in a file.
 ```
 
-This cell prepares or loads the ten fixed domain prompts and performs the prompt-file checks. Confirm that ten prompts are available before continuing.
+This cell prepares or loads the ten fixed domain prompts and performs the prompt-file checks. Confirm that ten prompts are available before continuing. It also checks reproducible selection using the cleaned corpus, dataset specifications and dataset metadata, which must be present even when the prompt file already exists.
 
 **Stage 4 — Verify GPU memory**
 
-Execute cell 90, identified by:
+Execute cell 92, identified by:
 
 ```python
 # GPU memory verification cell
 ```
 
-Confirm that CUDA is available and BF16 is supported. Immediately before the isolated benchmark, allocated GPU memory must be below **0.05 GiB** (approximately 51 MiB). If it is higher, do not continue: check `nvidia-smi` for another Python process or application using the GPU. Close that process and restart the notebook kernel again if necessary.
+Confirm that CUDA is available and BF16 is supported. Immediately before the isolated benchmark, the cell's **GPU allocated** value must be below **0.05 GiB** (approximately 51 MiB). This is memory allocated by the current PyTorch process, not total GPU usage. If it is higher, restart the notebook kernel and repeat the recovery steps. Other applications can consume GPU memory independently; check `nvidia-smi` and close competing workloads if needed.
 
 **Stage 5 — Run the isolated phase**
 
-Execute cell 91, identified by:
+Execute cell 93, identified by:
 
 ```python
 # Isolated phase: each configuration alone on the GPU -> load time, weight memory, peak VRAM, outputs.
 ```
 
 Set/keep `FORCE_RERUN_C3 = True` in the C.3 execution-control cell used by this notebook. This requests a fresh benchmark rather than reusing saved C.3 results. The isolated phase tests:
+
 - BF16 baseline;
 - 4-bit NF4;
 - 4-bit NF4 + speculative decoding.
@@ -217,21 +218,22 @@ Each configuration is measured separately for model load time, weight memory, pe
 
 **Stage 6 — Complete the remaining C.3 cells**
 
-After cell 91 completes successfully, execute the remaining cells in order:
+After cell 93 completes successfully, execute the remaining cells in order:
 
-| Cell | Identify by the exact comment / heading | Purpose |
-|---:|---|---|
-| 92 | `# Timing phase: all models resident, configurations interleaved and rotated for every prompt, 3 repeats.` | Interleaved throughput and latency measurements. |
-| 93 | `# The comparison table, per-prompt throughput and run-to-run spread.` | Comparison table and per-prompt metrics. |
-| 94 | `# Output quality: compare the answers of the three configurations on the same prompts.` | Quality comparison using the same prompts. |
-| 95 | `### C.3 Observations and Recommendation` | Markdown section; read and update the observations to match the latest results. |
-| 96 | `# C.3 - Final benchmark observations and deployment recommendation` | Cost calculation and deployment recommendation. |
-| 97 | `## Final Validation & Reproducibility Checks` | Markdown heading. |
-| 98 | `# FINAL VALIDATION: C.3 Benchmark Results and Submission Artifacts` | Final C.3 artifact and reproducibility checks. |
+| Cell | Identify by the exact comment / heading                                                                      | Purpose                                                                         |
+| ---: | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
+|   94 | `# Timing phase: all models resident, configurations interleaved and rotated for every prompt, 3 repeats.` | Interleaved throughput and latency measurements.                                |
+|   95 | `# The comparison table, per-prompt throughput and run-to-run spread.`                                     | Comparison table and per-prompt metrics.                                        |
+|   96 | `# Output quality: compare the answers of the three configurations on the same prompts.`                   | Quality comparison using the same prompts.                                      |
+|   97 | `### C.3 Observations and Recommendation`                                                                  | Markdown section; read and update the observations to match the latest results. |
+|   98 | `# C.3 - Final benchmark observations and deployment recommendation`                                       | Cost calculation and deployment recommendation.                                 |
+|   99 | `## Final Validation & Reproducibility Checks`                                                             | Markdown heading.                                                               |
+|  100 | `# FINAL VALIDATION: C.3 Benchmark Results and Submission Artifacts`                                       | Final C.3 artifact and reproducibility checks.                                  |
 
-Cells 95 and 97 are Markdown cells; they do not need to be executed. Review them and execute the code cells around them. If your notebook version numbers differ, use the comments/headings in the second column to identify the correct cells.
+Cells 97 and 99 are Markdown cells; they do not need to be executed. Review them and execute the code cells around them. If your notebook version numbers differ, use the comments/headings in the second column to identify the correct cells.
 
 **Do not rerun these sections after the restart:**
+
 - Part A.1 — Domain data collection and cleaning;
 - Part A.2 — Baseline model output;
 - Part B.1 — Instruction dataset;

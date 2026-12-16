@@ -15,7 +15,63 @@ P1,SOLID principles,Explain the Dependency Inversion Principle (DIP). Why is it 
 1. **Encapsulation of Dependencies:**
    - DIP promotes encapsulation by allowing high-level modules to define their dependencies in a way that is independent of the specific implementation details. This makes the code more modular and easier to maintain.
 
-2. **Flex",27,300,length,29.325519199992414,10.229997905717475,2.899808883666992,True
+2. **Flexibility and Reusability:**
+   - By separating the dependencies, high-level modules can be easily replaced with different implementations without affecting the low-level modules. This increases the flexibility and reusability of the system.
+
+3. **Improved Testability:**
+   - DIP makes it easier to test high-level modules because they do not depend on the specific implementation details of low-level modules. This is because the low-level modules are only responsible for implementing the abstractions defined by the high-level modules.
+
+4. **Reduced Coupling:**
+   - DIP reduces coupling between high-level and low-level modules. This makes the system more robust and less prone to breaking when changes are made to either the high-level or low-level modules.
+
+5. **Easier Maintenance:**
+   - DIP makes it easier to maintain the system because changes to high-level modules do not require changes to the low-level modules. This reduces the risk of introducing bugs or breaking changes.
+
+### Example:
+
+Consider a simple example where a `Vehicle` class has a dependency on a `Engine` class. According to DIP, the `Vehicle` class should depend on an `Engine` interface or abstract class, not on a specific `Engine` implementation.
+
+```java
+// High-level module (Vehicle)
+public class Vehicle {
+    private Engine engine;
+
+    public Vehicle(Engine engine) {
+        this.engine = engine;
+    }
+
+    public void start() {
+        engine.start();
+    }
+}
+
+// Low-level module (Engine)
+public interface Engine {
+    void start();
+}
+
+// Concrete implementation of Engine
+public class GasEngine implements Engine {
+    @Override
+    public void start() {
+        System.out.println(""Gas engine started."");
+    }
+}
+
+// Another concrete implementation of Engine
+public class ElectricEngine implements Engine {
+    @Override
+    public void start() {
+        System.out.println(""Electric engine started."");
+    }
+}
+```
+
+In this example, the `Vehicle` class depends on the `Engine` interface, not on a specific `Engine` implementation. This makes the `Vehicle` class more flexible and easier to maintain.
+
+### Conclusion:
+
+The Dependency Inversion Principle is crucial in software design because it promotes better modularity, flexibility, and maintainability. By separating the dependencies, high-level modules can be easily replaced with different implementations without affecting the low-level modules, leading to a more robust and scalable system.",27,783,eos,96.47647419999703,8.115968234668594,2.9210047721862793,True
 P2,OO design patterns,Compare the Factory Pattern and Strategy Pattern. Explain their differences and provide a simple software design example.,"The Factory Pattern and the Strategy Pattern are both design patterns used in software development to achieve different objectives. Here's a comparison of the two patterns, along with an example of how they can be used in a software design:
 
 ### Factory Pattern
@@ -63,7 +119,104 @@ public class Circle implements Shape {
     }
 }
 
-public class Square implements Shape {",27,300,length,33.737816999986535,8.892098738934997,2.899808883666992,True
+public class Square implements Shape {
+    @Override
+    public void draw() {
+        System.out.println(""Drawing a square"");
+    }
+}
+
+// Client
+public class Client {
+    public static void main(String[] args) {
+        ShapeFactory circleFactory = new CircleFactory();
+        ShapeFactory squareFactory = new SquareFactory();
+
+        Shape circle = circleFactory.getShape();
+        circle.draw();
+
+        Shape square = squareFactory.getShape();
+        square.draw();
+    }
+}
+```
+
+### Strategy Pattern
+
+**Definition:**
+The Strategy Pattern is a behavioral design pattern that allows you to define a family of algorithms, encapsulate each one, and make them interchangeable. Strategy lets the algorithm vary independently from clients that use it.
+
+**Key Points:**
+- **Algorithm Variation:** It allows different algorithms to be used interchangeably without changing the client code.
+- **Decoupling:** It decouples the algorithm from the client code, making it easier to change the algorithm without affecting the client code.
+- **Flexibility:** It provides a way to change the algorithm dynamically at runtime.
+
+**Example:**
+```java
+// Strategy Interface
+public interface Strategy {
+    void execute();
+}
+
+// Concrete Strategy 1
+public class ConcreteStrategy1 implements Strategy {
+    @Override
+    public void execute() {
+        System.out.println(""Executing ConcreteStrategy1"");
+    }
+}
+
+// Concrete Strategy 2
+public class ConcreteStrategy2 implements Strategy {
+    @Override
+    public void execute() {
+        System.out.println(""Executing ConcreteStrategy2"");
+    }
+}
+
+// Context
+public class Context {
+    private Strategy strategy;
+
+    public void setStrategy(Strategy strategy) {
+        this.strategy = strategy;
+    }
+
+    public void executeStrategy() {
+        strategy.execute();
+    }
+}
+
+// Client
+public class Client {
+    public static void main(String[] args) {
+        Context context = new Context();
+        context.setStrategy(new ConcreteStrategy1());
+        context.executeStrategy();
+
+        context.setStrategy(new ConcreteStrategy2());
+        context.executeStrategy();
+    }
+}
+```
+
+### Differences
+
+1. **Purpose:**
+   - **Factory Pattern:** Focuses on creating objects without specifying the exact class of the object to be created.
+   - **Strategy Pattern:** Focuses on defining a family of algorithms, encapsulating each one, and making them interchangeable.
+
+2. **Usage:**
+   - **Factory Pattern:** Used when you need to create objects in a flexible manner, allowing for different implementations of the same interface.
+   - **Strategy Pattern:** Used when you need to define a family of algorithms, encapsulate each one, and make them interchangeable.
+
+3. **Implementation:**
+   - **Factory Pattern:** Uses an interface or abstract class to define the creation process.
+   - **Strategy Pattern:** Uses an interface or abstract class to define the algorithm, and concrete classes to implement the algorithm.
+
+### Conclusion
+
+Both patterns are useful in different scenarios, and the choice between them depends on the specific requirements of the software design. The Factory Pattern is useful when you need to create objects in a flexible manner, while the Strategy Pattern is useful when you need to define a family of algorithms and make them interchangeable.",27,932,eos,131.92125029998715,7.064820852445262,2.9278340339660645,True
 P3,Clean code and design best practices,Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.,"The design problem in this scenario is **tight coupling**. Tight coupling occurs when a high-level class depends on low-level classes in a way that makes the system difficult to change or modify. In this case, the high-level business logic class is tightly coupled to multiple low-level implementation classes, which can lead to several issues:
 
 1. **Testability**: It becomes difficult to test the high-level business logic class independently of the low-level implementation classes.
@@ -85,4 +238,65 @@ Here’s how you can implement dependency injection:
 
     public interface OrderService {
         void placeOrder(Order order);
-    }",38,300,length,27.27940800000215,10.997306099896903,2.90024995803833,True
+    }
+    ```
+
+2. **Implement Concrete Classes**: Implement concrete classes that implement these interfaces. For example:
+
+    ```java
+    public class CreditCardPaymentProcessor implements PaymentProcessor {
+        @Override
+        public void processPayment(String paymentId) {
+            // Implementation for processing payment using credit card
+        }
+    }
+
+    public class BankTransferPaymentProcessor implements PaymentProcessor {
+        @Override
+        public void processPayment(String paymentId) {
+            // Implementation for processing payment using bank transfer
+        }
+    }
+
+    public class OrderServiceImpl implements OrderService {
+        @Override
+        public void placeOrder(Order order) {
+            // Implementation for placing an order
+        }
+    }
+    ```
+
+3. **Inject Dependencies**: Modify the high-level business logic class to inject these dependencies through constructors or setter methods. For example:
+
+    ```java
+    public class BusinessLogic {
+        private final PaymentProcessor paymentProcessor;
+        private final OrderService orderService;
+
+        public BusinessLogic(PaymentProcessor paymentProcessor, OrderService orderService) {
+            this.paymentProcessor = paymentProcessor;
+            this.orderService = orderService;
+        }
+
+        public void processOrder(Order order) {
+            paymentProcessor.processPayment(order.getPaymentId());
+            orderService.placeOrder(order);
+        }
+    }
+    ```
+
+4. **Testability**: The high-level business logic class can now be tested independently of the low-level implementation classes. You can mock the low-level implementation classes for unit testing.
+
+    ```java
+    @Test
+    public void testProcessOrder() {
+        PaymentProcessor mockPaymentProcessor = mock(PaymentProcessor.class);
+        OrderService mockOrderService = mock(OrderService.class);
+
+        BusinessLogic businessLogic = new BusinessLogic(mockPaymentProcessor, mockOrderService);
+
+        businessLogic.processOrder(new Order());
+    }
+    ```
+
+By using dependency injection, the high-level business logic class is decoupled from the low-level implementation classes, making the system more testable, maintainable, and scalable.",38,701,eos,91.4223001000064,7.6677134488322825,2.917750835418701,True

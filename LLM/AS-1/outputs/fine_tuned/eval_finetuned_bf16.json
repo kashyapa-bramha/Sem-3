@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-16T04:25:46+00:00",
+  "created_utc": "2026-12-16T17:37:00+00:00",
   "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
   "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
   "adapter": "models\\adapters\\software_design_qlora",
@@ -36,12 +36,12 @@
         "prompt_id": "P1",
         "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
         "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. This principle is important in software design because it promotes a more modular and maintainable codebase. By separating the dependencies between high-level and low-level modules, it makes it easier to change or replace one without affecting the other.",
+        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. This principle is important in software design because it promotes a more modular and maintainable codebase. By separating the dependencies between high-level and low-level modules, it makes it easier to change or replace one without affecting the other. This can lead to more efficient and scalable software systems.",
         "input_tokens": 27,
-        "output_tokens": 97,
+        "output_tokens": 108,
         "finish_reason": "eos",
-        "generation_time_s": 9.94,
-        "peak_allocated_gib": 7.305
+        "generation_time_s": 18.84,
+        "peak_allocated_gib": 7.306
       },
       {
         "prompt_id": "P2",
@@ -51,19 +51,19 @@
         "input_tokens": 27,
         "output_tokens": 50,
         "finish_reason": "eos",
-        "generation_time_s": 4.69,
+        "generation_time_s": 8.03,
         "peak_allocated_gib": 7.303
       },
       {
         "prompt_id": "P3",
         "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
         "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The design problem is that the high-level business logic class is tightly coupled with the low-level implementation classes, which makes the code harder to maintain and test. A better design would be to decouple the business logic from the implementation details by using interfaces or abstract classes for the low-level classes, and then have the high-level class depend on these interfaces or abstract classes.",
+        "response": "The design problem is that the high-level business logic class is tightly coupled with the low-level implementation classes, making it difficult to change the implementation without affecting the business logic. This can lead to maintenance issues and make the system harder to test and debug.\n\nTo improve the design, the high-level business logic class should be decoupled from the low-level implementation classes. This can be achieved by introducing an interface or abstract class that defines the contract for the low-level implementation classes. The high-level business logic class should then depend on this interface or abstract class, rather than the concrete implementation classes. This allows for easier changes to the low-level implementation classes without affecting the business logic.",
         "input_tokens": 38,
-        "output_tokens": 74,
+        "output_tokens": 136,
         "finish_reason": "eos",
-        "generation_time_s": 9.69,
-        "peak_allocated_gib": 7.305
+        "generation_time_s": 21.82,
+        "peak_allocated_gib": 7.308
       }
     ],
     "limit_1024": [
@@ -71,12 +71,12 @@
         "prompt_id": "P1",
         "prompt": "Explain the Dependency Inversion Principle (DIP). Why is it important in software design?",
         "rendered_prompt": "<|im_start|>user\nExplain the Dependency Inversion Principle (DIP). Why is it important in software design?<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. This principle is important in software design because it promotes a more modular and maintainable codebase. By separating the dependencies between high-level and low-level modules, it makes it easier to change or replace one without affecting the other.",
+        "response": "The Dependency Inversion Principle (DIP) is a software design principle that states that high-level modules should not depend on low-level modules, but both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. This principle is important in software design because it promotes a more modular and maintainable codebase. By separating the dependencies between high-level and low-level modules, it makes it easier to change or replace one without affecting the other. This can lead to more efficient and scalable software systems.",
         "input_tokens": 27,
-        "output_tokens": 97,
+        "output_tokens": 108,
         "finish_reason": "eos",
-        "generation_time_s": 9.56,
-        "peak_allocated_gib": 7.305
+        "generation_time_s": 16.33,
+        "peak_allocated_gib": 7.306
       },
       {
         "prompt_id": "P2",
@@ -86,19 +86,19 @@
         "input_tokens": 27,
         "output_tokens": 50,
         "finish_reason": "eos",
-        "generation_time_s": 4.7,
+        "generation_time_s": 8.28,
         "peak_allocated_gib": 7.303
       },
       {
         "prompt_id": "P3",
         "prompt": "Consider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.",
         "rendered_prompt": "<|im_start|>user\nConsider a software module where a high-level business logic class directly depends on multiple low-level implementation classes. Identify the design problem and recommend an appropriate improvement.<|im_end|>\n<|im_start|>assistant\n",
-        "response": "The design problem is that the high-level business logic class is tightly coupled with the low-level implementation classes, which makes the code harder to maintain and test. A better design would be to decouple the business logic from the implementation details by using interfaces or abstract classes for the low-level classes, and then have the high-level class depend on these interfaces or abstract classes.",
+        "response": "The design problem is that the high-level business logic class is tightly coupled with the low-level implementation classes, making it difficult to change the implementation without affecting the business logic. This can lead to maintenance issues and make the system harder to test and debug.\n\nTo improve the design, the high-level business logic class should be decoupled from the low-level implementation classes. This can be achieved by introducing an interface or abstract class that defines the contract for the low-level implementation classes. The high-level business logic class should then depend on this interface or abstract class, rather than the concrete implementation classes. This allows for easier changes to the low-level implementation classes without affecting the business logic.",
         "input_tokens": 38,
-        "output_tokens": 74,
+        "output_tokens": 136,
         "finish_reason": "eos",
-        "generation_time_s": 8.39,
-        "peak_allocated_gib": 7.305
+        "generation_time_s": 20.37,
+        "peak_allocated_gib": 7.308
       }
     ]
   }
